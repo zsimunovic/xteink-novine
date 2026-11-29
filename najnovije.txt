@@ -1,66 +1,81 @@
-D|2026-11-28
+D|2026-11-29
 N|Jutarnji pregled
-R|Vijesti od 27. studenoga 2026.
-V|Zagreb danas: oblačno i hladno, 0–3 °C, moguće malo susnježice ili snijega, umjeren sjeverni vjetar.
-G|2026-11-28T05:11:54Z
-U|Hrvatski BDP u trećem tromjesečju porastao je 2,9 posto, 23. tromjesečje zaredom.
-U|Sabor je raspravljao o slanju do 510 hrvatskih vojnika u Poljsku, Litvu i Mađarsku; HDZ danas u Šibeniku održava Opći sabor.
-U|Zelenski upozorava da Rusija priprema novi masovni napad na ukrajinsku elektroenergetsku mrežu.
-U|Nvidia je prema pisanju FT-a i WSJ-a zaustavila isporuke AI poslužitelja u Maleziju, Singapur, Tajland i Indoneziju.
-U|SAP istražuje sigurnosni incident u kojem su napadači navodno ukradenim tokenima zaposlenika pristupili izvornom kodu na GitHubu.
+R|Vijesti od 28. studenoga 2026.
+V|Zagreb danas: oblačno i hladno, 1–3 °C, uglavnom bez oborina, udari vjetra do 28 km/h.
+G|2026-11-29T05:11:20Z
+U|HDZ je na Općem saboru u Šibeniku izmijenio Statut, a Plenković je poručio da stranka neće 12 godina zaredom biti u oporbi.
+U|Crna Gora isplaćuje 18 milijuna eura odštete bivšim hrvatskim zatočenicima logora Morinj.
+U|Španjolska danas bira parlament; mogući poraz Pedra Sáncheza mogao bi promijeniti politiku jedne od najvećih članica EU-a.
+U|Netanyahu je ponudio Gadiju Eisenkotu rotaciju na mjestu premijera u vladi nacionalnog jedinstva.
+U|Hrvati su na Crni petak potrošili 192,4 milijuna eura, 27,1 milijun više nego lani.
 S|Hrvatska
-T|Sabor o slanju do 510 vojnika na istok NATO-a
-X|Hrvatski sabor u petak je raspravljao o prijedlozima odluka o sudjelovanju Hrvatske vojske u međunarodnim misijama. Vlada predlaže slanje do 510 pripadnika u Poljsku, Litvu i Mađarsku, a na dnevnom redu bili su i nastavak sudjelovanja u KFOR-u na Kosovu te pomorske operacije na Sredozemlju. Sjednica se nastavlja u ponedjeljak, 30. studenoga, glasovanjem o amandmanima.
-I|IstraIN, Sabor.hr
-T|Anušić brani imenovanje 24-godišnje savjetnice
-X|Ministar obrane Ivan Anušić imenovao je 24-godišnju Ninu Mikulandru iz Šibenika posebnom savjetnicom u svojem kabinetu, uz bruto plaću od gotovo 2.800 eura. Kritičari ističu manjak radnog iskustva i njezino članstvo u Mladeži HDZ-a. Anušić je na konferenciji za medije rekao da nije riječ o imenovanju po stranačkom ključu, nego o najboljoj kandidatkinji na natječaju, te da će joj prvi zadatak biti komunikacija s mladima o temeljnom vojnom osposobljavanju.
-I|Net.hr, Telegram, Dnevno.hr, Prigorski.hr
-T|Upozorenje na povratak newcastleske bolesti peradi
-X|Hrvatski veterinarski institut upozorio je peradare da se pripreme na mogući povratak newcastleske bolesti (atipične kuge peradi), koja se u Hrvatskoj nije pojavila više od 30 godina. Bolest se ponovno širi Europom i zabilježena je u Sloveniji, Srbiji i Mađarskoj; kod zaražene peradi uzrokuje pad nesivosti i visoku smrtnost. Stručnjaci naglašavaju da cijepljenje ne može zamijeniti biosigurnosne mjere na farmama.
-Z|Izbijanje bolesti moglo bi pogoditi domaću proizvodnju jaja i mesa peradi.
-I|Tportal, Index.hr, Dnevnik.hr
+T|HDZ na Općem saboru mijenja Statut
+X|Više od tisuću HDZ-ovaca okupilo se u subotu u Šibeniku na 22. Općem saboru stranke. Delegati su podržali izmjene Statuta kojima se mijenjaju postupci povratka u članstvo, uvode dodatne stegovne mjere i preciznije uređuju stranačka tijela. Prema stranci, HDZ je u dvije godine dobio 10.000 novih članova. Premijer Andrej Plenković rekao je da se stranci nikada neće dogoditi da 12 godina zaredom bude u oporbi, a predsjednik Sabora Gordan Jandroković pozvao je desnicu da ne prepusti vlast, kako je rekao, lijevim radikalima.
+I|N1, Index.hr, Jutarnji list
+T|Crna Gora plaća odštetu zatočenicima Morinja
+X|Crna Gora isplatit će 18 milijuna eura odštete bivšim hrvatskim zatočenicima logora Morinj. Ministar vanjskih i europskih poslova Gordan Grlić Radman ocijenio je odluku korakom prema rješavanju otvorenih pitanja između dviju država.
+I|Index.hr, N1
+T|SDP i Možemo predstavili plan za stanovanje
+X|SDP i Možemo predstavili su nacrt zajedničkog programa stambene politike kojim žele zaustaviti špekulacije, vratiti prazne stanove u upotrebu i izgraditi trajni javni stambeni fond od 20.000 stanova. Ministar graditeljstva Branko Bačić odgovorio je da oporba promovira mjere koje je Vlada donijela još u ožujku 2025. te da bi ih se moglo prijaviti za plagijat.
+Z|Stanovanje postaje jedna od glavnih tema nadmetanja vlasti i oporbe.
+I|N1, Index.hr, Jutarnji list
+T|Sanacija pilona Pelješkog mosta od proljeća 2027.
+X|Sanacija oštećenog betona na pilonima Pelješkog mosta trebala bi početi u proljeće 2027., a radovi bi se prekidali tijekom turističke sezone i mogli bi potrajati do proljeća 2028., rekao je predsjednik Uprave Hrvatskih cesta Ivica Budimir. Most će tijekom radova ostati otvoren uz privremenu regulaciju prometa. Budimir je potvrdio i da Hrvatske ceste nisu pristale na ponudu kineskog izvođača.
+I|Jutarnji list, N1, Poslovni dnevnik
 T|Ukratko
-X|HDZ danas u Šibeniku održava Opći sabor s više od tisuću izaslanika, na kojem se očekuje najava borbe za četvrti uzastopni mandat Andreja Plenkovića. Sabor je prethodno završio raspravu o prijedlogu državnog proračuna za 2027., a oporba je kritizirala rast potrošnje.
-I|Dnevnik.hr/Hina, IUS-INFO
+X|Na odlagalištu Jakuševec istječe voda nepoznatog uzroka, a Sajmišna cesta i dalje je zatvorena. U požaru bivše tvornice Sljeme u Sesvetama urušio se dio krovišta, ozlijeđenih nema. Visoki kazneni sud ukinuo je odluku pulskog Županijskog suda o predaji Njemačkoj Ukrajinca Volodimira Žuravljova, osumnjičenog za sabotažu Sjevernog toka. Policija istražuje pokušaj ubojstva poduzetnika Roberta Palića, teško ranjenog u Dubravi. Politolog Marko Kovačić obratio se OECD-u zbog zapošljavanja u Ministarstvu znanosti i izjave premijera o tom slučaju.
+I|N1, Jutarnji list, Index.hr
 S|Svijet
-T|Ukrajina: Kijev očekuje novi udar na energetiku
-X|Predsjednik Volodimir Zelenski rekao je da prema podacima ukrajinske obavještajne službe Moskva završava pripreme za novi masovni napad na elektroenergetski sustav. Rusija je u noćnom napadu ispalila balističke projektile i 113 dronova, a ukrajinsko ratno zrakoplovstvo prijavilo je pogotke na 20 lokacija. Potrošači u šest oblasti privremeno su ostali bez struje, a prema Kyiv Independentu u napadima tijekom dana poginulo je šest, a ozlijeđeno 25 ljudi.
-I|Euronews, Kyiv Independent, AsiaOne/Reuters
-T|Srpski studenti kandidiraju akademika Saičića za predsjednika
-X|Studentska lista objavila je da je njezin kandidat na predsjedničkim izborima u Srbiji, zakazanima za 27. prosinca, Radomir Saičić, 65-godišnji profesor kemije Beogradskog sveučilišta i član SANU-a. Saičić je bio lice izborne pobjede studentskog pokreta na listopadskim parlamentarnim izborima. Rekao je da će raditi za suverenu Srbiju u kojoj se poštuje Ustav, a studenti ovog vikenda skupljaju potpise za njegovu kandidaturu.
-Z|Izbori dovršavaju smjenu vlasti u susjednoj Srbiji nakon odlaska Aleksandra Vučića.
-I|Al Jazeera Balkans, Index.hr, Nedeljnik, N1
-T|Estonija od 1. prosinca zatvara cestovne prijelaze s Rusijom
-X|Estonija od 1. prosinca zatvara svoja tri preostala cestovna granična prijelaza s Rusijom – Narvu, Luhamau i Koidulu. Odluka je donesena nakon, kako tvrde estonske vlasti, pokušaja napada na proizvođača dronova Threod Systems koji je naručila ruska vojna obavještajna služba GRU. Željeznički prijelaz u Narvi zasad ostaje otvoren za prijevoz strateških sirovina, a nije poznato koliko će zatvaranje trajati.
-I|Al Jazeera, Meduza, ERR
+T|Španjolska danas na prijevremenim izborima
+X|Španjolci danas izlaze na prijevremene parlamentarne izbore koji bi mogli donijeti smjenu vlasti nakon niza društvenih i političkih kriza. Poraz socijalističkog premijera Pedra Sáncheza i zaokret udesno mogli bi promijeniti politiku Madrida prema migracijama, izdvajanjima za obranu i ratu u Pojasu Gaze. Sánchez je jedan od rijetkih socijaldemokratskih premijera u EU-u.
+Z|Ishod će utjecati na odnos snaga u Europskom vijeću.
+I|N1, Index.hr, Jutarnji list
+T|Netanyahu nudi Eisenkotu rotaciju na čelu vlade
+X|Izraelski premijer u ostavci Benjamin Netanyahu ponudio je suparniku Gadiju Eisenkotu dogovor o vladi nacionalnog jedinstva u kojoj bi Eisenkot prvi bio premijer. Eisenkot, koji ima rok od tjedan dana za sastavljanje vlade, pozvao ga je na hitne pregovore i dao mu 24 sata da dokaže ozbiljnost ponude. Dvojica čelnika trebala bi se sastati kako bi pokušali izaći iz političke blokade.
+I|BBC, N1, Jutarnji list
+T|Zelenski zabranio izvještavanje o šteti na infrastrukturi
+X|Ukrajinski predsjednik Volodimir Zelenski potpisao je uredbu kojom se medijima zabranjuje objavljivanje informacija o šteti na kritičnoj infrastrukturi i dinamici popravaka uoči sezone grijanja. Prema pisanju britanskog Telegrapha, Zelenski je zapovjedio potpuno uništenje Krimskog mosta, a pripremaju se novi napadi. U ruskom napadu dronom na stambenu zgradu u Kremenčuku poginula je jedna žena, a šestero ljudi je ozlijeđeno.
+I|N1, Index.hr, Jutarnji list
+T|Iranski rijal na povijesnom dnu
+X|Iranska valuta pala je u subotu na rekordno nisku razinu, blizu tri milijuna rijala za jedan američki dolar, zbog rastuće inflacije, pooštravanja američkih sankcija i proširenja embarga. Irak je na zahtjev Washingtona zatvorio nekoliko graničnih prijelaza s Iranom, a Teheran je pozvao Bagdad da ne dopusti uplitanje trećih zemalja u njihove odnose.
+I|Tportal, N1, Index.hr
 T|Ukratko
-X|U napadu dronom u Kuvajtu poginula su dvojica talijanskih tehničara koji su radili na sustavu protuzračne obrane; iranski ministar vanjskih poslova odbacio je odgovornost, a glavni tajnik UN-a António Guterres osudio je napad. Vojna vlada Gvineje Bisau odgodila je predsjedničke i parlamentarne izbore do studenoga 2028. Huti tvrde da je u zračnom napadu na jugozapadu Jemena ubijeno najmanje 11 ljudi.
-I|Anadolu, Morning Star, Euronews
+X|U Tirani su tisuće ljudi prosvjedovale tražeći ostavku premijera Edija Rame; policija je upotrijebila suzavac i vodene topove. Mjanmarska vojska u zračnim napadima na vjenčanje i školu ubila je desetke civila. U izraelskom napadu na kliniku u Gazi ubijena su dva djelatnika Liječnika bez granica. Međunarodni sud odbio je zahtjev Argentine da zaustavi britanska naftna istraživanja kod Falklanda. U eksploziji u Afganistanu poginulo je 10 učenika. Tajvanska oporba zadržala je gradonačelničko mjesto u Taipeiju.
+I|BBC, N1, Tportal, Index.hr
 S|Ekonomija i financije
-T|BDP porastao 2,9 posto u trećem tromjesečju
-X|Prema prvoj procjeni Državnog zavoda za statistiku, hrvatski BDP u trećem tromjesečju realno je porastao 2,9 posto na godišnjoj razini, nakon 1,7 posto u drugom; to je 23. tromjesečje rasta zaredom. Potrošnja kućanstava porasla je 2,8 posto, a investicije u fiksni kapital 2,3 posto. Izvoz roba porastao je 6,8 posto, izvoz usluga pao 4,1 posto, a uvoz roba i usluga porastao je 9,3 posto. Premijer Plenković rekao je da podatak potvrđuje vladinu prognozu rasta od 2,3 posto za cijelu 2026., a ekonomist Marko Biočina upozorio je na podatak o bruto dodanoj vrijednosti u poljoprivredi.
-Z|Rast je gotovo dvostruko brži od prosjeka EU-a, ali snažan rast uvoza pokazuje da velik dio potrošnje odlazi na strane proizvode.
-I|DZS, Bloomberg Adria, Narodno.hr, Dnevnik.hr
-T|SAP razmatra ukidanje najmanje 10.000 radnih mjesta
-X|Njemački softverski div SAP prema pisanju Bloomberga razmatra ukidanje najmanje 10.000 radnih mjesta, oko 9 posto zaposlenih, u sklopu restrukturiranja prema umjetnoj inteligenciji. Svi odjeli trebaju predložiti moguća rezanja, ponajviše razvoj proizvoda i prodaja. SAP nije komentirao, nego je rekao da stalno preispituje svoju organizaciju. Tvrtka je 2024. kroz slično restrukturiranje već ukinula oko 10.000 mjesta.
-I|Bloomberg, CNBC, Euronews
+T|Na Crni petak potrošeno 192,4 milijuna eura
+X|Prema podacima Porezne uprave, na ovogodišnji Crni petak u Hrvatskoj je potrošeno 192,4 milijuna eura, 27,1 milijun više nego lani, iako je izdano manje računa. Porezna upozorava da podaci nisu posve usporedivi zbog novih pravila fiskalizacije.
+I|Index.hr
+T|Božićnica umirovljenicima od 30 do 60 eura
+X|Umirovljenici će dobiti božićnicu od 30 do 60 eura, a prag mirovine za ostvarivanje prava ove godine iznosi 700 eura. Božićnice će se isplaćivati u prvoj polovici prosinca poštanskim uputnicama.
+Z|Iznos ovisi o visini mirovine, a prag određuje tko uopće ima pravo na isplatu.
+I|Poslovni dnevnik
+T|Crna Gora planira velik rast minimalne plaće
+X|Vlada Crne Gore predložila je takozvani Euro model prema kojem bi minimalne plaće od iduće godine iznosile 1.000, 1.250 i 1.400 eura, ovisno o kategoriji. Premijer Milojko Spajić obećava europski standard, dok MMF i ekonomisti upozoravaju na ozbiljne fiskalne rizike.
+I|Index.hr
 T|Ukratko
-X|Indeksi Zagrebačke burze povećali su gubitke na tjednoj razini i zabilježili drugi tjedan pada zaredom, a trgovinom su dominirale dionice grupe Končar.
-I|Glas Istre
+X|Novi krug poticaja Fonda za zaštitu okoliša i energetsku učinkovitost razgrabljen je u šest minuta. Hrvatske ceste zadužuju se za 110 milijuna eura za gradnju prometnica. Fina je pozvala korisnike servisa e-Račun i e-Račun za državu da do 30. studenoga prilagode svoje sustave. Europska komisija odgodila je do 2030. promjenu izračuna emisija za plug-in hibride. Tesla planira kupiti njemačkog proizvođača strojeva EMAG. Udruga malih iznajmljivača upozorava da plan upravljanja destinacijom Dubrovnik predviđa ukidanje gotovo 70 posto privatnog smještaja.
+I|Poslovni dnevnik, Jutarnji list, N1
 S|Tehnologija i AI
-T|Hrvatska do 2032. planira 936 milijuna eura za AI
-X|Prvi Nacionalni plan razvoja umjetne inteligencije predviđa ulaganje od 936,1 milijun eura do 2032., od čega 382,1 milijun do kraja 2028. kroz prvi akcijski plan s 33 mjere. Za hrvatsku AI tvornicu, koja bi trebala postati dio europske mreže EuroHPC, predviđeno je 39 milijuna eura, a planiraju se i veliki hrvatski jezični model te AI asistent u sustavu e-Građani. Do 2028. iz osnova umjetne inteligencije trebalo bi biti obučeno 7.000 građana, 10.000 nastavnika i 5.000 državnih službenika. Plan je prošao javno savjetovanje i njegovo se donošenje očekuje uskoro.
-Z|Riječ je o najvećem planiranom državnom ulaganju u AI u Hrvatskoj, koje bi građani mogli osjetiti kroz e-Građane.
-I|Index.hr, Novi list, Monitor.hr
-T|Nvidia zaustavila isporuke poslužitelja u jugoistočnu Aziju
-X|Nvidia je prema pisanju Financial Timesa i Wall Street Journala zatražila od partnera poput Della i Super Microa da zaustave isporuke AI poslužitelja u Maleziju, Singapur, Tajland i Indoneziju. Povod je nova privremena uredba američkog Ministarstva trgovine prema kojoj operateri podatkovnih centara u tim zemljama i Brazilu trebaju američku licencu za kupnju naprednih AI procesora. Cilj je spriječiti kineske tvrtke da zaobilaze izvozna ograničenja iznajmljivanjem računalne snage od regionalnih pružatelja usluga u oblaku. Nije jasno je li obustava privremena.
-Z|Pokazuje kako američka izvozna ograničenja čipova sve više zahvaćaju i treće zemlje.
-I|Quartz, Benzinga, ITdaily
-T|SAP istražuje napad na svoj izvorni kod
-X|SAP je potvrdio da istražuje sigurnosni incident u svojoj razvojnoj infrastrukturi na GitHubu. Prema Der Spiegelu, napadači su ukradenim tokenima zaposlenika kopirali i mijenjali izvorni kod. SAP je prema izvještajima zamijenio ključeve za potpisivanje, ograničio pristup GitHubu i obustavio automatizirane razvojne procese. Nema dokaza da je izmijenjeni kod dospio u softver kod korisnika.
-Z|SAP-ov softver koriste tisuće velikih tvrtki, pa bi kompromitirani kod mogao biti put za napad na lanac opskrbe.
-I|SecurityWeek, Security Affairs
+T|Google morao zaustaviti gradnju podatkovnog centra u Belgiji
+X|Google je u Belgiji prisiljen obustaviti gradnju golemog podatkovnog centra za umjetnu inteligenciju zbog nedostatka dozvola i spornog plana hlađenja riječnom vodom. Vlasti radove nazivaju nezakonitom gradnjom.
+Z|Pokazuje rastući otpor podatkovnim centrima zbog utjecaja na okoliš, i u Europi.
+I|BBC, Index.hr
+T|Kompromitirani alati Q-Dir i DesktopOK
+X|Službeni kanali za preuzimanje popularnih Windows alata Q-Dir i DesktopOK kompromitirani su i korisnicima su dijelili zaražene instalacije sa zlonamjernim programom za daljinski pristup napisanim u Pythonu. U Velikoj Britaniji servisi za mirovine i socijalna davanja i dalje ne rade nakon kibernetičkog incidenta, a američki College Board potvrdio je curenje podataka nakon što su napadači pristupili sustavima za registraciju i financijsku pomoć.
+Z|Tko je nedavno instalirao Q-Dir ili DesktopOK, trebao bi provjeriti računalo.
+I|BleepingComputer, BBC
+T|SpaceX osigurao 44 milijarde dolara za Nvidijine čipove
+X|SpaceX je osigurao financiranje od 44 milijarde dolara za kupnju Nvidijine platforme Vera Rubin i naprednog računalnog sustava za zahtjevna AI opterećenja. Riječ je o najvećoj takvoj transakciji vezanoj uz grafičke procesore.
+I|Bug
+T|Google će javno prikazivati adrese Android programera
+X|Programeri koji se na Google Playu kvalificiraju kao trgovci morat će dati kontakt podatke koje Google planira javno prikazati, uključujući fizičku adresu i broj telefona i za pojedinačne račune.
+Z|O promjeni živo raspravlja IT zajednica jer pogađa privatnost samostalnih programera.
+I|Bug, Engadget
+T|OpenAI uzvraća Appleu tužbom
+X|OpenAI je protutužbom optužio Apple da je preko bivšeg zaposlenika ukrao njegove poslovne tajne. Apple je u srpnju tužio OpenAI i dvojicu svojih bivših zaposlenika zbog krađe poslovnih tajni vezanih uz hardver, a OpenAI odbacuje te optužbe.
+I|BBC
 T|Ukratko
-X|Microsoft upozorava da je ARTEX, AI alat za penetracijsko testiranje izvorno objavljen kao open source, postao oružje hakera; skupina koju Microsoft povezuje s Kinom i naziva Storm-0940 njime je automatizirala napade na stotine organizacija. Huawei počinje isporučivati svoje AI čipove Ascend u Južnu Koreju.
-I|BleepingComputer, Dark Reading, Sophos
-K|Mozgalica: Ako pet strojeva napravi pet proizvoda za pet minuta, koliko će minuta trebati sto strojeva da naprave sto proizvoda? Rješenje u sutrašnjem izdanju.
+X|Sjeverna Koreja predstavila je vlastiti AI chatbot Izvor mudrosti, uz stroga upozorenja protiv političkih pitanja. OpenAI radi na integraciji ChatGPT-a s Androidom kako bi mogao upravljati pozivima i porukama. WhatsApp uvodi kupnju eSIM paketa za putovanja izravno u aplikaciji. Nothing će 8. prosinca predstaviti slušalice Ear (note) koje transkribiraju i sažimaju razgovore. Na današnji dan prije 70 godina Televizija Zagreb, današnji HRT, počela je s redovitim programom.
+I|Index.hr, Bug
+K|Rješenje jučerašnje mozgalice: 5 minuta – svaki stroj za pet minuta napravi jedan proizvod, pa sto strojeva za isto vrijeme napravi sto proizvoda. Zanimljivost: 28. studenoga 1967. doktorandica Jocelyn Bell u Cambridgeu je u podacima radioteleskopa uočila neobično pravilne pulseve koji su se ponavljali otprilike svakih 1,3 sekunde. Signal je u šali nazvan LGM-1, od 'Little Green Men' (mali zeleni ljudi), jer je izgledao gotovo umjetno. Bio je to prvi otkriveni pulsar – brzo rotirajuća neutronska zvijezda koja poput svjetionika šalje snopove radiovalova. Za otkriće je 1974. Nobelovu nagradu dobio njezin mentor Antony Hewish, ali ne i ona, što je i danas jedan od najpoznatijih primjera previđenih zasluga u znanosti.

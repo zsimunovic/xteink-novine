@@ -3,10 +3,22 @@
   <id>urn:uuid:24fd6140-46bc-5f0c-8599-61a1cd8e1ac5</id>
   <title>Novine</title>
   <subtitle>Dnevni pregled vijesti za Xteink</subtitle>
-  <updated>2026-11-28T05:11:54Z</updated>
+  <updated>2026-11-29T05:11:20Z</updated>
   <author><name>Jutarnji pregled</name></author>
   <link rel="self" href="https://zsimunovic.github.io/xteink-novine/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://zsimunovic.github.io/xteink-novine/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>Novine – 29. studenoga 2026.</title>
+    <id>urn:uuid:172e009f-ceb6-57f9-a653-a972daa121b6</id>
+    <updated>2026-11-29T05:00:00Z</updated>
+    <author><name>Jutarnji pregled</name></author>
+    <dc:language>hr</dc:language>
+    <dc:issued>2026-11-29</dc:issued>
+    <summary>HDZ je na Općem saboru u Šibeniku izmijenio Statut, a Plenković je poručio da stranka neće 12 godina zaredom biti u oporbi. • Crna Gora isplaćuje 18 milijuna eura odštete bivšim hrvatskim zatočenicima logora Morinj. • Španjolska danas bira parlament; mogući poraz Pedra Sáncheza mogao bi promijeniti politiku jedne od najvećih članica EU-a.</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://zsimunovic.github.io/xteink-novine/epub/Novine-2026-11-29.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://zsimunovic.github.io/xteink-novine/naslovnice/Novine-2026-11-29.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://zsimunovic.github.io/xteink-novine/naslovnice/Novine-2026-11-29.jpg" type="image/jpeg"/>
+  </entry>
   <entry>
     <title>Novine – 28. studenoga 2026.</title>
     <id>urn:uuid:82881102-f287-545a-a72c-1935094e3271</id>

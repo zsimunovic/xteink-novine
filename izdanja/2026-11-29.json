@@ -1,0 +1,144 @@
+{
+  "datum": "2026-11-29",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 28. studenoga 2026.",
+  "vrijeme": "Zagreb danas: oblačno i hladno, 1–3 °C, uglavnom bez oborina, udari vjetra do 28 km/h.",
+  "ukratko": [
+    "HDZ je na Općem saboru u Šibeniku izmijenio Statut, a Plenković je poručio da stranka neće 12 godina zaredom biti u oporbi.",
+    "Crna Gora isplaćuje 18 milijuna eura odštete bivšim hrvatskim zatočenicima logora Morinj.",
+    "Španjolska danas bira parlament; mogući poraz Pedra Sáncheza mogao bi promijeniti politiku jedne od najvećih članica EU-a.",
+    "Netanyahu je ponudio Gadiju Eisenkotu rotaciju na mjestu premijera u vladi nacionalnog jedinstva.",
+    "Hrvati su na Crni petak potrošili 192,4 milijuna eura, 27,1 milijun više nego lani."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "HDZ na Općem saboru mijenja Statut",
+          "tekst": "Više od tisuću HDZ-ovaca okupilo se u subotu u Šibeniku na 22. Općem saboru stranke. Delegati su podržali izmjene Statuta kojima se mijenjaju postupci povratka u članstvo, uvode dodatne stegovne mjere i preciznije uređuju stranačka tijela. Prema stranci, HDZ je u dvije godine dobio 10.000 novih članova. Premijer Andrej Plenković rekao je da se stranci nikada neće dogoditi da 12 godina zaredom bude u oporbi, a predsjednik Sabora Gordan Jandroković pozvao je desnicu da ne prepusti vlast, kako je rekao, lijevim radikalima.",
+          "izvor": "N1, Index.hr, Jutarnji list"
+        },
+        {
+          "naslov": "Crna Gora plaća odštetu zatočenicima Morinja",
+          "tekst": "Crna Gora isplatit će 18 milijuna eura odštete bivšim hrvatskim zatočenicima logora Morinj. Ministar vanjskih i europskih poslova Gordan Grlić Radman ocijenio je odluku korakom prema rješavanju otvorenih pitanja između dviju država.",
+          "izvor": "Index.hr, N1"
+        },
+        {
+          "naslov": "SDP i Možemo predstavili plan za stanovanje",
+          "tekst": "SDP i Možemo predstavili su nacrt zajedničkog programa stambene politike kojim žele zaustaviti špekulacije, vratiti prazne stanove u upotrebu i izgraditi trajni javni stambeni fond od 20.000 stanova. Ministar graditeljstva Branko Bačić odgovorio je da oporba promovira mjere koje je Vlada donijela još u ožujku 2025. te da bi ih se moglo prijaviti za plagijat.",
+          "zasto": "Stanovanje postaje jedna od glavnih tema nadmetanja vlasti i oporbe.",
+          "izvor": "N1, Index.hr, Jutarnji list"
+        },
+        {
+          "naslov": "Sanacija pilona Pelješkog mosta od proljeća 2027.",
+          "tekst": "Sanacija oštećenog betona na pilonima Pelješkog mosta trebala bi početi u proljeće 2027., a radovi bi se prekidali tijekom turističke sezone i mogli bi potrajati do proljeća 2028., rekao je predsjednik Uprave Hrvatskih cesta Ivica Budimir. Most će tijekom radova ostati otvoren uz privremenu regulaciju prometa. Budimir je potvrdio i da Hrvatske ceste nisu pristale na ponudu kineskog izvođača.",
+          "izvor": "Jutarnji list, N1, Poslovni dnevnik"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Na odlagalištu Jakuševec istječe voda nepoznatog uzroka, a Sajmišna cesta i dalje je zatvorena. U požaru bivše tvornice Sljeme u Sesvetama urušio se dio krovišta, ozlijeđenih nema. Visoki kazneni sud ukinuo je odluku pulskog Županijskog suda o predaji Njemačkoj Ukrajinca Volodimira Žuravljova, osumnjičenog za sabotažu Sjevernog toka. Policija istražuje pokušaj ubojstva poduzetnika Roberta Palića, teško ranjenog u Dubravi. Politolog Marko Kovačić obratio se OECD-u zbog zapošljavanja u Ministarstvu znanosti i izjave premijera o tom slučaju.",
+          "izvor": "N1, Jutarnji list, Index.hr"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "Španjolska danas na prijevremenim izborima",
+          "tekst": "Španjolci danas izlaze na prijevremene parlamentarne izbore koji bi mogli donijeti smjenu vlasti nakon niza društvenih i političkih kriza. Poraz socijalističkog premijera Pedra Sáncheza i zaokret udesno mogli bi promijeniti politiku Madrida prema migracijama, izdvajanjima za obranu i ratu u Pojasu Gaze. Sánchez je jedan od rijetkih socijaldemokratskih premijera u EU-u.",
+          "zasto": "Ishod će utjecati na odnos snaga u Europskom vijeću.",
+          "izvor": "N1, Index.hr, Jutarnji list"
+        },
+        {
+          "naslov": "Netanyahu nudi Eisenkotu rotaciju na čelu vlade",
+          "tekst": "Izraelski premijer u ostavci Benjamin Netanyahu ponudio je suparniku Gadiju Eisenkotu dogovor o vladi nacionalnog jedinstva u kojoj bi Eisenkot prvi bio premijer. Eisenkot, koji ima rok od tjedan dana za sastavljanje vlade, pozvao ga je na hitne pregovore i dao mu 24 sata da dokaže ozbiljnost ponude. Dvojica čelnika trebala bi se sastati kako bi pokušali izaći iz političke blokade.",
+          "izvor": "BBC, N1, Jutarnji list"
+        },
+        {
+          "naslov": "Zelenski zabranio izvještavanje o šteti na infrastrukturi",
+          "tekst": "Ukrajinski predsjednik Volodimir Zelenski potpisao je uredbu kojom se medijima zabranjuje objavljivanje informacija o šteti na kritičnoj infrastrukturi i dinamici popravaka uoči sezone grijanja. Prema pisanju britanskog Telegrapha, Zelenski je zapovjedio potpuno uništenje Krimskog mosta, a pripremaju se novi napadi. U ruskom napadu dronom na stambenu zgradu u Kremenčuku poginula je jedna žena, a šestero ljudi je ozlijeđeno.",
+          "izvor": "N1, Index.hr, Jutarnji list"
+        },
+        {
+          "naslov": "Iranski rijal na povijesnom dnu",
+          "tekst": "Iranska valuta pala je u subotu na rekordno nisku razinu, blizu tri milijuna rijala za jedan američki dolar, zbog rastuće inflacije, pooštravanja američkih sankcija i proširenja embarga. Irak je na zahtjev Washingtona zatvorio nekoliko graničnih prijelaza s Iranom, a Teheran je pozvao Bagdad da ne dopusti uplitanje trećih zemalja u njihove odnose.",
+          "izvor": "Tportal, N1, Index.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "U Tirani su tisuće ljudi prosvjedovale tražeći ostavku premijera Edija Rame; policija je upotrijebila suzavac i vodene topove. Mjanmarska vojska u zračnim napadima na vjenčanje i školu ubila je desetke civila. U izraelskom napadu na kliniku u Gazi ubijena su dva djelatnika Liječnika bez granica. Međunarodni sud odbio je zahtjev Argentine da zaustavi britanska naftna istraživanja kod Falklanda. U eksploziji u Afganistanu poginulo je 10 učenika. Tajvanska oporba zadržala je gradonačelničko mjesto u Taipeiju.",
+          "izvor": "BBC, N1, Tportal, Index.hr"
+        }
+      ]
+    },
+    {
+      "naziv": "Ekonomija i financije",
+      "clanci": [
+        {
+          "naslov": "Na Crni petak potrošeno 192,4 milijuna eura",
+          "tekst": "Prema podacima Porezne uprave, na ovogodišnji Crni petak u Hrvatskoj je potrošeno 192,4 milijuna eura, 27,1 milijun više nego lani, iako je izdano manje računa. Porezna upozorava da podaci nisu posve usporedivi zbog novih pravila fiskalizacije.",
+          "izvor": "Index.hr"
+        },
+        {
+          "naslov": "Božićnica umirovljenicima od 30 do 60 eura",
+          "tekst": "Umirovljenici će dobiti božićnicu od 30 do 60 eura, a prag mirovine za ostvarivanje prava ove godine iznosi 700 eura. Božićnice će se isplaćivati u prvoj polovici prosinca poštanskim uputnicama.",
+          "zasto": "Iznos ovisi o visini mirovine, a prag određuje tko uopće ima pravo na isplatu.",
+          "izvor": "Poslovni dnevnik"
+        },
+        {
+          "naslov": "Crna Gora planira velik rast minimalne plaće",
+          "tekst": "Vlada Crne Gore predložila je takozvani Euro model prema kojem bi minimalne plaće od iduće godine iznosile 1.000, 1.250 i 1.400 eura, ovisno o kategoriji. Premijer Milojko Spajić obećava europski standard, dok MMF i ekonomisti upozoravaju na ozbiljne fiskalne rizike.",
+          "izvor": "Index.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Novi krug poticaja Fonda za zaštitu okoliša i energetsku učinkovitost razgrabljen je u šest minuta. Hrvatske ceste zadužuju se za 110 milijuna eura za gradnju prometnica. Fina je pozvala korisnike servisa e-Račun i e-Račun za državu da do 30. studenoga prilagode svoje sustave. Europska komisija odgodila je do 2030. promjenu izračuna emisija za plug-in hibride. Tesla planira kupiti njemačkog proizvođača strojeva EMAG. Udruga malih iznajmljivača upozorava da plan upravljanja destinacijom Dubrovnik predviđa ukidanje gotovo 70 posto privatnog smještaja.",
+          "izvor": "Poslovni dnevnik, Jutarnji list, N1"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "Google morao zaustaviti gradnju podatkovnog centra u Belgiji",
+          "tekst": "Google je u Belgiji prisiljen obustaviti gradnju golemog podatkovnog centra za umjetnu inteligenciju zbog nedostatka dozvola i spornog plana hlađenja riječnom vodom. Vlasti radove nazivaju nezakonitom gradnjom.",
+          "zasto": "Pokazuje rastući otpor podatkovnim centrima zbog utjecaja na okoliš, i u Europi.",
+          "izvor": "BBC, Index.hr"
+        },
+        {
+          "naslov": "Kompromitirani alati Q-Dir i DesktopOK",
+          "tekst": "Službeni kanali za preuzimanje popularnih Windows alata Q-Dir i DesktopOK kompromitirani su i korisnicima su dijelili zaražene instalacije sa zlonamjernim programom za daljinski pristup napisanim u Pythonu. U Velikoj Britaniji servisi za mirovine i socijalna davanja i dalje ne rade nakon kibernetičkog incidenta, a američki College Board potvrdio je curenje podataka nakon što su napadači pristupili sustavima za registraciju i financijsku pomoć.",
+          "zasto": "Tko je nedavno instalirao Q-Dir ili DesktopOK, trebao bi provjeriti računalo.",
+          "izvor": "BleepingComputer, BBC"
+        },
+        {
+          "naslov": "SpaceX osigurao 44 milijarde dolara za Nvidijine čipove",
+          "tekst": "SpaceX je osigurao financiranje od 44 milijarde dolara za kupnju Nvidijine platforme Vera Rubin i naprednog računalnog sustava za zahtjevna AI opterećenja. Riječ je o najvećoj takvoj transakciji vezanoj uz grafičke procesore.",
+          "izvor": "Bug"
+        },
+        {
+          "naslov": "Google će javno prikazivati adrese Android programera",
+          "tekst": "Programeri koji se na Google Playu kvalificiraju kao trgovci morat će dati kontakt podatke koje Google planira javno prikazati, uključujući fizičku adresu i broj telefona i za pojedinačne račune.",
+          "zasto": "O promjeni živo raspravlja IT zajednica jer pogađa privatnost samostalnih programera.",
+          "izvor": "Bug, Engadget"
+        },
+        {
+          "naslov": "OpenAI uzvraća Appleu tužbom",
+          "tekst": "OpenAI je protutužbom optužio Apple da je preko bivšeg zaposlenika ukrao njegove poslovne tajne. Apple je u srpnju tužio OpenAI i dvojicu svojih bivših zaposlenika zbog krađe poslovnih tajni vezanih uz hardver, a OpenAI odbacuje te optužbe.",
+          "izvor": "BBC"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Sjeverna Koreja predstavila je vlastiti AI chatbot Izvor mudrosti, uz stroga upozorenja protiv političkih pitanja. OpenAI radi na integraciji ChatGPT-a s Androidom kako bi mogao upravljati pozivima i porukama. WhatsApp uvodi kupnju eSIM paketa za putovanja izravno u aplikaciji. Nothing će 8. prosinca predstaviti slušalice Ear (note) koje transkribiraju i sažimaju razgovore. Na današnji dan prije 70 godina Televizija Zagreb, današnji HRT, počela je s redovitim programom.",
+          "izvor": "Index.hr, Bug"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Rješenje jučerašnje mozgalice: 5 minuta – svaki stroj za pet minuta napravi jedan proizvod, pa sto strojeva za isto vrijeme napravi sto proizvoda. Zanimljivost: 28. studenoga 1967. doktorandica Jocelyn Bell u Cambridgeu je u podacima radioteleskopa uočila neobično pravilne pulseve koji su se ponavljali otprilike svakih 1,3 sekunde. Signal je u šali nazvan LGM-1, od 'Little Green Men' (mali zeleni ljudi), jer je izgledao gotovo umjetno. Bio je to prvi otkriveni pulsar – brzo rotirajuća neutronska zvijezda koja poput svjetionika šalje snopove radiovalova. Za otkriće je 1974. Nobelovu nagradu dobio njezin mentor Antony Hewish, ali ne i ona, što je i danas jedan od najpoznatijih primjera previđenih zasluga u znanosti."
+  }
+}
