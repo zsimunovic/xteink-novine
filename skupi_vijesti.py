@@ -83,25 +83,50 @@ def izvor(naziv, url, od):
     return out, sport
 
 
+def wmo_opis(code):
+    """WMO kod vremena (Open-Meteo) -> kratak opis na hrvatskom."""
+    c = int(code or 0)
+    if c == 0: return "vedro"
+    if c in (1, 2): return "djelomično oblačno"
+    if c == 3: return "oblačno"
+    if c in (45, 48): return "magla"
+    if 51 <= c <= 57: return "rosulja"
+    if 61 <= c <= 67: return "jaka kiša" if c >= 65 else "kiša"
+    if 71 <= c <= 77: return "snijeg"
+    if 80 <= c <= 82: return "pljuskovi"
+    if c in (85, 86): return "snježni pljuskovi"
+    if c >= 95: return "grmljavina"
+    return "oblačno"
+
+
 def vrijeme_zagreb():
+    """Danas detaljno + iduća 3 dana (za napomenu ako dolazi veća promjena vremena)."""
     lat, lon = 45.815, 15.982
     url = (
         "https://api.open-meteo.com/v1/forecast?"
-        f"latitude={lat}&longitude={lon}&timezone=Europe%2FZagreb&forecast_days=1"
-        "&daily=temperature_2m_min,temperature_2m_max,precipitation_sum,"
+        f"latitude={lat}&longitude={lon}&timezone=Europe%2FZagreb&forecast_days=4"
+        "&daily=temperature_2m_min,temperature_2m_max,precipitation_sum,snowfall_sum,"
         "precipitation_probability_max,wind_gusts_10m_max,weather_code"
         "&hourly=precipitation_probability"
     )
     data = json.loads(get(url))
     d = data["daily"]
-    hourly = data["hourly"]["precipitation_probability"]
+    hourly = data["hourly"]["precipitation_probability"][:24]
     kisni_sati = [i for i, p in enumerate(hourly) if p is not None and p >= 50]
-    return (
-        f"min {d['temperature_2m_min'][0]} °C, max {d['temperature_2m_max'][0]} °C, "
-        f"oborina {d['precipitation_sum'][0]} mm (vjerojatnost do {d['precipitation_probability_max'][0]} %), "
-        f"udari vjetra do {d['wind_gusts_10m_max'][0]} km/h, WMO kod {d['weather_code'][0]}, "
-        f"sati s vjerojatnošću oborine ≥50 %: {kisni_sati or 'nema'}"
-    )
+    redovi = [
+        f"DANAS: {wmo_opis(d['weather_code'][0])}, min {d['temperature_2m_min'][0]} °C, "
+        f"max {d['temperature_2m_max'][0]} °C, oborina {d['precipitation_sum'][0]} mm "
+        f"(vjerojatnost do {d['precipitation_probability_max'][0]} %), snijeg {d['snowfall_sum'][0]} cm, "
+        f"udari vjetra do {d['wind_gusts_10m_max'][0]} km/h, sati s vjerojatnošću oborine ≥50 %: {kisni_sati or 'nema'}"
+    ]
+    for i in range(1, len(d["time"])):
+        redovi.append(
+            f"{d['time'][i]}: {wmo_opis(d['weather_code'][i])}, {d['temperature_2m_min'][i]}–"
+            f"{d['temperature_2m_max'][i]} °C, oborina {d['precipitation_sum'][i]} mm "
+            f"({d['precipitation_probability_max'][i]} %), snijeg {d['snowfall_sum'][i]} cm, "
+            f"udari do {d['wind_gusts_10m_max'][i]} km/h"
+        )
+    return "\n".join(redovi)
 
 
 def upozorenja():
@@ -143,7 +168,7 @@ def main():
     od = datetime.now(timezone.utc) - timedelta(hours=SATI)
     print(f"# Vijesti od {od.isoformat(timespec='minutes')} (zadnjih {SATI} h)\n")
 
-    print("## Vrijeme Zagreb (Open-Meteo, danas)")
+    print("## Vrijeme Zagreb (Open-Meteo, danas i iduća 3 dana)")
     try:
         print(vrijeme_zagreb())
     except Exception as e:  # noqa: BLE001
