@@ -3,10 +3,22 @@
   <id>urn:uuid:24fd6140-46bc-5f0c-8599-61a1cd8e1ac5</id>
   <title>Novine</title>
   <subtitle>Dnevni pregled vijesti za Xteink</subtitle>
-  <updated>2026-11-29T05:11:20Z</updated>
+  <updated>2026-11-30T05:11:27Z</updated>
   <author><name>Jutarnji pregled</name></author>
   <link rel="self" href="https://zsimunovic.github.io/xteink-novine/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://zsimunovic.github.io/xteink-novine/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>Novine – 30. studenoga 2026.</title>
+    <id>urn:uuid:de03e02f-7e40-56ff-913b-dbe176af127f</id>
+    <updated>2026-11-30T05:00:00Z</updated>
+    <author><name>Jutarnji pregled</name></author>
+    <dc:language>hr</dc:language>
+    <dc:issued>2026-11-30</dc:issued>
+    <summary>Na izborima u Španjolskoj pobijedila je konzervativna Narodna stranka, a za većinu joj treba krajnje desni Vox – prvi put od Franca krajnja desnica mogla bi ući u vladu. • Plenkovićeva izjava o otpadu u Lici kao &#x27;sitnici&#x27; izazvala je ogorčenje građanske inicijative iz Gospića. • Pregovori Netanyahua i Eisenkota o vladi nacionalnog jedinstva u Izraelu završili su bez dogovora.</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://zsimunovic.github.io/xteink-novine/epub/Novine-2026-11-30.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://zsimunovic.github.io/xteink-novine/naslovnice/Novine-2026-11-30.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://zsimunovic.github.io/xteink-novine/naslovnice/Novine-2026-11-30.jpg" type="image/jpeg"/>
+  </entry>
   <entry>
     <title>Novine – 29. studenoga 2026.</title>
     <id>urn:uuid:172e009f-ceb6-57f9-a653-a972daa121b6</id>
