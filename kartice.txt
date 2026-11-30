@@ -1,0 +1,45 @@
+D|2026-11-30
+C|2026-11-30-01
+K|jezik
+P|¡Hola!
+O|Bok! / Zdravo!
+E|¡Hola! ¿Qué tal? – Bok! Kako si?
+C|2026-11-30-02
+K|jezik
+P|Buenos días
+O|Dobro jutro (i dobar dan do ručka)
+E|Buenos días, señora. – Dobro jutro, gospođo.
+C|2026-11-30-03
+K|jezik
+P|¿Cómo te llamas?
+O|Kako se zoveš?
+E|¿Cómo te llamas? – Me llamo Ana. – Kako se zoveš? – Zovem se Ana.
+C|2026-11-30-04
+K|jezik
+P|Kako se kaže: "molim" (kad nešto tražiš) i "hvala"?
+O|por favor – molim; gracias – hvala
+E|Un café, por favor. Gracias. – Jednu kavu, molim. Hvala.
+C|2026-11-30-05
+K|ai
+P|Što je token kod jezičnih modela?
+O|Mali komad teksta (riječ ili dio riječi) s kojim model radi. Duljina teksta, ograničenja i cijena modela mjere se u tokenima.
+C|2026-11-30-06
+K|ai
+P|Čemu služi upravitelj lozinki?
+O|Šifrirano čuva sve lozinke iza jedne glavne lozinke i stvara jake, različite lozinke za svaku stranicu.
+C|2026-11-30-07
+K|znanje
+P|Koliko država članica ima Europska unija?
+O|27, od izlaska Ujedinjenog Kraljevstva 2020. godine.
+C|2026-11-30-08
+K|znanje
+P|Koliko je potres magnitude 7,5 jači od potresa magnitude 6,5?
+O|Oko 32 puta po oslobođenoj energiji, jer je ljestvica magnituda logaritamska.
+C|2026-11-30-09
+K|vijesti
+P|Koja je stranka pobijedila na izborima u Španjolskoj 29. studenoga 2026.?
+O|Konzervativna Narodna stranka (PP). Za većinu joj treba krajnje desni Vox.
+C|2026-11-30-10
+K|vijesti
+P|Koliki udio stanovnika Hrvatske živi u vlastitoj nekretnini?
+O|91 posto, treći najveći udio u EU-u.

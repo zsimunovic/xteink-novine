@@ -1,0 +1,17 @@
+{
+  "app_id": "kartice",
+  "display_name": "Kartice",
+  "version": "1.0.0",
+  "author": "zsimunovic",
+  "description": "10 novih kartica dnevno: španjolski za početnike, AI i tehnologija, opće znanje i pojmovi iz vijesti. Ponavljanje Leitnerovim kutijama, radi bez Wi-Fija; kartica dana na zaključanom ekranu.",
+  "entry": "index.lua",
+  "api": "2.0",
+  "permissions": [
+    "net"
+  ],
+  "lockscreen": {
+    "enabled": true,
+    "entry": "lockscreen.lua",
+    "interval_sec": 3600
+  }
+}

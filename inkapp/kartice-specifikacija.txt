@@ -1,0 +1,105 @@
+KARTICE - APP SPECIFICATION (X4 Pro, 480x800 portrait)
+
+A flashcard app called "Kartice" (Croatian: "Flashcards") with spaced repetition
+(Leitner boxes). 10 new cards arrive every morning: Spanish for beginners, AI and
+technology, general knowledge, and facts from the news.
+All on-screen text must be in Croatian exactly as written in quotes below.
+
+==================================================================
+1. DATA
+==================================================================
+URL: https://zsimunovic.github.io/xteink-novine/kartice.txt
+- GET, append "?v=<epoch seconds>", timeout 30 s, keep Wi-Fi up 3 minutes while open.
+- Download automatically on open only if there is no saved file or its D date is older
+  than today's date on the device. "Osvježi" button forces it.
+- Save the body as "kartice.txt" in app storage; always work from the saved copy (offline).
+  If a download is invalid, keep the old copy.
+
+File format: UTF-8, one record per line, TAG|value
+  D  date of the newest cards, YYYY-MM-DD (required)
+  C  start of a card; value = card id, e.g. 2026-11-30-01 (stable, unique)
+  K  category: jezik | ai | znanje | vijesti
+  P  front (question)
+  O  answer
+  E  example (optional)
+The file contains the cards of the last 30 days. Ignore unknown tags.
+
+Example:
+  D|2026-11-30
+  C|2026-11-30-01
+  K|jezik
+  P|¡Hola!
+  O|Bok! / Zdravo!
+  E|¡Hola! ¿Qué tal? – Bok! Kako si?
+
+Category labels: jezik = "Španjolski", ai = "AI i tehnologija",
+znanje = "Opće znanje", vijesti = "Iz vijesti".
+Replace en/em dash with "-", curly quotes with straight quotes, … with "...".
+Keep ¡ ¿ á é í ó ú ñ ü and č ć đ š ž.
+
+==================================================================
+2. SPACED REPETITION (Leitner)
+==================================================================
+- Day number = days since 1970-01-01 from the device date.
+- Store per card id: box (1..6) and due day, in a file "stanje.txt" (one line per card:
+  id|box|due). A card not in the file is NEW.
+- Intervals by box: 1 -> 1 day, 2 -> 3 days, 3 -> 7, 4 -> 14, 5 -> 30, 6 -> 60.
+- Today's queue: cards with due <= today (oldest due first), then at most 15 NEW cards
+  in file order.
+- "Znam" (I know): box = min(box + 1, 6), due = today + interval(box).
+  If the card was answered "Ne znam" earlier in this session: box = 1, due = today + 1.
+- "Ne znam" (I don't know): box = 1, due = today + 1, and append the card once more to
+  the end of this session's queue.
+- Save the state after every answer (closing the app never loses progress).
+- Streak file "niz.txt": when a session is finished, if the last finished day was
+  yesterday streak + 1, if today unchanged, otherwise 1.
+
+==================================================================
+3. HOME SCREEN
+==================================================================
+- "Kartice" (large) at the top left, today's date in Croatian at the top right,
+  e.g. "ponedjeljak, 30. studenoga 2026.", line below.
+- Four rows (label left, value right in large font, thin line under each):
+  "Za ponavljanje" (due count), "Novih kartica" (new in today's queue),
+  "Naučeno" ("<n> od <total>", learned = box >= 4), "Niz" ("<n> dan" / "<n> dana").
+- Big framed button "Počni (<due + new>)", or "Sve je ponovljeno" with the small line
+  "Nove kartice stižu svako jutro." when nothing is left.
+- Status line above the bottom buttons ("Preuzimam nove kartice...",
+  "Kartice preuzete u 07:05.", "Nema veze. Učim sa spremljenim karticama.").
+- Bottom buttons: "Osvježi" and "Zaklj. ekran: da" / "Zaklj. ekran: ne".
+- No cards at all: "Još nema kartica. Uključi Wi-Fi i dodirni Osvježi."
+
+==================================================================
+4. CARD SCREEN
+==================================================================
+- Header: framed "< Natrag" button, category label, progress "5/10" at the right, line.
+- Front in large font, word-wrapped, starting near the top.
+- Before reveal: one wide bottom button "Prikaži odgovor"; tapping anywhere on the card
+  also reveals.
+- After reveal: a short centered line, the answer in medium font, the example in small
+  font below it, and two bottom buttons "Ne znam" (left) and "Znam" (right).
+- Side buttons: first press reveals; then right/down/OK = "Znam", left/up = "Ne znam".
+  Back = home screen.
+
+==================================================================
+5. DONE SCREEN
+==================================================================
+- "Gotovo za danas!" (large), then "Znao si: <n>", "Za ponoviti: <n>",
+  "Niz: <n> dana", then small text "Nove kartice stižu svako jutro, a one koje nisi
+  znao vraćaju se sutra." Button "Natrag".
+
+==================================================================
+6. LOCK SCREEN (when enabled)
+==================================================================
+- "KARTICA DANA" (large) left, category label right, double line below.
+- One card from today's queue (a different one every hour: index = hour mod queue size;
+  if the queue is empty, the newest card): front in large font, then "Odgovor:" (small)
+  and the answer (medium) and example (small) lower on the screen.
+- Footer: "Danas za ponavljanje: <n> - otvori Kartice." or "Sve je ponovljeno za danas."
+- Reads only saved files; redraw every hour.
+
+==================================================================
+7. STYLE
+==================================================================
+- Black on white, thin lines and frames, no large filled black areas.
+- Fonts: small / medium / large only. Keep each screen well under 1000 draw commands.

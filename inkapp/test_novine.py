@@ -12,7 +12,7 @@ from lupa.lua54 import LuaRuntime
 
 ROOT = Path(__file__).resolve().parent
 APP = ROOT / "novine"
-IZDANJE = (ROOT.parent / "najnovije.txt").read_text(encoding="utf-8")
+IZDANJE = (ROOT / "test_izdanje.txt").read_text(encoding="utf-8")  # stalno izdanje od 25.11.2026.
 W, H = 480, 800
 CHAR_W = {"small": 10, "medium": 12, "large": 15}
 LINE_H = {"small": 20, "medium": 24, "large": 30}

@@ -1,4 +1,4 @@
--- SASTAVLJENO iz inkapp/src/common.lua i inkapp/src/lock.lua (sastavi.py) -- mijenjaj te datoteke.
+-- SASTAVLJENO iz inkapp/src/common.lua, lock.lua (sastavi.py) -- mijenjaj te datoteke.
 local N = (function()
 -- Zajednički dijelovi aplikacije (index.lua) i zaključanog ekrana (lockscreen.lua).
 -- sastavi.py ovo stavlja na početak obiju datoteka kao `local N = (function() ... end)()`,
@@ -247,3 +247,4 @@ end
 
 function on_tick() end
 function on_input() return false end
+

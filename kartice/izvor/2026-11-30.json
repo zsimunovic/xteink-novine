@@ -1,0 +1,63 @@
+{
+  "datum": "2026-11-30",
+  "kartice": [
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "¡Hola!",
+      "odgovor": "Bok! / Zdravo!",
+      "primjer": "¡Hola! ¿Qué tal? – Bok! Kako si?"
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Buenos días",
+      "odgovor": "Dobro jutro (i dobar dan do ručka)",
+      "primjer": "Buenos días, señora. – Dobro jutro, gospođo."
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "¿Cómo te llamas?",
+      "odgovor": "Kako se zoveš?",
+      "primjer": "¿Cómo te llamas? – Me llamo Ana. – Kako se zoveš? – Zovem se Ana."
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Kako se kaže: \"molim\" (kad nešto tražiš) i \"hvala\"?",
+      "odgovor": "por favor – molim; gracias – hvala",
+      "primjer": "Un café, por favor. Gracias. – Jednu kavu, molim. Hvala."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je token kod jezičnih modela?",
+      "odgovor": "Mali komad teksta (riječ ili dio riječi) s kojim model radi. Duljina teksta, ograničenja i cijena modela mjere se u tokenima."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Čemu služi upravitelj lozinki?",
+      "odgovor": "Šifrirano čuva sve lozinke iza jedne glavne lozinke i stvara jake, različite lozinke za svaku stranicu."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Koliko država članica ima Europska unija?",
+      "odgovor": "27, od izlaska Ujedinjenog Kraljevstva 2020. godine."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Koliko je potres magnitude 7,5 jači od potresa magnitude 6,5?",
+      "odgovor": "Oko 32 puta po oslobođenoj energiji, jer je ljestvica magnituda logaritamska."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Koja je stranka pobijedila na izborima u Španjolskoj 29. studenoga 2026.?",
+      "odgovor": "Konzervativna Narodna stranka (PP). Za većinu joj treba krajnje desni Vox."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Koliki udio stanovnika Hrvatske živi u vlastitoj nekretnini?",
+      "odgovor": "91 posto, treći najveći udio u EU-u."
+    }
+  ]
+}
