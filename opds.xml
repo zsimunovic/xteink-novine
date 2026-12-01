@@ -3,10 +3,22 @@
   <id>urn:uuid:24fd6140-46bc-5f0c-8599-61a1cd8e1ac5</id>
   <title>Novine</title>
   <subtitle>Dnevni pregled vijesti za Xteink</subtitle>
-  <updated>2026-11-30T05:11:27Z</updated>
+  <updated>2026-12-01T05:12:29Z</updated>
   <author><name>Jutarnji pregled</name></author>
   <link rel="self" href="https://zsimunovic.github.io/xteink-novine/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://zsimunovic.github.io/xteink-novine/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>Novine – 1. prosinca 2026.</title>
+    <id>urn:uuid:68c618f9-e752-55df-a0ed-21b0003b232b</id>
+    <updated>2026-12-01T05:00:00Z</updated>
+    <author><name>Jutarnji pregled</name></author>
+    <dc:language>hr</dc:language>
+    <dc:issued>2026-12-01</dc:issued>
+    <summary>Pedro Sánchez podnio je ostavku na mjesto glavnog tajnika španjolskih socijalista nakon izbornog poraza i neće preuzeti zastupnički mandat. • Pariški žalbeni sud potvrdio je Nicolasu Sarkozyju pet godina zatvora u slučaju libijskog financiranja kampanje; on se žali Kasacijskom sudu. • Anthropic je odgodio predtreniranje svojeg sljedećeg AI modela za najmanje šest tjedana, a Dario Amodei predlaže zakonska pravila za usporavanje najnaprednijih modela.</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://zsimunovic.github.io/xteink-novine/epub/Novine-2026-12-01.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://zsimunovic.github.io/xteink-novine/naslovnice/Novine-2026-12-01.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://zsimunovic.github.io/xteink-novine/naslovnice/Novine-2026-12-01.jpg" type="image/jpeg"/>
+  </entry>
   <entry>
     <title>Novine – 30. studenoga 2026.</title>
     <id>urn:uuid:de03e02f-7e40-56ff-913b-dbe176af127f</id>

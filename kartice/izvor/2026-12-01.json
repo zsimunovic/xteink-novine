@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-01",
+  "kartice": [
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Buenas noches",
+      "odgovor": "Laku noć / Dobra večer (kasno navečer)",
+      "primjer": "Buenas noches, hasta mañana. – Laku noć, do sutra."
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Mucho gusto [mučo gusto]",
+      "odgovor": "Drago mi je (pri upoznavanju)",
+      "primjer": "Me llamo Marko. Mucho gusto. – Zovem se Marko. Drago mi je."
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "¿De dónde eres?",
+      "odgovor": "Odakle si?",
+      "primjer": "¿De dónde eres? – Soy de Croacia. – Odakle si? – Iz Hrvatske sam."
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Kako se na španjolskom kaže \"Dobro jutro\"?",
+      "odgovor": "Buenos días",
+      "primjer": "Buenos días, ¿qué tal? – Dobro jutro, kako si?"
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je predtreniranje (pretraining) jezičnog modela?",
+      "odgovor": "Prva i najskuplja faza učenja: model na golemoj količini teksta uči predviđati sljedeći token. Nakon toga slijedi dodatno učenje za korisno i sigurno ponašanje."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što su \"težine\" (weights) AI modela?",
+      "odgovor": "Brojčani parametri naučeni tijekom treniranja; u njima je zapisano sve što model zna. Tko ih ukrade, ima kopiju modela."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Zašto je krv hobotnice plava?",
+      "odgovor": "Kisik prenosi hemocijanin, bjelančevina s bakrom, a ne hemoglobin sa željezom kao kod ljudi."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Koliki je cilj inflacije Europske središnje banke?",
+      "odgovor": "2 posto godišnje u srednjem roku."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Na koliko je zatvora Sarkozy osuđen u žalbenom postupku za libijski novac?",
+      "odgovor": "Na pet godina zatvora, 100.000 eura kazne i pet godina zabrane kandidiranja; žali se Kasacijskom sudu."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Zašto je Anthropic odgodio predtreniranje sljedećeg modela?",
+      "odgovor": "Da poboljša zaštitu težina modela i rad na usklađivanju (alignmentu); odgoda je najmanje šest tjedana, do siječnja."
+    }
+  ]
+}

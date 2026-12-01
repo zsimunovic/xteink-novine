@@ -1,0 +1,126 @@
+{
+  "datum": "2026-12-01",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 30. studenoga 2026.",
+  "vrijeme": "Prognoza za Zagreb jutros nije bila dostupna (izvor prognoze bio je nedostupan); provjerite meteo.hr.",
+  "ukratko": [
+    "Pedro Sánchez podnio je ostavku na mjesto glavnog tajnika španjolskih socijalista nakon izbornog poraza i neće preuzeti zastupnički mandat.",
+    "Pariški žalbeni sud potvrdio je Nicolasu Sarkozyju pet godina zatvora u slučaju libijskog financiranja kampanje; on se žali Kasacijskom sudu.",
+    "Anthropic je odgodio predtreniranje svojeg sljedećeg AI modela za najmanje šest tjedana, a Dario Amodei predlaže zakonska pravila za usporavanje najnaprednijih modela.",
+    "Izrael je odobrio pilot-ulazak međunarodnih stabilizacijskih snaga u Gazu, s jedinom zadaćom razoružavanja Hamasa.",
+    "Vlada je na telefonskoj sjednici donijela uredbe kojima nastavlja regulirati cijene goriva."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "Plenković uzvratio kritičarima",
+          "tekst": "Premijer Andrej Plenković odgovorio je kritičarima Vlade, posebno građanskoj inicijativi 'Gospić je naš dom', nakon što je njegova izjava o otpadu u Lici kao 'sitnici' izazvala ogorčenje. Poručio je da Vlada neće dopustiti da je 'lupaju kao vreću za boks' te da je spremna pomoći Gospiću, Lici i drugim dijelovima Hrvatske koji imaju probleme.",
+          "zasto": "Afera s nezakonito odloženim otpadom u Lici i dalje je jedna od glavnih političkih tema.",
+          "izvor": "Tportal"
+        },
+        {
+          "naslov": "Cijene goriva i dalje pod nadzorom",
+          "tekst": "Vlada je na 230. sjednici, održanoj telefonski, donijela uredbe kojima i dalje regulira cijene goriva. Prema HRV-u, cijene goriva od utorka padaju, a najviše pojeftinjuje plavi dizel.",
+          "zasto": "Nove cijene vrijede od danas na svim benzinskim postajama.",
+          "izvor": "Vlada RH, HRV"
+        },
+        {
+          "naslov": "Neobični preleti iznad Zadra",
+          "tekst": "Pet zrakoplova sa srpskim oznakama nadlijetalo je zadarsko područje usporednim, gotovo ravnim putanjama, pokazuju podaci servisa Flightradar24. Svrha letova nije poznata. Ministarstvo obrane poručilo je da nije nadležno za civilne letove i uputilo upite Hrvatskoj agenciji za civilno zrakoplovstvo i Hrvatskoj kontroli zračne plovidbe.",
+          "izvor": "Tportal, Dnevnik.hr, Net.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Igor Štimac u HTV-ovoj emisiji 'Otvoreno' rekao je da će u veljači 2027. predstaviti politički program za parlamentarne izbore 2028. U Vukovaru je održan forum o ulozi hrvatskih iseljenika u Domovinskom ratu. U Makarskoj je na gradilištu nakon pada s visine poginuo 58-godišnji radnik. Hrvatski ministar vanjskih poslova i njegov portugalski kolega zalažu se za obnovu izravnih letova između Zagreba i Lisabona.",
+          "izvor": "HRT, HRV, Index.hr"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "Sánchez se povlači s čela socijalista",
+          "tekst": "Dan nakon izbornog poraza Pedro Sánchez podnio je ostavku na mjesto glavnog tajnika Španjolske socijalističke radničke stranke (PSOE), koju će do izbora novog vodstva voditi privremena uprava. Prema Infobaeu, odrekao se i predsjedanja Socijalističkom internacionalom i neće preuzeti zastupnički mandat. PSOE je na izborima bio drugi, sa 116 mandata, a Narodna stranka i krajnje desni Vox zajedno imaju apsolutnu većinu.",
+          "zasto": "Završava se razdoblje jednog od najdugovječnijih socijalističkih čelnika u EU-u, a Španjolska skreće udesno.",
+          "izvor": "CNN en Español (EFE), Infobae"
+        },
+        {
+          "naslov": "Sarkozyju potvrđeno pet godina zatvora",
+          "tekst": "Pariški žalbeni sud potvrdio je osudu bivšeg francuskog predsjednika Nicolasa Sarkozyja za zločinačko udruživanje u slučaju libijskog financiranja kampanje 2007. i izrekao mu pet godina zatvora, 100.000 eura kazne i pet godina zabrane kandidiranja. Sud nije izdao nalog za uhićenje, pa Sarkozy zasad ne ide u zatvor. Oslobođen je optužbi za pasivnu korupciju i nezakonito financiranje kampanje. Najavio je žalbu Kasacijskom sudu, koja odgađa izvršenje presude.",
+          "izvor": "France 24, RTBF, franceinfo"
+        },
+        {
+          "naslov": "Prve međunarodne snage ulaze u Gazu",
+          "tekst": "Izraelski sigurnosni kabinet odobrio je pilot-ulazak Međunarodnih stabilizacijskih snaga (ISF) u Gazu, a jedina im je definirana zadaća razoružavanje Hamasa. Datum dolaska nije određen; planira se pilot-zona u Rafahu. Snage predvode SAD, a vojnike su obećali Maroko, Kosovo, Albanija, Kazahstan i Uganda. Izrael je sličan ulazak odobrio već u srpnju, ali je Netanyahu odobrenje povukao pod pritiskom krajnje desnih ministara.",
+          "zasto": "Riječ je o prvom konkretnom koraku američkog mirovnog plana za Gazu nakon višemjesečnog zastoja.",
+          "izvor": "Al Jazeera, The Hill, Times of Israel"
+        },
+        {
+          "naslov": "Moskva očekuje nove pregovore do kraja godine",
+          "tekst": "Glasnogovornik Kremlja Dmitrij Peskov izjavio je da Moskva očekuje novu rundu trostranih pregovora Ukrajine, SAD-a i Rusije prije kraja godine, ali datum nije određen. Ruski ministar vanjskih poslova Sergej Lavrov napisao je da je Rusija spremna na pregovore o trajnom miru, ali da neće zaustaviti vojne operacije tijekom razgovora, a prijedlog prekida vatre NATO-a i EU-a nazvao je predahom za Kijev.",
+          "izvor": "NV.ua, h.ua"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Švicarci su na referendumu podržali zabranu privatne upotrebe bučnih vatrometa. U Indiji je u sudaru kamiona i autobusa poginulo najmanje 26 ljudi. Ministri vanjskih poslova NATO-a sastaju se u srijedu u Bruxellesu. Pakistanska vojska najavila je slanje vojnika u Saudijsku Arabiju.",
+          "izvor": "Index.hr, Morning Star, Havana Times"
+        }
+      ]
+    },
+    {
+      "naziv": "Ekonomija i financije",
+      "clanci": [
+        {
+          "naslov": "Danas inflacija za eurozonu",
+          "tekst": "Eurostat danas u 11 sati objavljuje prvu procjenu inflacije u eurozoni za studeni. U listopadu je inflacija iznosila 4,0 posto, najviše od rujna 2023. i dvostruko više od cilja Europske središnje banke, a temeljna inflacija 2,6 posto. Analitičari za studeni očekuju oko 3,9 posto, a potpredsjednik ESB-a Boris Vujčić nedavno je rekao da su tržišna očekivanja trećeg povećanja kamatnih stopa vjerojatno točna ako ne bude iznenađenja.",
+          "zasto": "Novo povećanje kamata ESB-a u prosincu poskupjelo bi kredite s promjenjivom kamatom, ali i podiglo prinose na štednju.",
+          "izvor": "Trading Economics, Bloomberg, Euronews"
+        },
+        {
+          "naslov": "Banka Engleske upozorava na 'kružno' financiranje AI-ja",
+          "tekst": "Banka Engleske u izvješću o financijskoj stabilnosti opisuje financiranje umjetne inteligencije kao sve složenije, kružno i neprozirno: iste velike tvrtke istodobno su ulagači, kupci i dobavljači, pa je teško vidjeti gdje je rizik. Stručnjaci banke procjenjuju ukupnu moguću izloženost velikih pružatelja oblaka na nešto više od 4.000 milijardi dolara, a oni bi ove godine trebali izdati više od 305 milijardi dolara duga.",
+          "zasto": "Jedna od najvažnijih središnjih banaka otvoreno upozorava da bi se problemi u AI sektoru mogli prenijeti na cijeli financijski sustav.",
+          "izvor": "Bank of England, The Next Web"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Zagrebačka burza ušla je u zadnji dan studenoga u plusu: Crobex je prijepodne rastao 0,25 posto, na 4.450 bodova, a Crobex10 0,17 posto, na 2.937 bodova. Američka administracija predložila je prošloga tjedna nove carine za 14 trgovinskih partnera, među njima i EU, a javna rasprava zakazana je za 25. siječnja.",
+          "izvor": "Tportal, NPR"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "Anthropic odgađa sljedeći model",
+          "tekst": "Šef Anthropica Dario Amodei u eseju 'We Must Pace the Frontier, Part 2' objavio je da je tvrtka predtreniranje sljedećeg modela odgodila za najmanje šest tjedana, sa studenoga na siječanj, kako bi poboljšala zaštitu težina modela i kvalitetu rada na usklađivanju (alignmentu). Naglasio je da odluku nije potaknuo sigurnosni incident te da se odgoda može produljiti. Anthropic uvodi i 14-dnevno čekanje prije nego što novi vrhunski model koristi za istraživanja budućih modela, a Amodei predlaže zakon prema kojem bi ovlaštena agencija mogla testirati takve modele i odrediti razdoblje čekanja od 60 do 90 dana.",
+          "zasto": "Jedan od vodećih AI laboratorija sam usporava razvoj i traži zakonska pravila za cijelu industriju.",
+          "izvor": "CNBC, TechCrunch, Axios"
+        },
+        {
+          "naslov": "Google: pretrage bez treniranja AI-ja",
+          "tekst": "Google uvodi zasebnu postavku kojom korisnici mogu zadržati povijest pretraživanja, a isključiti njezino korištenje za treniranje generativnih AI modela. Dosad je jedini način bio potpuno isključiti povijest. Postavka se tijekom idućih mjeseci uvodi globalno, obuhvaća Pretraživanje, Karte i Shopping te vrijedi samo za buduću aktivnost.",
+          "zasto": "Tko ne želi da njegove pretrage treniraju Googleove AI modele, uskoro će to moći isključiti bez gubitka povijesti.",
+          "izvor": "Google, Android Authority, Gizmodo"
+        },
+        {
+          "naslov": "AWS re:Invent: AI agenti za programere",
+          "tekst": "U Las Vegasu je počela Amazonova konferencija re:Invent, koja traje do 4. prosinca. Prvog dana AWS je predstavio Project C2, alat koji kombinira AI agente i automatsko zaključivanje kako bi pronašao rijetke greške u kodu, obnovljeni Amplify za aplikacije koje grade agenti poput Claude Codea, Cursora i Kiroa te uredske alate Quick Docs, Sheets i Slides kojima cilja na Microsoft Office.",
+          "izvor": "SiliconANGLE, iTWire, The Stack"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Šef Nvidije Jensen Huang ovaj tjedan svjedoči pred američkim Kongresom, a glavni pravni savjetnik Tim Teter u srijedu na zatvorenoj sjednici odbora Zastupničkog doma. Glavni izvršni direktor AWS-a Matt Garman danas drži glavni govor na re:Inventu.",
+          "izvor": "BitDigest, SiliconANGLE"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Zanimljivost: Hobotnica ima tri srca i plavu krv. Dva srca tjeraju krv kroz škrge, a treće kroz ostatak tijela, pri čemu to treće prestaje kucati dok hobotnica pliva – zato radije puže po dnu nego što pliva. Krv joj je plava jer kisik ne prenosi hemoglobin sa željezom, kao kod nas, nego hemocijanin s bakrom, koji je bolji u hladnoj vodi siromašnoj kisikom."
+  }
+}

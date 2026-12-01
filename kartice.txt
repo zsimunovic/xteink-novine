@@ -1,4 +1,4 @@
-D|2026-11-30
+D|2026-12-01
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -43,3 +43,47 @@ C|2026-11-30-10
 K|vijesti
 P|Koliki udio stanovnika Hrvatske živi u vlastitoj nekretnini?
 O|91 posto, treći najveći udio u EU-u.
+C|2026-12-01-01
+K|jezik
+P|Buenas noches
+O|Laku noć / Dobra večer (kasno navečer)
+E|Buenas noches, hasta mañana. – Laku noć, do sutra.
+C|2026-12-01-02
+K|jezik
+P|Mucho gusto [mučo gusto]
+O|Drago mi je (pri upoznavanju)
+E|Me llamo Marko. Mucho gusto. – Zovem se Marko. Drago mi je.
+C|2026-12-01-03
+K|jezik
+P|¿De dónde eres?
+O|Odakle si?
+E|¿De dónde eres? – Soy de Croacia. – Odakle si? – Iz Hrvatske sam.
+C|2026-12-01-04
+K|jezik
+P|Kako se na španjolskom kaže "Dobro jutro"?
+O|Buenos días
+E|Buenos días, ¿qué tal? – Dobro jutro, kako si?
+C|2026-12-01-05
+K|ai
+P|Što je predtreniranje (pretraining) jezičnog modela?
+O|Prva i najskuplja faza učenja: model na golemoj količini teksta uči predviđati sljedeći token. Nakon toga slijedi dodatno učenje za korisno i sigurno ponašanje.
+C|2026-12-01-06
+K|ai
+P|Što su "težine" (weights) AI modela?
+O|Brojčani parametri naučeni tijekom treniranja; u njima je zapisano sve što model zna. Tko ih ukrade, ima kopiju modela.
+C|2026-12-01-07
+K|znanje
+P|Zašto je krv hobotnice plava?
+O|Kisik prenosi hemocijanin, bjelančevina s bakrom, a ne hemoglobin sa željezom kao kod ljudi.
+C|2026-12-01-08
+K|znanje
+P|Koliki je cilj inflacije Europske središnje banke?
+O|2 posto godišnje u srednjem roku.
+C|2026-12-01-09
+K|vijesti
+P|Na koliko je zatvora Sarkozy osuđen u žalbenom postupku za libijski novac?
+O|Na pet godina zatvora, 100.000 eura kazne i pet godina zabrane kandidiranja; žali se Kasacijskom sudu.
+C|2026-12-01-10
+K|vijesti
+P|Zašto je Anthropic odgodio predtreniranje sljedećeg modela?
+O|Da poboljša zaštitu težina modela i rad na usklađivanju (alignmentu); odgoda je najmanje šest tjedana, do siječnja.

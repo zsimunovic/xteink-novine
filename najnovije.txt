@@ -1,80 +1,71 @@
-D|2026-11-30
+D|2026-12-01
 N|Jutarnji pregled
-R|Vijesti od 29. studenoga 2026.
-V|Zagreb danas: oblačno i hladno, od -2 do 0 °C, bez oborina, udari vjetra do 26 km/h.
-G|2026-11-30T05:11:27Z
-U|Na izborima u Španjolskoj pobijedila je konzervativna Narodna stranka, a za većinu joj treba krajnje desni Vox – prvi put od Franca krajnja desnica mogla bi ući u vladu.
-U|Plenkovićeva izjava o otpadu u Lici kao 'sitnici' izazvala je ogorčenje građanske inicijative iz Gospića.
-U|Pregovori Netanyahua i Eisenkota o vladi nacionalnog jedinstva u Izraelu završili su bez dogovora.
-U|Potres magnitude 7,5 pogodio je Aleutske otoke uz Aljasku; izdano je upozorenje na tsunami.
-U|U Hrvatskoj 91 posto stanovnika živi u vlastitoj nekretnini, treći najveći udio u EU-u.
+R|Vijesti od 30. studenoga 2026.
+V|Prognoza za Zagreb jutros nije bila dostupna (izvor prognoze bio je nedostupan); provjerite meteo.hr.
+G|2026-12-01T05:12:29Z
+U|Pedro Sánchez podnio je ostavku na mjesto glavnog tajnika španjolskih socijalista nakon izbornog poraza i neće preuzeti zastupnički mandat.
+U|Pariški žalbeni sud potvrdio je Nicolasu Sarkozyju pet godina zatvora u slučaju libijskog financiranja kampanje; on se žali Kasacijskom sudu.
+U|Anthropic je odgodio predtreniranje svojeg sljedećeg AI modela za najmanje šest tjedana, a Dario Amodei predlaže zakonska pravila za usporavanje najnaprednijih modela.
+U|Izrael je odobrio pilot-ulazak međunarodnih stabilizacijskih snaga u Gazu, s jedinom zadaćom razoružavanja Hamasa.
+U|Vlada je na telefonskoj sjednici donijela uredbe kojima nastavlja regulirati cijene goriva.
 S|Hrvatska
-T|Ličani ogorčeni Plenkovićevom 'sitnicom'
-X|Građanska inicijativa 'Gospić je naš dom' uputila je otvoreno pismo premijeru Andreju Plenkoviću nakon njegova govora na 22. općem saboru HDZ-a u Šibeniku, u kojem je problem nezakonito odloženog otpada u Lici spomenuo kao primjer korištenja 'najmanje sitnice' za stvaranje dojma o katastrofi u Hrvatskoj. Ministrica zaštite okoliša Marija Vučković objasnila je na Facebooku zašto je pljeskala premijeru, a ličko-senjski župan Ernest Petry stao je u njegovu obranu poručivši da Lika nije ničija politička pozornica.
-Z|Slučaj otpada u Lici postao je politička tema koja pogađa i samu vladajuću stranku.
-I|Index.hr, N1, Jutarnji list
-T|Paus napušta IDS
-X|Dalibor Paus, nekadašnji predsjednik Istarskog demokratskog sabora, napušta stranku. Prema N1, njegov odlazak imat će posljedice i u Saboru.
-I|Index.hr, N1
-T|Miljenić traži strategiju za podatkovne centre
-X|Predstojnik Ureda predsjednika Republike Orsat Miljenić pozvao je na donošenje strategije za izgradnju velikih podatkovnih centara, uključujući golemi centar Pantheon AI. Rekao je da mu nitko ne zna reći jesu li podatkovni centri za Hrvatsku dobri ili ne te upozorio na rizik da se sve prepusti jednom ulagaču.
-Z|Pitanje velikih podatkovnih centara otvara teme struje, vode i prostora, kao i drugdje u Europi.
-I|Index.hr, N1
-T|Jak vjetar zatvorio dio A1, hladnije vrijeme stiže
-X|Zbog jakog vjetra autocesta A1 između čvorova Sveti Rok i Posedarje bila je zatvorena za sva vozila, a do Paga se neko vrijeme nije moglo ni mostom ni brodom. Prognostičari najavljuju još hladnije vrijeme, s temperaturama ponegdje i ispod -10 °C.
-I|Index.hr, N1
-T|Ukratko
-X|Država mora isplatiti 9.900 eura odštete osuđenom ubojici zbog neadekvatnih uvjeta u kaznionici u Lepoglavi. Odluka o izručenju Ukrajinca Volodimira Žuravljova Njemačkoj vraćena je na ponovno odlučivanje. Iz obiteljske kuće na zagrebačkoj Trešnjevci ukradeno je nekoliko stotina tisuća eura. Dvije smrti korisnika splitskog Centra Juraj Bonači otvorile su pitanje uvjeta skrbi. Nove stručne smjernice otvaraju put širem korištenju senzora za glukozu kod dijabetičara. U Bakru je izbio velik požar u skladištu drvne građe.
-I|N1, Index.hr, Jutarnji list
-S|Svijet
-T|Desnica pobijedila u Španjolskoj
-X|Konzervativna Narodna stranka (PP) Alberta Núñeza Feijóa pobijedila je na prijevremenim parlamentarnim izborima u Španjolskoj s 133 od 350 mjesta, a za vladu će joj trebati krajnje desni Vox, koji je prema preliminarnim rezultatima osvojio 53 mandata. Izlaznost je bila rekordno visoka. Feijóo je obećao rad i ozbiljnost, a premijer Pedro Sánchez rekao je da je to tužna noć za Španjolsku.
-Z|Krajnja desnica mogla bi prvi put od Francove diktature ući u španjolsku vladu, što mijenja odnos snaga u EU-u.
-I|N1, Jutarnji list, Index.hr, BBC
-T|Propali pregovori Netanyahua i Eisenkota
-X|Pregovori izraelskog premijera u ostavci Benjamina Netanyahua i centrističkog suparnika Gadija Eisenkota o vladi nacionalnog jedinstva završili su bez dogovora, a novi razgovori nisu planirani. Izraelsko tužiteljstvo prvi put prema novom, kontroverznom zakonu traži smrtnu kaznu za Palestinca optuženog za ubojstvo doseljenika.
-I|N1, Index.hr, BBC
-T|Zelenski spreman na kompromis, Meloni ljuta na Kijev
-X|Ukrajinski predsjednik Volodimir Zelenski rekao je da je Ukrajina spremna na velik kompromis s Rusijom koji bi podrazumijevao prekid vatre duž sadašnje crte bojišnice, uz uvjete. Kremlj tvrdi da europske zemlje ometaju mirovne napore. Ukrajinski napad na ruske brodove u Libiji izazvao je napetosti s Rimom, a talijanska premijerka Giorgia Meloni poručila je Zelenskom da joj je prekipjelo. U ruskim napadima na Harkiv ozlijeđeno je devet osoba.
-I|N1, Index.hr
-T|Potres od 7,5 kod Aljaske, upozorenje na tsunami
-X|Potres magnitude 7,5 pogodio je Aleutske otoke uz obalu Aljaske, a američka Nacionalna uprava za oceane i atmosferu (NOAA) izdala je upozorenje na tsunami.
-I|Tportal (Reuters)
-T|Ukratko
-X|U Tirani su tisuće ljudi drugi dan zaredom prosvjedovale tražeći ostavku premijera Edija Rame; policija je upotrijebila suzavac, vodene topove i gumene metke. Ljubljana nakon 20 godina ima novog gradonačelnika, Luku Meseca iz Ljevice, koji je porazio Zorana Jankovića. Švicarci su na referendumu podržali ublažavanje pravila o izvozu oružja i zabranu privatnih bučnih vatrometa. Švedski centristi podržat će manjinsku vladu, čime Ulf Kristersson dobiva drugi mandat. Kim Jong Un posjetit će Kinu na poziv Xi Jinpinga. Na Kretu je od petka brodovima stiglo oko 2.000 migranata. Bivšem filipinskom predsjedniku Rodrigu Duterteu počinje suđenje u Haagu za zločine protiv čovječnosti. Izvanredni predsjednički izbori u Srbiji 27. prosinca koštat će 14,85 milijuna eura.
-I|N1, Index.hr, Jutarnji list, BBC, Tportal
-S|Ekonomija i financije
-T|91 posto Hrvata živi u vlastitom domu
-X|U Hrvatskoj je 2025. godine 91 posto stanovnika živjelo u kući ili stanu u vlasništvu svojeg kućanstva, što je treći najveći udio u Europskoj uniji. Hrvatska je ujedno imala drugi najniži udio troškova stanovanja u raspoloživom dohotku.
-Z|Visok udio vlasnika objašnjava malo tržište najma i osjetljivost kućanstava na cijene nekretnina.
+T|Plenković uzvratio kritičarima
+X|Premijer Andrej Plenković odgovorio je kritičarima Vlade, posebno građanskoj inicijativi 'Gospić je naš dom', nakon što je njegova izjava o otpadu u Lici kao 'sitnici' izazvala ogorčenje. Poručio je da Vlada neće dopustiti da je 'lupaju kao vreću za boks' te da je spremna pomoći Gospiću, Lici i drugim dijelovima Hrvatske koji imaju probleme.
+Z|Afera s nezakonito odloženim otpadom u Lici i dalje je jedna od glavnih političkih tema.
 I|Tportal
-T|Riječka luka privlači ulagače
-X|Uz rast prometa tereta raste i interes za poslove tegljenja u riječkoj luci, a iz odluke DKOM-a, koji je zaustavio postupak, vidljivo je da je zainteresiran i danski Svitzer. Končar na terminalima riječke luke gradi sustav napajanja brodova s kopna kakvih u Europi ima tek nekoliko.
-I|Tportal, Poslovni dnevnik
-T|Božićne isplate i mirovinske izmjene
-X|Korisnici inkluzivnog dodatka u dijelu gradova uoči blagdana dobit će jednokratnu pomoć od 720 ili 480 eura; negdje se isplaćuje automatski, a negdje treba podnijeti zahtjev s dokumentacijom. Zakonskim izmjenama precizira se i kako se određuje mirovina osiguranicima drugog mirovinskog stupa koji ostvaruju pravo po posebnim propisima.
-Z|Tko prima inkluzivni dodatak, neka provjeri u svom gradu treba li predati zahtjev.
-I|Poslovni dnevnik
+T|Cijene goriva i dalje pod nadzorom
+X|Vlada je na 230. sjednici, održanoj telefonski, donijela uredbe kojima i dalje regulira cijene goriva. Prema HRV-u, cijene goriva od utorka padaju, a najviše pojeftinjuje plavi dizel.
+Z|Nove cijene vrijede od danas na svim benzinskim postajama.
+I|Vlada RH, HRV
+T|Neobični preleti iznad Zadra
+X|Pet zrakoplova sa srpskim oznakama nadlijetalo je zadarsko područje usporednim, gotovo ravnim putanjama, pokazuju podaci servisa Flightradar24. Svrha letova nije poznata. Ministarstvo obrane poručilo je da nije nadležno za civilne letove i uputilo upite Hrvatskoj agenciji za civilno zrakoplovstvo i Hrvatskoj kontroli zračne plovidbe.
+I|Tportal, Dnevnik.hr, Net.hr
 T|Ukratko
-X|Crobex je prošloga tjedna porastao 0,53 posto, na 4.439 bodova, a Crobex10 0,59 posto, na 2.932 boda. Hrvatski poljoprivrednici upozoravaju na pad dohotka i rast troškova proizvodnje. Šef Međunarodne agencije za energiju Fatih Birol upozorava da bi oštra zima mogla dodatno podići cijene energije u Europi. Zračna luka Zagreb bilježi usporavanje prometa, ali planira proširenje terminala. Dolarov indeks ojačao je peti tjedan zaredom. EU će do 2030. odgoditi stroži izračun emisija za plug-in hibride.
-I|Poslovni dnevnik, N1, BBC, Index.hr
+X|Igor Štimac u HTV-ovoj emisiji 'Otvoreno' rekao je da će u veljači 2027. predstaviti politički program za parlamentarne izbore 2028. U Vukovaru je održan forum o ulozi hrvatskih iseljenika u Domovinskom ratu. U Makarskoj je na gradilištu nakon pada s visine poginuo 58-godišnji radnik. Hrvatski ministar vanjskih poslova i njegov portugalski kolega zalažu se za obnovu izravnih letova između Zagreba i Lisabona.
+I|HRT, HRV, Index.hr
+S|Svijet
+T|Sánchez se povlači s čela socijalista
+X|Dan nakon izbornog poraza Pedro Sánchez podnio je ostavku na mjesto glavnog tajnika Španjolske socijalističke radničke stranke (PSOE), koju će do izbora novog vodstva voditi privremena uprava. Prema Infobaeu, odrekao se i predsjedanja Socijalističkom internacionalom i neće preuzeti zastupnički mandat. PSOE je na izborima bio drugi, sa 116 mandata, a Narodna stranka i krajnje desni Vox zajedno imaju apsolutnu većinu.
+Z|Završava se razdoblje jednog od najdugovječnijih socijalističkih čelnika u EU-u, a Španjolska skreće udesno.
+I|CNN en Español (EFE), Infobae
+T|Sarkozyju potvrđeno pet godina zatvora
+X|Pariški žalbeni sud potvrdio je osudu bivšeg francuskog predsjednika Nicolasa Sarkozyja za zločinačko udruživanje u slučaju libijskog financiranja kampanje 2007. i izrekao mu pet godina zatvora, 100.000 eura kazne i pet godina zabrane kandidiranja. Sud nije izdao nalog za uhićenje, pa Sarkozy zasad ne ide u zatvor. Oslobođen je optužbi za pasivnu korupciju i nezakonito financiranje kampanje. Najavio je žalbu Kasacijskom sudu, koja odgađa izvršenje presude.
+I|France 24, RTBF, franceinfo
+T|Prve međunarodne snage ulaze u Gazu
+X|Izraelski sigurnosni kabinet odobrio je pilot-ulazak Međunarodnih stabilizacijskih snaga (ISF) u Gazu, a jedina im je definirana zadaća razoružavanje Hamasa. Datum dolaska nije određen; planira se pilot-zona u Rafahu. Snage predvode SAD, a vojnike su obećali Maroko, Kosovo, Albanija, Kazahstan i Uganda. Izrael je sličan ulazak odobrio već u srpnju, ali je Netanyahu odobrenje povukao pod pritiskom krajnje desnih ministara.
+Z|Riječ je o prvom konkretnom koraku američkog mirovnog plana za Gazu nakon višemjesečnog zastoja.
+I|Al Jazeera, The Hill, Times of Israel
+T|Moskva očekuje nove pregovore do kraja godine
+X|Glasnogovornik Kremlja Dmitrij Peskov izjavio je da Moskva očekuje novu rundu trostranih pregovora Ukrajine, SAD-a i Rusije prije kraja godine, ali datum nije određen. Ruski ministar vanjskih poslova Sergej Lavrov napisao je da je Rusija spremna na pregovore o trajnom miru, ali da neće zaustaviti vojne operacije tijekom razgovora, a prijedlog prekida vatre NATO-a i EU-a nazvao je predahom za Kijev.
+I|NV.ua, h.ua
+T|Ukratko
+X|Švicarci su na referendumu podržali zabranu privatne upotrebe bučnih vatrometa. U Indiji je u sudaru kamiona i autobusa poginulo najmanje 26 ljudi. Ministri vanjskih poslova NATO-a sastaju se u srijedu u Bruxellesu. Pakistanska vojska najavila je slanje vojnika u Saudijsku Arabiju.
+I|Index.hr, Morning Star, Havana Times
+S|Ekonomija i financije
+T|Danas inflacija za eurozonu
+X|Eurostat danas u 11 sati objavljuje prvu procjenu inflacije u eurozoni za studeni. U listopadu je inflacija iznosila 4,0 posto, najviše od rujna 2023. i dvostruko više od cilja Europske središnje banke, a temeljna inflacija 2,6 posto. Analitičari za studeni očekuju oko 3,9 posto, a potpredsjednik ESB-a Boris Vujčić nedavno je rekao da su tržišna očekivanja trećeg povećanja kamatnih stopa vjerojatno točna ako ne bude iznenađenja.
+Z|Novo povećanje kamata ESB-a u prosincu poskupjelo bi kredite s promjenjivom kamatom, ali i podiglo prinose na štednju.
+I|Trading Economics, Bloomberg, Euronews
+T|Banka Engleske upozorava na 'kružno' financiranje AI-ja
+X|Banka Engleske u izvješću o financijskoj stabilnosti opisuje financiranje umjetne inteligencije kao sve složenije, kružno i neprozirno: iste velike tvrtke istodobno su ulagači, kupci i dobavljači, pa je teško vidjeti gdje je rizik. Stručnjaci banke procjenjuju ukupnu moguću izloženost velikih pružatelja oblaka na nešto više od 4.000 milijardi dolara, a oni bi ove godine trebali izdati više od 305 milijardi dolara duga.
+Z|Jedna od najvažnijih središnjih banaka otvoreno upozorava da bi se problemi u AI sektoru mogli prenijeti na cijeli financijski sustav.
+I|Bank of England, The Next Web
+T|Ukratko
+X|Zagrebačka burza ušla je u zadnji dan studenoga u plusu: Crobex je prijepodne rastao 0,25 posto, na 4.450 bodova, a Crobex10 0,17 posto, na 2.937 bodova. Američka administracija predložila je prošloga tjedna nove carine za 14 trgovinskih partnera, među njima i EU, a javna rasprava zakazana je za 25. siječnja.
+I|Tportal, NPR
 S|Tehnologija i AI
-T|Hakiran upravitelj lozinki pCloud Pass
-X|Tvrtka pCloud potvrdila je kibernetički napad na svoj upravitelj lozinki pCloud Pass nakon što su korisnici dobili obavijesti o prijavi nepoznatog uređaja unatoč uključenoj dvofaktorskoj autentifikaciji. Developer igre RuneScape, Jagex, potvrdio je proboj u kojem su otkrivene e-adrese milijuna igrača te moguće hashirane lozinke i podaci autentifikatora, i savjetuje svima da odmah promijene lozinku. New Balance Japan prijavio je curenje 3,74 milijuna zapisa o kupcima iz web-trgovine.
-Z|Korisnici pCloud Passa i RuneScapea trebali bi odmah promijeniti lozinke.
-I|Bug, The Verge, BleepingComputer
-T|Hrvatska pri dnu EU-a po spremnosti za AI
-X|Novi indeks gospodarskog kapaciteta za umjetnu inteligenciju stavlja Hrvatsku na 23. mjesto od 27 članica EU-a, s 0,20 boda, što je nešto više od polovice prosjeka Unije. Iza nje su samo Latvija, Rumunjska, Grčka i Bugarska.
-Z|Pokazuje koliko Hrvatska zaostaje u ulaganjima i kapacitetima za AI.
-I|Bug
-T|Jensen Huang pred Kongresom
-X|Šef Nvidije Jensen Huang ovaj bi tjedan trebao svjedočiti pred oba doma američkog Kongresa, a glavni pravni savjetnik Tim Teter u srijedu na zatvorenoj sjednici odbora Zastupničkog doma. Povratak Huanga na čelo Nvidije potaknuo je oporavak tehnološkog sektora i rast svjetskih burzi. O Nvidiji se na Hacker Newsu raspravlja i zbog navoda o krijumčarenju njezinih čipova u Kinu.
-Z|Nvidia je u središtu rasprava o izvozu AI čipova i sigurnosti.
-I|The Verge, Poslovni dnevnik, Hacker News
-T|Poljska kupuje Palantirov vojni AI
-X|Varšava je potpisala petogodišnji ugovor vrijedan oko 260 milijuna eura za Palantirov vojni AI sustav Maven. Istodobno Francuska, Njemačka, Nizozemska i Danska traže načine da se riješe istog dobavljača, a više od 120 sindikata i udruga traži da ga se izbaci iz javnih natječaja u Europi.
-I|Bug
+T|Anthropic odgađa sljedeći model
+X|Šef Anthropica Dario Amodei u eseju 'We Must Pace the Frontier, Part 2' objavio je da je tvrtka predtreniranje sljedećeg modela odgodila za najmanje šest tjedana, sa studenoga na siječanj, kako bi poboljšala zaštitu težina modela i kvalitetu rada na usklađivanju (alignmentu). Naglasio je da odluku nije potaknuo sigurnosni incident te da se odgoda može produljiti. Anthropic uvodi i 14-dnevno čekanje prije nego što novi vrhunski model koristi za istraživanja budućih modela, a Amodei predlaže zakon prema kojem bi ovlaštena agencija mogla testirati takve modele i odrediti razdoblje čekanja od 60 do 90 dana.
+Z|Jedan od vodećih AI laboratorija sam usporava razvoj i traži zakonska pravila za cijelu industriju.
+I|CNBC, TechCrunch, Axios
+T|Google: pretrage bez treniranja AI-ja
+X|Google uvodi zasebnu postavku kojom korisnici mogu zadržati povijest pretraživanja, a isključiti njezino korištenje za treniranje generativnih AI modela. Dosad je jedini način bio potpuno isključiti povijest. Postavka se tijekom idućih mjeseci uvodi globalno, obuhvaća Pretraživanje, Karte i Shopping te vrijedi samo za buduću aktivnost.
+Z|Tko ne želi da njegove pretrage treniraju Googleove AI modele, uskoro će to moći isključiti bez gubitka povijesti.
+I|Google, Android Authority, Gizmodo
+T|AWS re:Invent: AI agenti za programere
+X|U Las Vegasu je počela Amazonova konferencija re:Invent, koja traje do 4. prosinca. Prvog dana AWS je predstavio Project C2, alat koji kombinira AI agente i automatsko zaključivanje kako bi pronašao rijetke greške u kodu, obnovljeni Amplify za aplikacije koje grade agenti poput Claude Codea, Cursora i Kiroa te uredske alate Quick Docs, Sheets i Slides kojima cilja na Microsoft Office.
+I|SiliconANGLE, iTWire, The Stack
 T|Ukratko
-X|Pakistanski astronaut Muhammad Zeeshan Ali, prvi strani državljanin na kineskoj postaji Tiangong, vratio se na Zemlju s dvojicom kineskih kolega. Falcon 9 lansirao je teretni brod Cygnus XL s više od pet tona tereta za ISS. Američka vojska nudi zemljišta u devet baza za podatkovne centre i energetske projekte. Samsung razvija prvog humanoidnog robota koji bi trebao biti predstavljen na CES-u. Apple bi masovnu proizvodnju iPhonea 18 i 18e navodno mogao započeti tek početkom siječnja.
-I|Tportal, Space.com, Bug, Poslovni dnevnik
-K|Pojam dana – dvofaktorska autentifikacija: način prijave u kojem uz lozinku (nešto što znate) morate dokazati i drugi čimbenik, najčešće nešto što imate, poput mobitela s aplikacijom za kodove ili sigurnosnog ključa. Ideja je da ukradena lozinka sama po sebi napadaču nije dovoljna. Kodovi poslani SMS-om slabiji su od aplikacija i fizičkih ključeva jer se mogu presresti ili preusmjeriti. Ni 2FA nije savršena zaštita, kako pokazuje današnji slučaj pCloud Passa, ali znatno otežava većinu napada na korisničke račune.
+X|Šef Nvidije Jensen Huang ovaj tjedan svjedoči pred američkim Kongresom, a glavni pravni savjetnik Tim Teter u srijedu na zatvorenoj sjednici odbora Zastupničkog doma. Glavni izvršni direktor AWS-a Matt Garman danas drži glavni govor na re:Inventu.
+I|BitDigest, SiliconANGLE
+K|Zanimljivost: Hobotnica ima tri srca i plavu krv. Dva srca tjeraju krv kroz škrge, a treće kroz ostatak tijela, pri čemu to treće prestaje kucati dok hobotnica pliva – zato radije puže po dnu nego što pliva. Krv joj je plava jer kisik ne prenosi hemoglobin sa željezom, kao kod nas, nego hemocijanin s bakrom, koji je bolji u hladnoj vodi siromašnoj kisikom.
