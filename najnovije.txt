@@ -1,71 +1,68 @@
-D|2026-12-01
+D|2026-12-02
 N|Jutarnji pregled
-R|Vijesti od 30. studenoga 2026.
-V|Prognoza za Zagreb jutros nije bila dostupna (izvor prognoze bio je nedostupan); provjerite meteo.hr.
-G|2026-12-01T05:12:29Z
-U|Pedro Sánchez podnio je ostavku na mjesto glavnog tajnika španjolskih socijalista nakon izbornog poraza i neće preuzeti zastupnički mandat.
-U|Pariški žalbeni sud potvrdio je Nicolasu Sarkozyju pet godina zatvora u slučaju libijskog financiranja kampanje; on se žali Kasacijskom sudu.
-U|Anthropic je odgodio predtreniranje svojeg sljedećeg AI modela za najmanje šest tjedana, a Dario Amodei predlaže zakonska pravila za usporavanje najnaprednijih modela.
-U|Izrael je odobrio pilot-ulazak međunarodnih stabilizacijskih snaga u Gazu, s jedinom zadaćom razoružavanja Hamasa.
-U|Vlada je na telefonskoj sjednici donijela uredbe kojima nastavlja regulirati cijene goriva.
+R|Vijesti od 1. prosinca 2026.
+V|Zagreb danas: sunčano i hladno, ujutro od -7 do -4 °C, danju 0–2 °C, mjestimice jutarnja magla. Upozorenje: žuto zbog hladnoće do četvrtka; od petka toplije, danju oko 5 °C.
+G|2026-12-02T05:13:14Z
+U|Sabor je izglasao državni proračun za 2027. s 82 glasa za i 63 protiv; planirani manjak je 4,18 milijardi eura.
+U|Usvojen je porezni paket: od 1. siječnja 2027. ukida se porez na većinu mirovina, a za 2026. uvodi se jednokratni porez od 50 posto na ekstraprofit.
+U|Inflacija u eurozoni u studenome je pala na 3,7 posto, s 4,0 posto u listopadu, i bila je niža od očekivanja.
+U|Estonija je zatvorila cestovne granične prijelaze s Rusijom nakon što je Moskvu optužila za pokušaj sabotaže estonske obrambene industrije.
+U|DHMZ je zbog hladnog vala izdao upozorenja za Zagreb i velik dio kontinentalne Hrvatske; na Medvednici je izmjereno -9 °C.
 S|Hrvatska
-T|Plenković uzvratio kritičarima
-X|Premijer Andrej Plenković odgovorio je kritičarima Vlade, posebno građanskoj inicijativi 'Gospić je naš dom', nakon što je njegova izjava o otpadu u Lici kao 'sitnici' izazvala ogorčenje. Poručio je da Vlada neće dopustiti da je 'lupaju kao vreću za boks' te da je spremna pomoći Gospiću, Lici i drugim dijelovima Hrvatske koji imaju probleme.
-Z|Afera s nezakonito odloženim otpadom u Lici i dalje je jedna od glavnih političkih tema.
-I|Tportal
-T|Cijene goriva i dalje pod nadzorom
-X|Vlada je na 230. sjednici, održanoj telefonski, donijela uredbe kojima i dalje regulira cijene goriva. Prema HRV-u, cijene goriva od utorka padaju, a najviše pojeftinjuje plavi dizel.
-Z|Nove cijene vrijede od danas na svim benzinskim postajama.
-I|Vlada RH, HRV
-T|Neobični preleti iznad Zadra
-X|Pet zrakoplova sa srpskim oznakama nadlijetalo je zadarsko područje usporednim, gotovo ravnim putanjama, pokazuju podaci servisa Flightradar24. Svrha letova nije poznata. Ministarstvo obrane poručilo je da nije nadležno za civilne letove i uputilo upite Hrvatskoj agenciji za civilno zrakoplovstvo i Hrvatskoj kontroli zračne plovidbe.
-I|Tportal, Dnevnik.hr, Net.hr
+T|Sabor izglasao proračun za 2027.
+X|Hrvatski sabor u utorak je izglasao državni proračun za 2027. s 82 glasa za i 63 protiv. Planirani manjak iznosi 4,18 milijardi eura, a Vlada očekuje realni rast BDP-a od 2,1 posto. Za proračun su glasala i trojica oporbenih zastupnika. Vlada je prihvatila tri amandmana NPS-a, među njima za školu u Ludbregu i studentski dom u Čakovcu. Oporba je upozoravala na pogrešan ekonomski smjer.
+Z|Proračun određuje koliko će država sljedeće godine trošiti i koliko će se zadužiti.
+I|Dnevnik.hr, Novi list, Glas Slavonije
+T|Hladni val i upozorenja DHMZ-a
+X|Državni hidrometeorološki zavod izdao je žuto upozorenje zbog hladnoće za Zagreb, Osijek, Karlovac, Gospić i Rijeku, od utorka do četvrtka. Na Medvednici je izmjereno minus devet stupnjeva. U sezonskoj prognozi DHMZ navodi da bi cijela zima 2026./27. mogla biti blaža od prosjeka, ali da će početak prosinca u većem dijelu Hrvatske biti hladniji nego inače.
+Z|Vrlo niske jutarnje temperature umjereni su rizik za zdravlje, posebno za starije i kronične bolesnike.
+I|Net.hr, Tportal, Glas Istre
+T|Uhićen gradonačelnik Knina
+X|Policija je u utorak uhitila gradonačelnika Knina. Četvorica muškaraca osumnjičena su za gospodarski kriminal, a prema policiji u bivšem komunalnom poduzeću izmišljeno je radno mjesto i namješteni su koeficijenti za plaće. Prema Tportalu, gradonačelnik ide u istražni zatvor.
+I|Tportal, Index.hr
 T|Ukratko
-X|Igor Štimac u HTV-ovoj emisiji 'Otvoreno' rekao je da će u veljači 2027. predstaviti politički program za parlamentarne izbore 2028. U Vukovaru je održan forum o ulozi hrvatskih iseljenika u Domovinskom ratu. U Makarskoj je na gradilištu nakon pada s visine poginuo 58-godišnji radnik. Hrvatski ministar vanjskih poslova i njegov portugalski kolega zalažu se za obnovu izravnih letova između Zagreba i Lisabona.
-I|HRT, HRV, Index.hr
+X|Sabor je razriješio Tatjanu Vlašić dužnosti zamjenice pravobraniteljice za djecu i na prijedlog pravobraniteljice imenovao Nikolinu Patalen; izmijenjen je i Zakon o obnovi. Britansko ministarstvo vanjskih poslova u savjetima za putovanja u Hrvatsku navodi da bi božićni sajmovi i veća okupljanja mogli biti meta terorista, uz napomenu da Hrvatska nema nedavnu povijest takvih napada. Gorivo je u Sloveniji već tjednima osjetno jeftinije nego u Hrvatskoj.
+I|Novi list, Tportal, Index.hr
 S|Svijet
-T|Sánchez se povlači s čela socijalista
-X|Dan nakon izbornog poraza Pedro Sánchez podnio je ostavku na mjesto glavnog tajnika Španjolske socijalističke radničke stranke (PSOE), koju će do izbora novog vodstva voditi privremena uprava. Prema Infobaeu, odrekao se i predsjedanja Socijalističkom internacionalom i neće preuzeti zastupnički mandat. PSOE je na izborima bio drugi, sa 116 mandata, a Narodna stranka i krajnje desni Vox zajedno imaju apsolutnu većinu.
-Z|Završava se razdoblje jednog od najdugovječnijih socijalističkih čelnika u EU-u, a Španjolska skreće udesno.
-I|CNN en Español (EFE), Infobae
-T|Sarkozyju potvrđeno pet godina zatvora
-X|Pariški žalbeni sud potvrdio je osudu bivšeg francuskog predsjednika Nicolasa Sarkozyja za zločinačko udruživanje u slučaju libijskog financiranja kampanje 2007. i izrekao mu pet godina zatvora, 100.000 eura kazne i pet godina zabrane kandidiranja. Sud nije izdao nalog za uhićenje, pa Sarkozy zasad ne ide u zatvor. Oslobođen je optužbi za pasivnu korupciju i nezakonito financiranje kampanje. Najavio je žalbu Kasacijskom sudu, koja odgađa izvršenje presude.
-I|France 24, RTBF, franceinfo
-T|Prve međunarodne snage ulaze u Gazu
-X|Izraelski sigurnosni kabinet odobrio je pilot-ulazak Međunarodnih stabilizacijskih snaga (ISF) u Gazu, a jedina im je definirana zadaća razoružavanje Hamasa. Datum dolaska nije određen; planira se pilot-zona u Rafahu. Snage predvode SAD, a vojnike su obećali Maroko, Kosovo, Albanija, Kazahstan i Uganda. Izrael je sličan ulazak odobrio već u srpnju, ali je Netanyahu odobrenje povukao pod pritiskom krajnje desnih ministara.
-Z|Riječ je o prvom konkretnom koraku američkog mirovnog plana za Gazu nakon višemjesečnog zastoja.
-I|Al Jazeera, The Hill, Times of Israel
-T|Moskva očekuje nove pregovore do kraja godine
-X|Glasnogovornik Kremlja Dmitrij Peskov izjavio je da Moskva očekuje novu rundu trostranih pregovora Ukrajine, SAD-a i Rusije prije kraja godine, ali datum nije određen. Ruski ministar vanjskih poslova Sergej Lavrov napisao je da je Rusija spremna na pregovore o trajnom miru, ali da neće zaustaviti vojne operacije tijekom razgovora, a prijedlog prekida vatre NATO-a i EU-a nazvao je predahom za Kijev.
-I|NV.ua, h.ua
+T|Estonija zatvorila granicu s Rusijom
+X|Estonija je obustavila promet na cestovnim graničnim prijelazima s Rusijom, među njima u Narvi, Koiduli, Luhamai i Saatseu, nakon što je Kremlj optužila za osujećenu zavjeru protiv estonske obrambene industrije. Vlasti navode pokušaje sabotaže i paleža usmjerene na proizvođače dronova i vojne robotike. Prema dijelu izvora, zatvaranje traje najmanje šest mjeseci, nakon čega će se procijeniti može li se promet obnoviti. Moskva negira umiješanost. Stanovnici Narve kažu da im zatvaranje otežava život, a dio etničkih Rusa u Estoniji odvojen je od obitelji.
+Z|Riječ je o najoštrijem potezu neke članice EU-a i NATO-a zbog ruskih sabotaža na njezinu teritoriju.
+I|AP, Washington Post, UPI
+T|Španjolska: PP i Vox kreću u pregovore
+X|Konzervativna Narodna stranka (PP) trebala bi započeti pregovore o koaliciji s krajnje desnim Voxom, nakon što su dvije stranke na nedjeljnim parlamentarnim izborima zajedno osvojile apsolutnu većinu. Pedro Sánchez dan ranije podnio je ostavku na čelu socijalista.
+Z|Vox, koji dosad nije bio u nacionalnoj vladi, mogao bi prvi put ući u nju.
+I|10 Things Global News, Infobae
+T|Rusija pristala na europsku ulogu u pregovorima?
+X|Kremlj očekuje novu rundu trostranih pregovora Ukrajine, SAD-a i Rusije do kraja godine, ali datum nije dogovoren. Prema ukrajinskim medijima, Rusija je pristala da u sljedećoj rundi, koja bi se mogla održati početkom prosinca, sudjeluju i europski predstavnici. U prethodnoj rundi u Abu Dhabiju predstavnici Ujedinjene Kraljevine, Njemačke, Francuske, Italije i Europske komisije sastali su se s ukrajinskom i američkom delegacijom, ali zbog ruskog protivljenja nisu službeno sudjelovali.
+I|NV.ua, UNN
 T|Ukratko
-X|Švicarci su na referendumu podržali zabranu privatne upotrebe bučnih vatrometa. U Indiji je u sudaru kamiona i autobusa poginulo najmanje 26 ljudi. Ministri vanjskih poslova NATO-a sastaju se u srijedu u Bruxellesu. Pakistanska vojska najavila je slanje vojnika u Saudijsku Arabiju.
-I|Index.hr, Morning Star, Havana Times
+X|Glavni tajnik UN-a António Guterres osudio je napade izraelskih doseljenika na crkve na okupiranoj Zapadnoj obali, među njima palež crkve u palestinskom selu Taybeh. U Buniji u DR Kongu podijeljene su prve doze cjepiva protiv ebole soja Bundibugyo u sklopu kliničkog ispitivanja. Američka vojska u napadu na brod za koji tvrdi da je prevozio drogu u Karibima ubila je šest osoba. Donald Trump ponovio je da ne traži sporazum s iranskom vladom.
+I|UN News, Foreign Exchanges
 S|Ekonomija i financije
-T|Danas inflacija za eurozonu
-X|Eurostat danas u 11 sati objavljuje prvu procjenu inflacije u eurozoni za studeni. U listopadu je inflacija iznosila 4,0 posto, najviše od rujna 2023. i dvostruko više od cilja Europske središnje banke, a temeljna inflacija 2,6 posto. Analitičari za studeni očekuju oko 3,9 posto, a potpredsjednik ESB-a Boris Vujčić nedavno je rekao da su tržišna očekivanja trećeg povećanja kamatnih stopa vjerojatno točna ako ne bude iznenađenja.
-Z|Novo povećanje kamata ESB-a u prosincu poskupjelo bi kredite s promjenjivom kamatom, ali i podiglo prinose na štednju.
-I|Trading Economics, Bloomberg, Euronews
-T|Banka Engleske upozorava na 'kružno' financiranje AI-ja
-X|Banka Engleske u izvješću o financijskoj stabilnosti opisuje financiranje umjetne inteligencije kao sve složenije, kružno i neprozirno: iste velike tvrtke istodobno su ulagači, kupci i dobavljači, pa je teško vidjeti gdje je rizik. Stručnjaci banke procjenjuju ukupnu moguću izloženost velikih pružatelja oblaka na nešto više od 4.000 milijardi dolara, a oni bi ove godine trebali izdati više od 305 milijardi dolara duga.
-Z|Jedna od najvažnijih središnjih banaka otvoreno upozorava da bi se problemi u AI sektoru mogli prenijeti na cijeli financijski sustav.
-I|Bank of England, The Next Web
-T|Ukratko
-X|Zagrebačka burza ušla je u zadnji dan studenoga u plusu: Crobex je prijepodne rastao 0,25 posto, na 4.450 bodova, a Crobex10 0,17 posto, na 2.937 bodova. Američka administracija predložila je prošloga tjedna nove carine za 14 trgovinskih partnera, među njima i EU, a javna rasprava zakazana je za 25. siječnja.
-I|Tportal, NPR
+T|Inflacija u eurozoni pala na 3,7 posto
+X|Prema prvoj procjeni Eurostata, godišnja inflacija u eurozoni u studenome iznosila je 3,7 posto, nakon 4,0 posto u listopadu, što je ispod očekivanja analitičara od 3,9 posto. Temeljna inflacija spustila se na 2,4 posto s 2,6 posto, cijene energije rasle su 18,1 posto (u listopadu 21,0 posto), a usluga 3,1 posto. Konačni podaci za studeni bit će objavljeni 17. prosinca.
+Z|Slabija inflacija smanjuje pritisak na Europsku središnju banku da ponovno podigne kamate, što je važno za sve s kreditom s promjenjivom kamatom.
+I|Eurostat, Agence Europe
+T|Ukinut porez na mirovine, uveden porez na ekstraprofit
+X|Sabor je izglasao paket poreznih izmjena. Izmjene Zakona o porezu na dohodak podržalo je 127 zastupnika, a 10 je bilo protiv: umirovljenicima se umanjenje porezne obveze povećava s 50 na 100 posto za porezne osnovice do 5.000 eura mjesečno, od 1. siječnja 2027. Izmjenama Zakona o porezu na dobit (82 za, 59 suzdržanih) uvodi se jednokratni antiinflacijski porez od 50 posto na prekomjerne profitne marže za 2026. Paket mijenja i pravila za paušaliste, iznajmljivače i PDV, a dio paušalista i iznajmljivača plaćat će više. Uvodi se i nova vrsta kapitalnog dohotka za prinose od ulaganja preko Hrvatskog investicijskog računa.
+Z|Većina umirovljenika od siječnja više neće plaćati porez na mirovinu.
+I|HRT, N1, Tportal, GS Press
+T|Nove cijene goriva
+X|Od utorka do idućeg ponedjeljka vrijede nove, niže cijene goriva koje je Vlada odredila uredbom: Eurosuper oko 1,52 eura po litri, dizel oko 1,76, a plavi dizel oko 1,19 eura. U Vladi kažu da bi cijene bez regulacije bile osjetno više.
+I|Vlada RH, Tportal, Net.hr
 S|Tehnologija i AI
-T|Anthropic odgađa sljedeći model
-X|Šef Anthropica Dario Amodei u eseju 'We Must Pace the Frontier, Part 2' objavio je da je tvrtka predtreniranje sljedećeg modela odgodila za najmanje šest tjedana, sa studenoga na siječanj, kako bi poboljšala zaštitu težina modela i kvalitetu rada na usklađivanju (alignmentu). Naglasio je da odluku nije potaknuo sigurnosni incident te da se odgoda može produljiti. Anthropic uvodi i 14-dnevno čekanje prije nego što novi vrhunski model koristi za istraživanja budućih modela, a Amodei predlaže zakon prema kojem bi ovlaštena agencija mogla testirati takve modele i odrediti razdoblje čekanja od 60 do 90 dana.
-Z|Jedan od vodećih AI laboratorija sam usporava razvoj i traži zakonska pravila za cijelu industriju.
-I|CNBC, TechCrunch, Axios
-T|Google: pretrage bez treniranja AI-ja
-X|Google uvodi zasebnu postavku kojom korisnici mogu zadržati povijest pretraživanja, a isključiti njezino korištenje za treniranje generativnih AI modela. Dosad je jedini način bio potpuno isključiti povijest. Postavka se tijekom idućih mjeseci uvodi globalno, obuhvaća Pretraživanje, Karte i Shopping te vrijedi samo za buduću aktivnost.
-Z|Tko ne želi da njegove pretrage treniraju Googleove AI modele, uskoro će to moći isključiti bez gubitka povijesti.
-I|Google, Android Authority, Gizmodo
-T|AWS re:Invent: AI agenti za programere
-X|U Las Vegasu je počela Amazonova konferencija re:Invent, koja traje do 4. prosinca. Prvog dana AWS je predstavio Project C2, alat koji kombinira AI agente i automatsko zaključivanje kako bi pronašao rijetke greške u kodu, obnovljeni Amplify za aplikacije koje grade agenti poput Claude Codea, Cursora i Kiroa te uredske alate Quick Docs, Sheets i Slides kojima cilja na Microsoft Office.
-I|SiliconANGLE, iTWire, The Stack
+T|Jensen Huang pod istragom Kongresa
+X|Šef Nvidije Jensen Huang i glavni pravni savjetnik Tim Teter početkom prosinca svjedoče pred odborima američkog Zastupničkog doma, na zatvorenoj sjednici. Huang je 12. studenoga podnio ostavku nakon izvješća o vezi s Alice Huang, bivšom direktoricom singapurske tvrtke Megaspeed, za koju američki obavještajci vjeruju da je radila za Kinu, a uprava ga je oko 11 dana kasnije vratila na čelo tvrtke. Kongres istražuje i navode o isporukama Nvidijina hardvera Megaspeedu, koji se sumnjiči za krijumčarenje čipova u Kinu. Huang tvrdi da je Nvidia poštovala sve propise o izvoznom nadzoru.
+Z|O ishodu ovisi kako će SAD dalje ograničavati izvoz AI čipova u Kinu.
+I|Axios, CBS News, Yahoo Finance
+T|Napadi na WordPress dodatak WP Rocket
+X|Napadači iskorištavaju kritičnu ranjivost (ocjena 9,8 od 10) u popularnom WordPress dodatku za ubrzavanje stranica WP Rocket, koja omogućuje izvršavanje koda bez prijave. Pogođene su verzije starije od 3.24.2, objavljene 19. studenoga, a tvrtka Patchstack prvi je pokušaj napada zabilježila 25. studenoga. Američka agencija CISA istodobno je na popis aktivno iskorištavanih ranjivosti dodala propuste u sustavu za upravljanje sadržajem TYPO3 i poslužitelju datoteka Rejetto HFS.
+Z|Tko vodi WordPress stranicu s WP Rocketom, trebao bi ga odmah ažurirati.
+I|SecurityWeek, The Hacker News, BleepingComputer
+T|Curenje podataka preko japanskog servisa KARTE
+X|Neovlašteni pristup sustavima japanske tvrtke PLAID, koja razvija servis za analitiku kupaca KARTE, pogodio je velik broj japanskih tvrtki. Banka Mitsubishi UFJ javlja da je otkriveno oko 6,5 milijuna zapisa o klijentima (spol, dob i mjesto), a prema TechRadaru New Balance Japan procjenjuje da je pogođeno oko 3,7 milijuna njegovih kupaca. PLAID kaže da je neovlašteni pristup zaustavljen 15. studenoga te upozorava na lažne e-poruke u njegovo ime.
+I|TechRadar, BleepingComputer, SmartScope
 T|Ukratko
-X|Šef Nvidije Jensen Huang ovaj tjedan svjedoči pred američkim Kongresom, a glavni pravni savjetnik Tim Teter u srijedu na zatvorenoj sjednici odbora Zastupničkog doma. Glavni izvršni direktor AWS-a Matt Garman danas drži glavni govor na re:Inventu.
-I|BitDigest, SiliconANGLE
-K|Zanimljivost: Hobotnica ima tri srca i plavu krv. Dva srca tjeraju krv kroz škrge, a treće kroz ostatak tijela, pri čemu to treće prestaje kucati dok hobotnica pliva – zato radije puže po dnu nego što pliva. Krv joj je plava jer kisik ne prenosi hemoglobin sa željezom, kao kod nas, nego hemocijanin s bakrom, koji je bolji u hladnoj vodi siromašnoj kisikom.
+X|Google je predstavio CellGemma, otvoreni model temeljen na Gemmi 4 koji predviđa kako bi ljudske stanice mogle reagirati na lijekove, a može raditi na jednoj grafičkoj kartici. Institut Ai2 objavio je DR Tulu 2, otvorenog AI agenta za dubinsko istraživanje. Napadači preplavljuju Hugging Face i GitHub lažnim stranicama s varalicama za igre koje vode na zlonamjerni softver.
+I|The Neuron, LLM Gateway, The Hacker News
+K|Mozgalica: Imaš samo dvije posude, jednu od 3 litre i jednu od 5 litara, bez ikakvih oznaka, i slavinu s neograničeno vode. Kako ćeš u posudi od 5 litara dobiti točno 4 litre vode? Vodu smiješ točiti, presipati iz posude u posudu i prolijevati. Rješenje u četvrtak.

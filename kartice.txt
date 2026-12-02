@@ -1,4 +1,4 @@
-D|2026-12-01
+D|2026-12-02
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -87,3 +87,47 @@ C|2026-12-01-10
 K|vijesti
 P|Zašto je Anthropic odgodio predtreniranje sljedećeg modela?
 O|Da poboljša zaštitu težina modela i rad na usklađivanju (alignmentu); odgoda je najmanje šest tjedana, do siječnja.
+C|2026-12-02-01
+K|jezik
+P|Hasta luego [asta luego]
+O|Vidimo se / Do viđenja (uskoro)
+E|Me voy a casa. ¡Hasta luego! – Idem kući. Vidimo se!
+C|2026-12-02-02
+K|jezik
+P|¿Cómo estás?
+O|Kako si? (odgovor: Estoy bien – Dobro sam)
+E|¿Cómo estás? – Estoy bien, gracias. – Kako si? – Dobro sam, hvala.
+C|2026-12-02-03
+K|jezik
+P|Encantado / Encantada
+O|Drago mi je (muškarac kaže encantado, žena encantada)
+E|Soy Ana. Encantada. – Ja sam Ana. Drago mi je.
+C|2026-12-02-04
+K|jezik
+P|Kako se na španjolskom kaže "Kako se zoveš?"
+O|¿Cómo te llamas?
+E|Hola, ¿cómo te llamas? – Bok, kako se zoveš?
+C|2026-12-02-05
+K|ai
+P|Što je model otvorenih težina (open-weight)?
+O|AI model čije su težine javno objavljene, pa ga svatko može preuzeti, pokretati na svom računalu i dodatno trenirati.
+C|2026-12-02-06
+K|ai
+P|Što znači ocjena ranjivosti CVSS 9,8?
+O|CVSS ocjenjuje ozbiljnost sigurnosnih propusta od 0 do 10; 9,0 i više je kritično, obično napad na daljinu bez prijave.
+C|2026-12-02-07
+K|znanje
+P|Kada počinje meteorološka (klimatološka) zima?
+O|1. prosinca; traje do kraja veljače. Astronomska zima počinje oko 21. prosinca, sa zimskim solsticijem.
+C|2026-12-02-08
+K|znanje
+P|Na kojoj rijeci leži estonski grad Narva?
+O|Na rijeci Narvi, koja je granica Estonije i Rusije; preko rijeke je ruski Ivangorod.
+C|2026-12-02-09
+K|vijesti
+P|Koliki manjak predviđa proračun RH za 2027.?
+O|4,18 milijardi eura; Sabor ga je izglasao 1. prosinca 2026. s 82 glasa za i 63 protiv.
+C|2026-12-02-10
+K|vijesti
+P|Kolika je bila inflacija u eurozoni u studenome 2026. (prva procjena)?
+O|3,7 posto, nakon 4,0 posto u listopadu; temeljna inflacija 2,4 posto.

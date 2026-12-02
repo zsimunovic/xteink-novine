@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-02",
+  "kartice": [
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Hasta luego [asta luego]",
+      "odgovor": "Vidimo se / Do viđenja (uskoro)",
+      "primjer": "Me voy a casa. ¡Hasta luego! – Idem kući. Vidimo se!"
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "¿Cómo estás?",
+      "odgovor": "Kako si? (odgovor: Estoy bien – Dobro sam)",
+      "primjer": "¿Cómo estás? – Estoy bien, gracias. – Kako si? – Dobro sam, hvala."
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Encantado / Encantada",
+      "odgovor": "Drago mi je (muškarac kaže encantado, žena encantada)",
+      "primjer": "Soy Ana. Encantada. – Ja sam Ana. Drago mi je."
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Kako se na španjolskom kaže \"Kako se zoveš?\"",
+      "odgovor": "¿Cómo te llamas?",
+      "primjer": "Hola, ¿cómo te llamas? – Bok, kako se zoveš?"
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je model otvorenih težina (open-weight)?",
+      "odgovor": "AI model čije su težine javno objavljene, pa ga svatko može preuzeti, pokretati na svom računalu i dodatno trenirati."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što znači ocjena ranjivosti CVSS 9,8?",
+      "odgovor": "CVSS ocjenjuje ozbiljnost sigurnosnih propusta od 0 do 10; 9,0 i više je kritično, obično napad na daljinu bez prijave."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Kada počinje meteorološka (klimatološka) zima?",
+      "odgovor": "1. prosinca; traje do kraja veljače. Astronomska zima počinje oko 21. prosinca, sa zimskim solsticijem."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Na kojoj rijeci leži estonski grad Narva?",
+      "odgovor": "Na rijeci Narvi, koja je granica Estonije i Rusije; preko rijeke je ruski Ivangorod."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Koliki manjak predviđa proračun RH za 2027.?",
+      "odgovor": "4,18 milijardi eura; Sabor ga je izglasao 1. prosinca 2026. s 82 glasa za i 63 protiv."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Kolika je bila inflacija u eurozoni u studenome 2026. (prva procjena)?",
+      "odgovor": "3,7 posto, nakon 4,0 posto u listopadu; temeljna inflacija 2,4 posto."
+    }
+  ]
+}
