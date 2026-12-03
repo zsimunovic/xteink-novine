@@ -1,4 +1,4 @@
-D|2026-12-02
+D|2026-12-03
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -131,3 +131,47 @@ C|2026-12-02-10
 K|vijesti
 P|Kolika je bila inflacija u eurozoni u studenome 2026. (prva procjena)?
 O|3,7 posto, nakon 4,0 posto u listopadu; temeljna inflacija 2,4 posto.
+C|2026-12-03-01
+K|jezik
+P|Buenas tardes
+O|Dobar dan (poslijepodne, otprilike od podneva do mraka)
+E|Buenas tardes, señora. – Dobar dan, gospođo.
+C|2026-12-03-02
+K|jezik
+P|Me llamo… [me jamo]
+O|Zovem se…
+E|Me llamo Marko. ¿Y tú? – Zovem se Marko. A ti?
+C|2026-12-03-03
+K|jezik
+P|Adiós
+O|Zbogom / Doviđenja (kad se ne vidite uskoro)
+E|Adiós, y buen viaje. – Doviđenja, i sretan put.
+C|2026-12-03-04
+K|jezik
+P|Kako se na španjolskom kaže "Odakle si?"
+O|¿De dónde eres? (odgovor: Soy de Croacia – Iz Hrvatske sam)
+E|¿De dónde eres? – Soy de Zagreb. – Odakle si? – Iz Zagreba sam.
+C|2026-12-03-05
+K|ai
+P|Što je inferencija (inference) kod AI modela?
+O|Korištenje već istreniranog modela za odgovaranje na upite; za razliku od treniranja, događa se pri svakom upitu korisnika.
+C|2026-12-03-06
+K|ai
+P|Što znači "on-premises" (on-prem)?
+O|Softver ili sustav radi na računalima u vlastitom podatkovnom centru tvrtke, a ne u oblaku pružatelja usluge.
+C|2026-12-03-07
+K|znanje
+P|Tko je i kada otkrio Jupiterov mjesec Europu?
+O|Galileo Galilei 1610., zajedno s Ijom, Ganimedom i Kalistom; zato se zovu Galilejevi mjeseci.
+C|2026-12-03-08
+K|znanje
+P|Što je gravitacijska praćka (gravity assist)?
+O|Prelet pokraj planeta kojim letjelica koristi njegovu gravitaciju da promijeni smjer i brzinu bez trošenja goriva.
+C|2026-12-03-09
+K|vijesti
+P|Kolika je bila inflacija u Hrvatskoj u studenome 2026. (prva procjena DZS-a)?
+O|4 posto, nakon 4,9 posto u listopadu; energija je bila 14,9 posto skuplja nego godinu ranije.
+C|2026-12-03-10
+K|vijesti
+P|Koliko glasova u Saboru treba za izbor ustavnog suca?
+O|Dvotrećinsku većinu, najmanje 101 glas; u prosincu 2026. nijedan od četiri kandidata nije je dobio.

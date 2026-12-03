@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-03",
+  "kartice": [
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Buenas tardes",
+      "odgovor": "Dobar dan (poslijepodne, otprilike od podneva do mraka)",
+      "primjer": "Buenas tardes, señora. – Dobar dan, gospođo."
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Me llamo… [me jamo]",
+      "odgovor": "Zovem se…",
+      "primjer": "Me llamo Marko. ¿Y tú? – Zovem se Marko. A ti?"
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Adiós",
+      "odgovor": "Zbogom / Doviđenja (kad se ne vidite uskoro)",
+      "primjer": "Adiós, y buen viaje. – Doviđenja, i sretan put."
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Kako se na španjolskom kaže \"Odakle si?\"",
+      "odgovor": "¿De dónde eres? (odgovor: Soy de Croacia – Iz Hrvatske sam)",
+      "primjer": "¿De dónde eres? – Soy de Zagreb. – Odakle si? – Iz Zagreba sam."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je inferencija (inference) kod AI modela?",
+      "odgovor": "Korištenje već istreniranog modela za odgovaranje na upite; za razliku od treniranja, događa se pri svakom upitu korisnika."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što znači \"on-premises\" (on-prem)?",
+      "odgovor": "Softver ili sustav radi na računalima u vlastitom podatkovnom centru tvrtke, a ne u oblaku pružatelja usluge."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Tko je i kada otkrio Jupiterov mjesec Europu?",
+      "odgovor": "Galileo Galilei 1610., zajedno s Ijom, Ganimedom i Kalistom; zato se zovu Galilejevi mjeseci."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Što je gravitacijska praćka (gravity assist)?",
+      "odgovor": "Prelet pokraj planeta kojim letjelica koristi njegovu gravitaciju da promijeni smjer i brzinu bez trošenja goriva."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Kolika je bila inflacija u Hrvatskoj u studenome 2026. (prva procjena DZS-a)?",
+      "odgovor": "4 posto, nakon 4,9 posto u listopadu; energija je bila 14,9 posto skuplja nego godinu ranije."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Koliko glasova u Saboru treba za izbor ustavnog suca?",
+      "odgovor": "Dvotrećinsku većinu, najmanje 101 glas; u prosincu 2026. nijedan od četiri kandidata nije je dobio."
+    }
+  ]
+}

@@ -3,10 +3,22 @@
   <id>urn:uuid:24fd6140-46bc-5f0c-8599-61a1cd8e1ac5</id>
   <title>Novine</title>
   <subtitle>Dnevni pregled vijesti za Xteink</subtitle>
-  <updated>2026-12-02T05:13:14Z</updated>
+  <updated>2026-12-03T05:13:14Z</updated>
   <author><name>Jutarnji pregled</name></author>
   <link rel="self" href="https://zsimunovic.github.io/xteink-novine/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://zsimunovic.github.io/xteink-novine/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>Novine – 3. prosinca 2026.</title>
+    <id>urn:uuid:d021a6b1-574e-54b9-97e7-187556345030</id>
+    <updated>2026-12-03T05:00:00Z</updated>
+    <author><name>Jutarnji pregled</name></author>
+    <dc:language>hr</dc:language>
+    <dc:issued>2026-12-03</dc:issued>
+    <summary>Sabor nije izabrao nijednog od četiri kandidata za tri upražnjena mjesta ustavnih sudaca; slijedi treći javni poziv. • Inflacija u Hrvatskoj u studenome je, prema prvoj procjeni DZS-a, usporila na 4 posto, s 4,9 posto u listopadu. • Ministar financija Ćorić kaže da će umirovljenici ukidanje poreza na mirovine osjetiti tek u veljači.</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://zsimunovic.github.io/xteink-novine/epub/Novine-2026-12-03.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://zsimunovic.github.io/xteink-novine/naslovnice/Novine-2026-12-03.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://zsimunovic.github.io/xteink-novine/naslovnice/Novine-2026-12-03.jpg" type="image/jpeg"/>
+  </entry>
   <entry>
     <title>Novine – 2. prosinca 2026.</title>
     <id>urn:uuid:afafe958-7e5c-5ce1-9206-7fafcb263980</id>

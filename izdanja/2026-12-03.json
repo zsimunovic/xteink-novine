@@ -1,0 +1,124 @@
+{
+  "datum": "2026-12-03",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 2. prosinca 2026.",
+  "vrijeme": "Zagreb danas: sunčano i hladno, otprilike od -6 do -1 °C. Za vikend oblačnije; u subotu u Gorskoj Hrvatskoj moguć slab snijeg, a na Jadranu olujna bura.",
+  "ukratko": [
+    "Sabor nije izabrao nijednog od četiri kandidata za tri upražnjena mjesta ustavnih sudaca; slijedi treći javni poziv.",
+    "Inflacija u Hrvatskoj u studenome je, prema prvoj procjeni DZS-a, usporila na 4 posto, s 4,9 posto u listopadu.",
+    "Ministar financija Ćorić kaže da će umirovljenici ukidanje poreza na mirovine osjetiti tek u veljači.",
+    "Umro je Warren Buffett, jedan od najpoznatijih svjetskih ulagača i tvorac Berkshire Hathawaya, u 96. godini.",
+    "Američki državni tajnik Rubio na sastanku NATO-a u Bruxellesu upozorio je da bi se rat u Ukrajini mogao proširiti na druge zemlje."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "Propao izbor ustavnih sudaca",
+          "tekst": "Sabor ni u ovom pokušaju nije popunio tri upražnjena mjesta u Ustavnom sudu. Za izbor je potrebna dvotrećinska većina, najmanje 101 glas, a nijedan od četiri kandidata koje je predložio saborski Odbor za Ustav nije je dobio: najviše glasova dobio je Pajalić (87), zatim Sučević (79), Selanec (48) i Horvat Vuković (37). Glasovanje je bilo javno. Slijedi raspisivanje trećeg javnog poziva. Prema izvještajima od srijede, HDZ i SDP još se nisu dogovorili o kriterijima. Sličan pokušaj propao je i u proljeće, a Ustavni sud i dalje radi s deset sudaca.",
+          "zasto": "Bez dogovora vladajućih i oporbe Ustavni sud ostaje nepotpun, a izbor sudaca bez dvotrećinske većine nije moguć.",
+          "izvor": "N1, Index.hr, Dnevnik.hr, OG Portal"
+        },
+        {
+          "naslov": "Ukidanje poreza na mirovine vidljivo tek u veljači",
+          "tekst": "Ministar financija Tomislav Ćorić rekao je da će umirovljenici ukidanje poreza na mirovine, koje stupa na snagu 1. siječnja 2027., na isplati osjetiti tek u veljači. Dodatak na mirovine trebao bi, prema njegovim riječima, stići znatno prije.",
+          "zasto": "Siječanjska mirovina, isplaćena u veljači, prva je na koju se novo pravilo odnosi.",
+          "izvor": "N1"
+        },
+        {
+          "naslov": "Crna Gora poslala prijedlog o granici",
+          "tekst": "Crna Gora poslala je Hrvatskoj prijedlog za rješavanje pitanja granice. Zagreb traži da se najprije ugovorom potvrdi nekadašnja granica na kopnu, a da se zatim nastave pregovori o razgraničenju na moru. Premijer Plenković ranije je poručio da arbitraža ne dolazi u obzir.",
+          "zasto": "Hrvatska rješavanje otvorenih pitanja, među njima Prevlake, postavlja kao uvjet za ulazak Crne Gore u EU.",
+          "izvor": "N1, Dnevnik.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Broj oboljelih od gripe raste: prema N1, HZJZ je zaključno s 48. tjednom zabilježio ukupno 1.637 slučajeva. Na sjednici saborskog odbora o psihijatrijskoj skrbi zastupnica Ivana Kekin kritizirala je to što nisu došli ni ministrica zdravstva ni državni tajnici. Glavni državni odvjetnik Ivan Turudić rekao je da u istrazi smrti u Klinici Sveti Ivan u Jankomiru obdukcijski nalaz još nije stigao. U Otoku je obilježena 35. obljetnica pogibije prvih hrvatskih zrakoplovaca u Domovinskom ratu.",
+          "izvor": "N1, Novi list, HRV.hr"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "Rubio: rat u Ukrajini mogao bi se proširiti",
+          "tekst": "Na sastanku ministara vanjskih poslova NATO-a u Bruxellesu američki državni tajnik Marco Rubio upozorio je da bi se rat u Ukrajini mogao proširiti. \"Jedino gore od rata koji sada traje jest rat koji se proširi na druge zemlje\", rekao je uz glavnog tajnika NATO-a Marka Ruttea. Ministri su raspravljali o odgovoru na ruska narušavanja zračnog prostora i sumnje na sabotaže na teritoriju saveznica. Estonija je od 1. prosinca obustavila promet na cestovnim prijelazima s Rusijom, a Latvija je najavila strože kontrole bez zatvaranja granice. Ukrajinski ministar vanjskih poslova Andrij Sibiha izvijestio je saveznike o stanju na bojištu i potrebama uoči zime.",
+          "zasto": "Upozorenje dolazi iz Washingtona, koji istodobno posreduje u mirovnim pregovorima.",
+          "izvor": "CNBC, Al Jazeera, State Department"
+        },
+        {
+          "naslov": "Novi ruski napadi na Ukrajinu",
+          "tekst": "Prema Al Jazeeri, ruski napadi dronovima i projektilima diljem Ukrajine ubili su najmanje 24 osobe, od toga 10 u Kijevu. Rusija istodobno tvrdi da je tijekom noći oborila više od 850 ukrajinskih dronova.",
+          "izvor": "Al Jazeera"
+        },
+        {
+          "naslov": "UN još bez nasljednika Guterresa",
+          "tekst": "Mandat glavnog tajnika UN-a Antónija Guterresa završava 31. prosinca, a Vijeće sigurnosti još se nije dogovorilo o nasljedniku. I deveto probno glasovanje, 20. studenoga, završilo je bez konsenzusa. Kandidat mora dobiti najmanje devet glasova potpore i nijedan veto stalnih članica, a Povelja UN-a ne predviđa što se događa ako mjesto ostane upražnjeno.",
+          "zasto": "UN dosad nikad nije ostao bez glavnog tajnika na kraju mandata.",
+          "izvor": "Al Jazeera, dpa/Bernama, TimesLIVE"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "U meksičkoj saveznoj državi Zacatecas odjeknule su dvije eksplozije usred sukoba kartela. Al Jazeera izvještava o novim napadima izraelskih doseljenika na crkvu na okupiranoj Zapadnoj obali i o novim poplavama u Gazi, gdje raseljene obitelji traže zaklon od još jedne oluje.",
+          "izvor": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "naziv": "Ekonomija i financije",
+      "clanci": [
+        {
+          "naslov": "Inflacija u Hrvatskoj usporila na 4 posto",
+          "tekst": "Prema prvoj procjeni Državnog zavoda za statistiku, potrošačke cijene u studenome bile su 4 posto više nego godinu ranije, nakon 4,9 posto u listopadu; u odnosu na listopad pale su 0,3 posto. Energija je na godišnjoj razini poskupjela 14,9 posto, usluge 7,5 posto, a hrana, piće i duhan 0,5 posto, dok su industrijski neprehrambeni proizvodi pojeftinili 1,5 posto. Po harmoniziranom indeksu (HICP) inflacija iznosi 3,8 posto, iznad prosjeka eurozone od 3,7 posto. Konačne podatke DZS objavljuje 15. prosinca.",
+          "zasto": "Prekinut je tromjesečni rast inflacije, ali energija i usluge i dalje snažno poskupljuju.",
+          "izvor": "DZS, HRT, Novi list, Index.hr"
+        },
+        {
+          "naslov": "Umro Warren Buffett",
+          "tekst": "Warren Buffett, jedan od najpoznatijih ulagača u povijesti, umro je u utorak u 96. godini, objavio je Berkshire Hathaway, tvrtka koju je desetljećima vodio. S mjesta izvršnog direktora povukao se krajem 2025., a nasljednik mu je Greg Abel, kojeg je sam odabrao. Njegovo bogatstvo procjenjuje se na oko 160 milijardi dolara, a prema Al Jazeeri troje djece trebalo bi ga do 2034. raspodijeliti obiteljskim zakladama.",
+          "zasto": "Buffett je postao simbol dugoročnog ulaganja; njegova pisma dioničarima generacije ulagača čitaju kao udžbenik.",
+          "izvor": "NPR, Al Jazeera, Fox Business, Yahoo Finance"
+        },
+        {
+          "naslov": "Hrvatska i Slovenija o nuklearnoj energiji",
+          "tekst": "Ministar gospodarstva Ante Šušnjar rekao je za HRT da su Hrvatska i Slovenija razgovarale o proširenju kapaciteta nuklearne elektrane Krško i mogućem slovenskom ulaganju u buduće hrvatske nuklearne projekte. Prema njegovim riječima, udruživanje sa susjedima moglo bi znatno smanjiti troškove gradnje novih nuklearki. Dodao je da dio ulagača odustaje od natječaja za priključenje na mrežu.",
+          "izvor": "Energetika-net, HRT"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Krajem prosinca istječe prijelazni rok iz Zakona o upravljanju i održavanju zgrada: suvlasnici koji ne usvoje propisane programe održavanja morat će plaćati peterostruki iznos zadnje pričuve, pa bi pričuva od 40 eura mogla narasti na 200 eura mjesečno. Zagrebačka burza u srijedu je trgovala uz slab promet; Crobex je oko 16 sati bio na 4.441,90 boda (+0,21 %), a najviše se trgovalo dionicama Atlantic grupe.",
+          "zasto": "Vlasnici stanova trebali bi provjeriti je li njihova zgrada na vrijeme usvojila program održavanja.",
+          "izvor": "N1, Glas Istre"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "AWS: model Ergo i novi čipovi",
+          "tekst": "Na konferenciji re:Invent u Las Vegasu Amazon Web Services predstavio je Ergo, svoj AI model otvorenih težina. Prema AWS-u, na čipovima Trainium3 u servisu Bedrock radi brzinom od oko 400 tokena u sekundi, a cijena je 1 dolar za milijun ulaznih i 3 dolara za milijun izlaznih tokena; brža inačica Ergo Turbo u ograničenom je pretpregledu. Predstavljen je i sustav Trainium3SR, koji Trainium3 spaja s novim čipom temeljenim na SRAM memoriji radi bržeg i energetski učinkovitijeg generiranja odgovora. Trainium4 najavljen je za drugu polovicu 2027. Većina novosti zasad je u pretpregledu, a brojke o učinkovitosti dolaze od samog AWS-a.",
+          "zasto": "Amazon gradi vlastite čipove i modele kako bi manje ovisio o Nvidiji i konkurirao OpenAI-ju i Googleu.",
+          "izvor": "Quartz, InsideAI News, About Amazon"
+        },
+        {
+          "naslov": "Claude prvi put u vlastitim podatkovnim centrima",
+          "tekst": "AWS i Anthropic objavili su da će velike tvrtke prvi put moći pokretati modele Claude u vlastitim podatkovnim centrima (on-premises), preko AWS-ove ponude AI Factories i servisa Bedrock. Anthropic je ovaj tjedan objavio i aplikaciju Claude za Apple Watch, dostupnu na svim planovima, uključujući besplatni.",
+          "zasto": "Banke, državne službe i drugi s osjetljivim podacima dosad nisu mogli koristiti Claude bez slanja podataka u oblak.",
+          "izvor": "TechCrunch, Quartz, MacRumors"
+        },
+        {
+          "naslov": "Europa Clipper danas prolazi pokraj Zemlje",
+          "tekst": "NASA-ina letjelica Europa Clipper danas prolazi pokraj Zemlje i koristi njezinu gravitaciju kako bi ubrzala i promijenila putanju prema Jupiteru. Najbliže će proći na oko 3.200 kilometara, zapadno od Afrike. Tijekom preleta bit će uključeni znanstveni instrumenti, a magnetometar će se jedini put nakon lansiranja moći precizno kalibrirati prema Zemljinu magnetskom polju. U orbitu oko Jupitera trebala bi ući 11. travnja 2030., a prvi prelet Jupiterova mjeseca Europe planiran je u ožujku 2031.",
+          "zasto": "Misija će istražiti može li ocean ispod leda Europe imati uvjete za život.",
+          "izvor": "NASA, Universe Today, Newsweek"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Rješenje jučerašnje mozgalice: napuni posudu od 5 litara i iz nje napuni posudu od 3 litre, pa u većoj ostanu 2 litre. Prolij malu posudu i u nju prelij te 2 litre. Ponovno napuni veliku posudu i iz nje dolij malu do vrha; stane još samo 1 litra, pa u velikoj ostanu točno 4 litre. Preporuka za čitanje: \"The Snowball: Warren Buffett and the Business of Life\" Alice Schroeder (2008), opsežna biografija nastala uz Buffettovu suradnju, koja prati kako je dječak iz Omahe postao jedan od najbogatijih ljudi na svijetu i zašto je toliko vjerovao u strpljivo, dugoročno ulaganje."
+  }
+}
