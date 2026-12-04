@@ -1,0 +1,128 @@
+{
+  "datum": "2026-12-04",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 3. prosinca 2026.",
+  "vrijeme": "Zagreb danas: oblačno i hladno, otprilike od -4 do 1 °C, bez oborina. Za vikend na Jadranu jaka do olujna bura.",
+  "ukratko": [
+    "NSA je upozorila da otkrića umjetne inteligencije utječu na današnje šifriranje, a osam tehnoloških divova, među njima Apple, Google, Microsoft, OpenAI i Anthropic, poziva na hitan prijelaz na postkvantnu kriptografiju.",
+    "Sabor je raspravljao o zakonima kojima se ukida umanjenje braniteljskih i drugih povlaštenih mirovina i uvodi godišnji dragovoljački dodatak.",
+    "Crna Gora poslala je Hrvatskoj prijedlog o granici na tridesetak stranica; premijer Plenković poručio je da je riječ o hrvatskom teritoriju.",
+    "Prema WSJ-u, državni tajnik Rubio rekao je saveznicima u NATO-u da Rusija nije ozbiljna u mirovnim pregovorima; Njemačka je pozvala ruskog veleposlanika nakon oštećenja veleposlanstva u Kijevu.",
+    "Šef Nvidije Jensen Huang pred američkim Senatom prvi je put priznao da su čipovi te tvrtke krijumčareni u Kinu."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "Veće mirovine braniteljima i dragovoljački dodatak",
+          "tekst": "Sabor je u četvrtak raspravljao o četiri zakona kojima se povećavaju mirovinska prava branitelja, pripadnika vojske i policije, vatrogasaca i kazališnih umjetnika. Glavna je promjena ukidanje preostalog umanjenja tih mirovina od 8 do 20 posto, uvedenog 2002. godine. Uvodi se i godišnji dragovoljački dodatak u visini 20 posto osnovice koju Vlada određuje svake godine; za 2027. osnovica iznosi 540 eura, što je 108 eura po osobi, a dodatak bi trebao dobiti oko 104.000 dragovoljaca. Za svaki mjesec u borbenom sektoru mirovina se povećava za 3 eura. Zastupnici su izmjene uglavnom pozdravili; prema procjenama iz rasprave, korist će imati oko 270.000 branitelja i članova obitelji.",
+          "zasto": "Povećanje braniteljskih mirovina trebalo bi početi od siječnja, a dodatak se isplaćuje u prosincu.",
+          "izvor": "Sabor, Novi list, HRV.hr, Prigorski.hr"
+        },
+        {
+          "naslov": "Doživotni zatvor pred Saborom",
+          "tekst": "Sabor je u srijedu u drugom čitanju raspravljao o izmjenama Kaznenog zakona kojima bi se u Hrvatskoj prvi put uveo doživotni zatvor, i to za 15 najtežih kaznenih djela. Osuđeni bi mogli tražiti uvjetni otpust nakon 25 godina, a uvodi se i kazneno djelo ekocida. Najviše spora izazvala je mogućnost izricanja doživotnog zatvora mlađim punoljetnicima od 18 do 21 godine, koju je ministar pravosuđa Damir Habijan branio za najteža djela, dok je oporba upozoravala i na prenapučenost zatvora. Ako budu izglasane, glavne izmjene trebale bi se primjenjivati od 1. siječnja 2027.",
+          "zasto": "Riječ je o najvećem pooštrenju kaznenog zakonodavstva u posljednjih nekoliko godina; glasovanje tek slijedi.",
+          "izvor": "HRT, Tportal, OG Portal, Lika Express"
+        },
+        {
+          "naslov": "Crna Gora poslala prijedlog o granici",
+          "tekst": "Crna Gora poslala je Hrvatskoj prijedlog za rješavanje spora o kopnenoj i morskoj granici, na tridesetak stranica. Premijer Andrej Plenković poručio je: \"To je hrvatski teritorij i takav će i ostati.\" Vlada je u četvrtak donijela odluke o pokretanju postupaka za sklapanje ugovora s Crnom Gorom o kopnenoj granici i o naknadi hrvatskim građanima koji su bili zatočeni u logoru Morinj. Ured crnogorskog predsjednika Jakova Milatovića istodobno je kritizirao izjave ministra vanjskih poslova Gordana Grlića Radmana.",
+          "zasto": "Hrvatska rješavanje otvorenih pitanja s Crnom Gorom veže uz njezin put u EU.",
+          "izvor": "Dnevnik.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Premijer Plenković najavio je da će Vlada analizirati model dodjele državnog poljoprivrednog zemljišta u zakup i pripremiti novi zakon o poljoprivrednom zemljištu. USKOK je proveo radnje u splitskom HNK-u, a oporba zbog toga proziva gradonačelnika Tomislava Šutu. Sela oko Drežnice odsječena su zbog vode na cestama, a djeca imaju nastavu na daljinu.",
+          "izvor": "Novi list, Dnevnik.hr"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "Rubio: Rusija nije ozbiljna u pregovorima",
+          "tekst": "Prema pisanju Wall Street Journala, američki državni tajnik Marco Rubio rekao je saveznicima na sastanku NATO-a u Bruxellesu da Moskva nije ozbiljna u nastojanjima da okonča rat u Ukrajini, što odudara od izjava predsjednika Trumpa i njegovih izaslanika. Izaslanici Jared Kushner i Steve Witkoff u Washingtonu su se sastali sa savjetnicima za nacionalnu sigurnost Velike Britanije, Francuske i Njemačke o sigurnosnim jamstvima za Ukrajinu. Posljednja izravna runda pregovora, u Abu Dhabiju prije otprilike tri tjedna, završila je bez proboja, ali uz dogovor o velikoj razmjeni zarobljenika.",
+          "zasto": "Procjena dolazi iz samog vrha američke diplomacije, koja istodobno posreduje u pregovorima.",
+          "izvor": "WSJ preko Ukrinforma, Arab News, PBS"
+        },
+        {
+          "naslov": "Njemačka pozvala ruskog veleposlanika",
+          "tekst": "Njemačka je u četvrtak pozvala ruskog veleposlanika Sergeja Nečajeva nakon što je u ruskom napadu dronovima na Kijev u srijedu oštećeno njemačko veleposlanstvo; oštećeni su pročelje i prozori, a nitko od osoblja nije ozlijeđen. Ministar vanjskih poslova Johann Wadephul naložio je poziv, a Berlin je obećao Ukrajini dodatne rakete protuzračne obrane. Rusko veleposlanstvo u Berlinu tvrdi da nema dokaza da je štetu prouzročio ruski dron. U istom napadu, prema izvještajima, poginula je najmanje 21 osoba, a dan ranije Velika Britanija pozvala je ruskog veleposlanika zbog oštećenja rezidencije svog veleposlanika u Kijevu.",
+          "izvor": "Bloomberg, Foreign Policy, Yahoo News"
+        },
+        {
+          "naslov": "Rat s Iranom: Trump ne traži sporazum",
+          "tekst": "Predsjednik Trump rekao je da SAD \"ne traži\" sporazum s Iranom i da bi rat mogao brzo završiti, a branio je i ministra obrane Petea Hegsetha. Prema New York Timesu, borbe oko Hormuškog tjesnaca najžešće su od ljeta; Iran tvrdi da su tankeri udarili u morske mine, što američki dužnosnik opovrgava. Američko zapovjedništvo CENTCOM navodi da je pomorskom blokadom vraćeno 163 broda, a Iran traži od UN-a da zaustavi blokadu. Senat je ponovno odbio rezoluciju o ograničavanju Trumpovih ovlasti za napade na Iran.",
+          "zasto": "Sukobi oko Hormuškog tjesnaca izravno utječu na cijene nafte i energije, pa tako i na inflaciju u Europi.",
+          "izvor": "CBS News, ABC News, Iran International"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Norveška vladajuća Laburistička stranka nije ponovno predložila Jørgena Watnea Frydnesa za predsjednika Nobelova odbora za mir; Trump je ocijenio da to dokazuje da je nagrada \"politički kontrolirana\", a premijer Jonas Gahr Støre poručio je da odbor odlučuje potpuno neovisno. Američki Senat izglasao je zakon koji državama i žrtvama omogućuje tužbe radi objave dodatnih spisa o Jeffreyju Epsteinu; zakon ide predsjedniku na potpis.",
+          "izvor": "Reuters, Yahoo News"
+        }
+      ]
+    },
+    {
+      "naziv": "Ekonomija i financije",
+      "clanci": [
+        {
+          "naslov": "ECB pred povećanjem kamata",
+          "tekst": "Inflacija u eurozoni u studenome je, prema brzoj procjeni Eurostata, usporila na 3,7 posto, s 4 posto u listopadu, a temeljna inflacija na 2,4 posto. Unatoč tome, više članova Upravnog vijeća ECB-a, među njima Yannis Stournaras i Olli Rehn, daje do znanja da je povećanje kamatnih stopa na sjednici 17. prosinca vrlo vjerojatno; tržišta očekuju povećanje od 0,25 postotnih bodova. Stournaras je dodao da je put kamata u 2027. vrlo neizvjestan. Euro je blizu najniže razine prema dolaru u 20 mjeseci.",
+          "zasto": "Više kamate ECB-a znače skuplje kredite s promjenjivom kamatom, ali i bolje prinose na štednju i trezorske zapise.",
+          "izvor": "Morningstar, FXStreet"
+        },
+        {
+          "naslov": "Nezaposlenost u Hrvatskoj i dalje niska",
+          "tekst": "Prema DZS-u, stopa registrirane nezaposlenosti u listopadu je iznosila 3,6 posto, nakon 3,4 posto u rujnu, a broj zaposlenih bio je oko 1,76 milijuna, 0,9 posto manje nego godinu ranije. Po anketnoj metodologiji Eurostata, nezaposlenost u Hrvatskoj u listopadu iznosila je 4,4 posto, znatno ispod prosjeka EU-a od 6,2 posto; u eurozoni je porasla na 6,6 posto.",
+          "izvor": "DZS, HRT, Forbes Hrvatska, IstraIN"
+        },
+        {
+          "naslov": "Bitcoin pao nakon upozorenja o šifriranju",
+          "tekst": "Nakon upozorenja američke NSA da otkrića umjetne inteligencije utječu na kriptografiju koja se danas koristi, bitcoin je pao na najnižu razinu u dvije godine; izvori navode pad od šest do više od deset posto. Dionice Microsofta, Alphabeta, Mete i Amazona pale su između 2 i 2,5 posto, a dionice tvrtki za kibernetičku sigurnost porasle su. Adam Back iz tvrtke Blockstream ocijenio je da upozorenje ne donosi ništa novo.",
+          "zasto": "Sigurnost bitcoina počiva na kriptografiji za koju se strahuje da bi je buduća tehnologija mogla probiti.",
+          "izvor": "CBS News, CoinDesk, Invezz, StockTitan"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Crobex je u četvrtak treći dan zaredom porastao, za 0,29 posto na 4.454 boda, a Crobex10 za 0,59 posto na 2.937 bodova; redovni promet dionicama bio je oko 1,4 milijuna eura, uz blok-transakciju dionicama Končara od gotovo 529 tisuća eura. Infobip je tijekom Cyber Weekenda zabilježio 8,83 milijarde interakcija porukama, 18,9 posto više nego lani.",
+          "izvor": "Glas Istre/Hina, IstraIN"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "NSA i tehnološki divovi: hitno na postkvantno šifriranje",
+          "tekst": "Američka agencija NSA u srijedu je pozvala operatere državnih mreža da ubrzaju prijelaz na postkvantno šifriranje, navodeći kao razlog i današnja otkrića umjetne inteligencije, a ne samo buduća kvantna računala. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI i Oracle u zajedničkoj su izjavi \"snažno podržali\" poziv da organizacije što prije prijeđu na NIST-ove postkvantne standarde. Anthropic je u ponedjeljak objavio istraživanje o novim metodama kojima bi buduće kvantno računalo teoretski moglo napasti rešetkastu (lattice) kriptografiju, ali navodi da ono nema praktične posljedice za današnje sustave. Nije jasno odnosi li se upozorenje NSA na to istraživanje.",
+          "zasto": "Šifriranje štiti bankarstvo, poruke i osobne podatke; prijelaz na nove standarde dugotrajan je posao za tvrtke i državu.",
+          "izvor": "CNBC, Al Jazeera, Axios, The Record"
+        },
+        {
+          "naslov": "Jensen Huang priznao krijumčarenje čipova",
+          "tekst": "Na trosatnom saslušanju pred senatskim Odborom za bankarstvo šef Nvidije Jensen Huang prvi je put javno priznao da su čipovi te tvrtke krijumčareni u Kinu, nakon što je to dugo poricao. Tvrdi da se to događalo mnogo koraka dalje u opskrbnom lancu, a ne kroz Nvidijine isporuke. Senatori su ga ispitivali i o singapurskoj tvrtki Megaspeed, za koju se sumnja da je krijumčarila čipove, a za koju Huang kaže da ne vjeruje da je odgovorna. Odbor je izglasao da će ministru trgovine Howardu Lutnicku poslati sudski poziv ako se ne pojavi na saslušanju kasnije ovaj mjesec.",
+          "zasto": "Izvozna ograničenja za AI čipove ključni su alat SAD-a u tehnološkom nadmetanju s Kinom.",
+          "izvor": "NPR, NBC News, CBC, BNN Bloomberg"
+        },
+        {
+          "naslov": "Anthropic odgađa novi model",
+          "tekst": "Anthropic je odgodio početak treniranja svog sljedećeg velikog modela za najmanje šest tjedana, sa studenoga 2026. na siječanj 2027., i premjestio više od 100 zaposlenika u timove za sigurnost. Tvrtka navodi da odgodu nije potaknuo nikakav sigurnosni incident. Uvodi i dobrovoljno pravilo od 14 dana čekanja između treniranja novog modela i njegova korištenja za razvoj sljedećih modela, a šef tvrtke Dario Amodei traži da Kongres zakonom propiše takvu stanku, u početku možda od 60 do 90 dana.",
+          "zasto": "Prvi je put da jedan od vodećih AI laboratorija javno usporava razvoj i traži zakonsko ograničenje brzine samopoboljšavanja AI-ja.",
+          "izvor": "MacRumors, The Decoder, Tech Times"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Google je predstavio Gemini 4 Live i Gemini 4 Live Translate, modele za glasovni razgovor i prijevod uživo; Live Translate dolazi u aplikaciju Google Translate za Android i iOS i radi s bilo kojim slušalicama. Za vBulletin, popularni softver za forume, objavljen je javni eksploit za kritičnu ranjivost koja omogućuje izvršavanje naredbi bez prijave; zakrpa postoji od 19. studenoga pa administratori trebaju odmah ažurirati.",
+          "izvor": "VentureBeat, Search Engine Roundtable, The Hacker News"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Pojam dana – postkvantna kriptografija: To su metode šifriranja osmišljene tako da ih ne mogu probiti ni klasična ni buduća kvantna računala. Današnje šifriranje, primjerice RSA, oslanja se na matematičke probleme koje bi dovoljno snažno kvantno računalo moglo brzo riješiti. Zato je američki institut NIST 2024. objavio prve standarde postkvantne kriptografije, a većina ih se temelji na takozvanim rešetkama (lattices), geometrijskim strukturama u kojima je pronalaženje određenih točaka iznimno teško. Problem je što se podaci ukradeni danas mogu spremiti i dešifrirati godinama kasnije, pa stručnjaci savjetuju da se s prijelazom ne čeka."
+  }
+}

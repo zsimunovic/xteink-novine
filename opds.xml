@@ -3,10 +3,22 @@
   <id>urn:uuid:24fd6140-46bc-5f0c-8599-61a1cd8e1ac5</id>
   <title>Novine</title>
   <subtitle>Dnevni pregled vijesti za Xteink</subtitle>
-  <updated>2026-12-03T05:13:14Z</updated>
+  <updated>2026-12-04T05:12:25Z</updated>
   <author><name>Jutarnji pregled</name></author>
   <link rel="self" href="https://zsimunovic.github.io/xteink-novine/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://zsimunovic.github.io/xteink-novine/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>Novine – 4. prosinca 2026.</title>
+    <id>urn:uuid:c4b2e3cc-8a00-58a8-a531-fee1fc8fc70e</id>
+    <updated>2026-12-04T05:00:00Z</updated>
+    <author><name>Jutarnji pregled</name></author>
+    <dc:language>hr</dc:language>
+    <dc:issued>2026-12-04</dc:issued>
+    <summary>NSA je upozorila da otkrića umjetne inteligencije utječu na današnje šifriranje, a osam tehnoloških divova, među njima Apple, Google, Microsoft, OpenAI i Anthropic, poziva na hitan prijelaz na postkvantnu kriptografiju. • Sabor je raspravljao o zakonima kojima se ukida umanjenje braniteljskih i drugih povlaštenih mirovina i uvodi godišnji dragovoljački dodatak. • Crna Gora poslala je Hrvatskoj prijedlog o granici na tridesetak stranica; premijer Plenković poručio je da je riječ o hrvatskom teritoriju.</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://zsimunovic.github.io/xteink-novine/epub/Novine-2026-12-04.epub" type="application/epub+zip"/>
+    <link rel="http://opds-spec.org/image" href="https://zsimunovic.github.io/xteink-novine/naslovnice/Novine-2026-12-04.jpg" type="image/jpeg"/>
+    <link rel="http://opds-spec.org/image/thumbnail" href="https://zsimunovic.github.io/xteink-novine/naslovnice/Novine-2026-12-04.jpg" type="image/jpeg"/>
+  </entry>
   <entry>
     <title>Novine – 3. prosinca 2026.</title>
     <id>urn:uuid:d021a6b1-574e-54b9-97e7-187556345030</id>

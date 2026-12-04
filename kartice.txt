@@ -1,4 +1,4 @@
-D|2026-12-03
+D|2026-12-04
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -175,3 +175,47 @@ C|2026-12-03-10
 K|vijesti
 P|Koliko glasova u Saboru treba za izbor ustavnog suca?
 O|Dvotrećinsku većinu, najmanje 101 glas; u prosincu 2026. nijedan od četiri kandidata nije je dobio.
+C|2026-12-04-01
+K|jezik
+P|Hasta mañana [asta manjana]
+O|Vidimo se sutra / Do sutra
+E|Adiós, Ana. ¡Hasta mañana! – Bok, Ana. Do sutra!
+C|2026-12-04-02
+K|jezik
+P|De nada
+O|Nema na čemu (odgovor na gracias)
+E|– Gracias. – De nada. – Hvala. – Nema na čemu.
+C|2026-12-04-03
+K|jezik
+P|¿Qué tal? [ke tal]
+O|Kako si? / Kako ide? (neformalno)
+E|Hola, Pedro, ¿qué tal? – Bok, Pedro, kako ide?
+C|2026-12-04-04
+K|jezik
+P|Kako se na španjolskom kaže "Drago mi je" (pri upoznavanju)?
+O|Mucho gusto [mučo gusto] ili Encantado / Encantada
+E|Me llamo Luis. Mucho gusto. – Zovem se Luis. Drago mi je.
+C|2026-12-04-05
+K|ai
+P|Što je eksploit (exploit)?
+O|Kod ili postupak koji iskorištava sigurnosni propust u softveru, npr. za pokretanje naredbi bez dopuštenja. Javni eksploit znači da ga svatko može upotrijebiti.
+C|2026-12-04-06
+K|ai
+P|Što je postkvantna kriptografija?
+O|Šifriranje koje bi trebalo odoljeti i budućim kvantnim računalima; NIST je prve standarde objavio 2024., većinom temeljene na matematičkim rešetkama.
+C|2026-12-04-07
+K|znanje
+P|Tko bira dobitnika Nobelove nagrade za mir i gdje se ona dodjeljuje?
+O|Norveški Nobelov odbor od pet članova koje imenuje norveški parlament; dodjeljuje se u Oslu, a ostale Nobelove nagrade u Stockholmu.
+C|2026-12-04-08
+K|znanje
+P|Koje vode povezuje Hormuški tjesnac?
+O|Perzijski zaljev s Omanskim zaljevom i Arapskim morem; između Irana i Omana, jedan od najvažnijih pravaca za prijevoz nafte.
+C|2026-12-04-09
+K|vijesti
+P|Koliko iznosi dragovoljački dodatak braniteljima za 2027.?
+O|108 eura godišnje po osobi (20 posto osnovice od 540 eura); trebalo bi ga dobiti oko 104.000 dragovoljaca, a isplaćuje se u prosincu.
+C|2026-12-04-10
+K|vijesti
+P|Što je šef Nvidije Jensen Huang prvi put priznao pred američkim Senatom?
+O|Da su Nvidijini čipovi krijumčareni u Kinu; tvrdi da se to događalo daleko niže u opskrbnom lancu, a ne kroz isporuke Nvidije.

@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-04",
+  "kartice": [
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Hasta mañana [asta manjana]",
+      "odgovor": "Vidimo se sutra / Do sutra",
+      "primjer": "Adiós, Ana. ¡Hasta mañana! – Bok, Ana. Do sutra!"
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "De nada",
+      "odgovor": "Nema na čemu (odgovor na gracias)",
+      "primjer": "– Gracias. – De nada. – Hvala. – Nema na čemu."
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "¿Qué tal? [ke tal]",
+      "odgovor": "Kako si? / Kako ide? (neformalno)",
+      "primjer": "Hola, Pedro, ¿qué tal? – Bok, Pedro, kako ide?"
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Kako se na španjolskom kaže \"Drago mi je\" (pri upoznavanju)?",
+      "odgovor": "Mucho gusto [mučo gusto] ili Encantado / Encantada",
+      "primjer": "Me llamo Luis. Mucho gusto. – Zovem se Luis. Drago mi je."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je eksploit (exploit)?",
+      "odgovor": "Kod ili postupak koji iskorištava sigurnosni propust u softveru, npr. za pokretanje naredbi bez dopuštenja. Javni eksploit znači da ga svatko može upotrijebiti."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je postkvantna kriptografija?",
+      "odgovor": "Šifriranje koje bi trebalo odoljeti i budućim kvantnim računalima; NIST je prve standarde objavio 2024., većinom temeljene na matematičkim rešetkama."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Tko bira dobitnika Nobelove nagrade za mir i gdje se ona dodjeljuje?",
+      "odgovor": "Norveški Nobelov odbor od pet članova koje imenuje norveški parlament; dodjeljuje se u Oslu, a ostale Nobelove nagrade u Stockholmu."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Koje vode povezuje Hormuški tjesnac?",
+      "odgovor": "Perzijski zaljev s Omanskim zaljevom i Arapskim morem; između Irana i Omana, jedan od najvažnijih pravaca za prijevoz nafte."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Koliko iznosi dragovoljački dodatak braniteljima za 2027.?",
+      "odgovor": "108 eura godišnje po osobi (20 posto osnovice od 540 eura); trebalo bi ga dobiti oko 104.000 dragovoljaca, a isplaćuje se u prosincu."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Što je šef Nvidije Jensen Huang prvi put priznao pred američkim Senatom?",
+      "odgovor": "Da su Nvidijini čipovi krijumčareni u Kinu; tvrdi da se to događalo daleko niže u opskrbnom lancu, a ne kroz isporuke Nvidije."
+    }
+  ]
+}

@@ -1,71 +1,73 @@
-D|2026-12-03
+D|2026-12-04
 N|Jutarnji pregled
-R|Vijesti od 2. prosinca 2026.
-V|Zagreb danas: sunčano i hladno, otprilike od -6 do -1 °C. Za vikend oblačnije; u subotu u Gorskoj Hrvatskoj moguć slab snijeg, a na Jadranu olujna bura.
-G|2026-12-03T05:13:14Z
-U|Sabor nije izabrao nijednog od četiri kandidata za tri upražnjena mjesta ustavnih sudaca; slijedi treći javni poziv.
-U|Inflacija u Hrvatskoj u studenome je, prema prvoj procjeni DZS-a, usporila na 4 posto, s 4,9 posto u listopadu.
-U|Ministar financija Ćorić kaže da će umirovljenici ukidanje poreza na mirovine osjetiti tek u veljači.
-U|Umro je Warren Buffett, jedan od najpoznatijih svjetskih ulagača i tvorac Berkshire Hathawaya, u 96. godini.
-U|Američki državni tajnik Rubio na sastanku NATO-a u Bruxellesu upozorio je da bi se rat u Ukrajini mogao proširiti na druge zemlje.
+R|Vijesti od 3. prosinca 2026.
+V|Zagreb danas: oblačno i hladno, otprilike od -4 do 1 °C, bez oborina. Za vikend na Jadranu jaka do olujna bura.
+G|2026-12-04T05:12:25Z
+U|NSA je upozorila da otkrića umjetne inteligencije utječu na današnje šifriranje, a osam tehnoloških divova, među njima Apple, Google, Microsoft, OpenAI i Anthropic, poziva na hitan prijelaz na postkvantnu kriptografiju.
+U|Sabor je raspravljao o zakonima kojima se ukida umanjenje braniteljskih i drugih povlaštenih mirovina i uvodi godišnji dragovoljački dodatak.
+U|Crna Gora poslala je Hrvatskoj prijedlog o granici na tridesetak stranica; premijer Plenković poručio je da je riječ o hrvatskom teritoriju.
+U|Prema WSJ-u, državni tajnik Rubio rekao je saveznicima u NATO-u da Rusija nije ozbiljna u mirovnim pregovorima; Njemačka je pozvala ruskog veleposlanika nakon oštećenja veleposlanstva u Kijevu.
+U|Šef Nvidije Jensen Huang pred američkim Senatom prvi je put priznao da su čipovi te tvrtke krijumčareni u Kinu.
 S|Hrvatska
-T|Propao izbor ustavnih sudaca
-X|Sabor ni u ovom pokušaju nije popunio tri upražnjena mjesta u Ustavnom sudu. Za izbor je potrebna dvotrećinska većina, najmanje 101 glas, a nijedan od četiri kandidata koje je predložio saborski Odbor za Ustav nije je dobio: najviše glasova dobio je Pajalić (87), zatim Sučević (79), Selanec (48) i Horvat Vuković (37). Glasovanje je bilo javno. Slijedi raspisivanje trećeg javnog poziva. Prema izvještajima od srijede, HDZ i SDP još se nisu dogovorili o kriterijima. Sličan pokušaj propao je i u proljeće, a Ustavni sud i dalje radi s deset sudaca.
-Z|Bez dogovora vladajućih i oporbe Ustavni sud ostaje nepotpun, a izbor sudaca bez dvotrećinske većine nije moguć.
-I|N1, Index.hr, Dnevnik.hr, OG Portal
-T|Ukidanje poreza na mirovine vidljivo tek u veljači
-X|Ministar financija Tomislav Ćorić rekao je da će umirovljenici ukidanje poreza na mirovine, koje stupa na snagu 1. siječnja 2027., na isplati osjetiti tek u veljači. Dodatak na mirovine trebao bi, prema njegovim riječima, stići znatno prije.
-Z|Siječanjska mirovina, isplaćena u veljači, prva je na koju se novo pravilo odnosi.
-I|N1
+T|Veće mirovine braniteljima i dragovoljački dodatak
+X|Sabor je u četvrtak raspravljao o četiri zakona kojima se povećavaju mirovinska prava branitelja, pripadnika vojske i policije, vatrogasaca i kazališnih umjetnika. Glavna je promjena ukidanje preostalog umanjenja tih mirovina od 8 do 20 posto, uvedenog 2002. godine. Uvodi se i godišnji dragovoljački dodatak u visini 20 posto osnovice koju Vlada određuje svake godine; za 2027. osnovica iznosi 540 eura, što je 108 eura po osobi, a dodatak bi trebao dobiti oko 104.000 dragovoljaca. Za svaki mjesec u borbenom sektoru mirovina se povećava za 3 eura. Zastupnici su izmjene uglavnom pozdravili; prema procjenama iz rasprave, korist će imati oko 270.000 branitelja i članova obitelji.
+Z|Povećanje braniteljskih mirovina trebalo bi početi od siječnja, a dodatak se isplaćuje u prosincu.
+I|Sabor, Novi list, HRV.hr, Prigorski.hr
+T|Doživotni zatvor pred Saborom
+X|Sabor je u srijedu u drugom čitanju raspravljao o izmjenama Kaznenog zakona kojima bi se u Hrvatskoj prvi put uveo doživotni zatvor, i to za 15 najtežih kaznenih djela. Osuđeni bi mogli tražiti uvjetni otpust nakon 25 godina, a uvodi se i kazneno djelo ekocida. Najviše spora izazvala je mogućnost izricanja doživotnog zatvora mlađim punoljetnicima od 18 do 21 godine, koju je ministar pravosuđa Damir Habijan branio za najteža djela, dok je oporba upozoravala i na prenapučenost zatvora. Ako budu izglasane, glavne izmjene trebale bi se primjenjivati od 1. siječnja 2027.
+Z|Riječ je o najvećem pooštrenju kaznenog zakonodavstva u posljednjih nekoliko godina; glasovanje tek slijedi.
+I|HRT, Tportal, OG Portal, Lika Express
 T|Crna Gora poslala prijedlog o granici
-X|Crna Gora poslala je Hrvatskoj prijedlog za rješavanje pitanja granice. Zagreb traži da se najprije ugovorom potvrdi nekadašnja granica na kopnu, a da se zatim nastave pregovori o razgraničenju na moru. Premijer Plenković ranije je poručio da arbitraža ne dolazi u obzir.
-Z|Hrvatska rješavanje otvorenih pitanja, među njima Prevlake, postavlja kao uvjet za ulazak Crne Gore u EU.
-I|N1, Dnevnik.hr
+X|Crna Gora poslala je Hrvatskoj prijedlog za rješavanje spora o kopnenoj i morskoj granici, na tridesetak stranica. Premijer Andrej Plenković poručio je: "To je hrvatski teritorij i takav će i ostati." Vlada je u četvrtak donijela odluke o pokretanju postupaka za sklapanje ugovora s Crnom Gorom o kopnenoj granici i o naknadi hrvatskim građanima koji su bili zatočeni u logoru Morinj. Ured crnogorskog predsjednika Jakova Milatovića istodobno je kritizirao izjave ministra vanjskih poslova Gordana Grlića Radmana.
+Z|Hrvatska rješavanje otvorenih pitanja s Crnom Gorom veže uz njezin put u EU.
+I|Dnevnik.hr
 T|Ukratko
-X|Broj oboljelih od gripe raste: prema N1, HZJZ je zaključno s 48. tjednom zabilježio ukupno 1.637 slučajeva. Na sjednici saborskog odbora o psihijatrijskoj skrbi zastupnica Ivana Kekin kritizirala je to što nisu došli ni ministrica zdravstva ni državni tajnici. Glavni državni odvjetnik Ivan Turudić rekao je da u istrazi smrti u Klinici Sveti Ivan u Jankomiru obdukcijski nalaz još nije stigao. U Otoku je obilježena 35. obljetnica pogibije prvih hrvatskih zrakoplovaca u Domovinskom ratu.
-I|N1, Novi list, HRV.hr
+X|Premijer Plenković najavio je da će Vlada analizirati model dodjele državnog poljoprivrednog zemljišta u zakup i pripremiti novi zakon o poljoprivrednom zemljištu. USKOK je proveo radnje u splitskom HNK-u, a oporba zbog toga proziva gradonačelnika Tomislava Šutu. Sela oko Drežnice odsječena su zbog vode na cestama, a djeca imaju nastavu na daljinu.
+I|Novi list, Dnevnik.hr
 S|Svijet
-T|Rubio: rat u Ukrajini mogao bi se proširiti
-X|Na sastanku ministara vanjskih poslova NATO-a u Bruxellesu američki državni tajnik Marco Rubio upozorio je da bi se rat u Ukrajini mogao proširiti. "Jedino gore od rata koji sada traje jest rat koji se proširi na druge zemlje", rekao je uz glavnog tajnika NATO-a Marka Ruttea. Ministri su raspravljali o odgovoru na ruska narušavanja zračnog prostora i sumnje na sabotaže na teritoriju saveznica. Estonija je od 1. prosinca obustavila promet na cestovnim prijelazima s Rusijom, a Latvija je najavila strože kontrole bez zatvaranja granice. Ukrajinski ministar vanjskih poslova Andrij Sibiha izvijestio je saveznike o stanju na bojištu i potrebama uoči zime.
-Z|Upozorenje dolazi iz Washingtona, koji istodobno posreduje u mirovnim pregovorima.
-I|CNBC, Al Jazeera, State Department
-T|Novi ruski napadi na Ukrajinu
-X|Prema Al Jazeeri, ruski napadi dronovima i projektilima diljem Ukrajine ubili su najmanje 24 osobe, od toga 10 u Kijevu. Rusija istodobno tvrdi da je tijekom noći oborila više od 850 ukrajinskih dronova.
-I|Al Jazeera
-T|UN još bez nasljednika Guterresa
-X|Mandat glavnog tajnika UN-a Antónija Guterresa završava 31. prosinca, a Vijeće sigurnosti još se nije dogovorilo o nasljedniku. I deveto probno glasovanje, 20. studenoga, završilo je bez konsenzusa. Kandidat mora dobiti najmanje devet glasova potpore i nijedan veto stalnih članica, a Povelja UN-a ne predviđa što se događa ako mjesto ostane upražnjeno.
-Z|UN dosad nikad nije ostao bez glavnog tajnika na kraju mandata.
-I|Al Jazeera, dpa/Bernama, TimesLIVE
+T|Rubio: Rusija nije ozbiljna u pregovorima
+X|Prema pisanju Wall Street Journala, američki državni tajnik Marco Rubio rekao je saveznicima na sastanku NATO-a u Bruxellesu da Moskva nije ozbiljna u nastojanjima da okonča rat u Ukrajini, što odudara od izjava predsjednika Trumpa i njegovih izaslanika. Izaslanici Jared Kushner i Steve Witkoff u Washingtonu su se sastali sa savjetnicima za nacionalnu sigurnost Velike Britanije, Francuske i Njemačke o sigurnosnim jamstvima za Ukrajinu. Posljednja izravna runda pregovora, u Abu Dhabiju prije otprilike tri tjedna, završila je bez proboja, ali uz dogovor o velikoj razmjeni zarobljenika.
+Z|Procjena dolazi iz samog vrha američke diplomacije, koja istodobno posreduje u pregovorima.
+I|WSJ preko Ukrinforma, Arab News, PBS
+T|Njemačka pozvala ruskog veleposlanika
+X|Njemačka je u četvrtak pozvala ruskog veleposlanika Sergeja Nečajeva nakon što je u ruskom napadu dronovima na Kijev u srijedu oštećeno njemačko veleposlanstvo; oštećeni su pročelje i prozori, a nitko od osoblja nije ozlijeđen. Ministar vanjskih poslova Johann Wadephul naložio je poziv, a Berlin je obećao Ukrajini dodatne rakete protuzračne obrane. Rusko veleposlanstvo u Berlinu tvrdi da nema dokaza da je štetu prouzročio ruski dron. U istom napadu, prema izvještajima, poginula je najmanje 21 osoba, a dan ranije Velika Britanija pozvala je ruskog veleposlanika zbog oštećenja rezidencije svog veleposlanika u Kijevu.
+I|Bloomberg, Foreign Policy, Yahoo News
+T|Rat s Iranom: Trump ne traži sporazum
+X|Predsjednik Trump rekao je da SAD "ne traži" sporazum s Iranom i da bi rat mogao brzo završiti, a branio je i ministra obrane Petea Hegsetha. Prema New York Timesu, borbe oko Hormuškog tjesnaca najžešće su od ljeta; Iran tvrdi da su tankeri udarili u morske mine, što američki dužnosnik opovrgava. Američko zapovjedništvo CENTCOM navodi da je pomorskom blokadom vraćeno 163 broda, a Iran traži od UN-a da zaustavi blokadu. Senat je ponovno odbio rezoluciju o ograničavanju Trumpovih ovlasti za napade na Iran.
+Z|Sukobi oko Hormuškog tjesnaca izravno utječu na cijene nafte i energije, pa tako i na inflaciju u Europi.
+I|CBS News, ABC News, Iran International
 T|Ukratko
-X|U meksičkoj saveznoj državi Zacatecas odjeknule su dvije eksplozije usred sukoba kartela. Al Jazeera izvještava o novim napadima izraelskih doseljenika na crkvu na okupiranoj Zapadnoj obali i o novim poplavama u Gazi, gdje raseljene obitelji traže zaklon od još jedne oluje.
-I|Al Jazeera
+X|Norveška vladajuća Laburistička stranka nije ponovno predložila Jørgena Watnea Frydnesa za predsjednika Nobelova odbora za mir; Trump je ocijenio da to dokazuje da je nagrada "politički kontrolirana", a premijer Jonas Gahr Støre poručio je da odbor odlučuje potpuno neovisno. Američki Senat izglasao je zakon koji državama i žrtvama omogućuje tužbe radi objave dodatnih spisa o Jeffreyju Epsteinu; zakon ide predsjedniku na potpis.
+I|Reuters, Yahoo News
 S|Ekonomija i financije
-T|Inflacija u Hrvatskoj usporila na 4 posto
-X|Prema prvoj procjeni Državnog zavoda za statistiku, potrošačke cijene u studenome bile su 4 posto više nego godinu ranije, nakon 4,9 posto u listopadu; u odnosu na listopad pale su 0,3 posto. Energija je na godišnjoj razini poskupjela 14,9 posto, usluge 7,5 posto, a hrana, piće i duhan 0,5 posto, dok su industrijski neprehrambeni proizvodi pojeftinili 1,5 posto. Po harmoniziranom indeksu (HICP) inflacija iznosi 3,8 posto, iznad prosjeka eurozone od 3,7 posto. Konačne podatke DZS objavljuje 15. prosinca.
-Z|Prekinut je tromjesečni rast inflacije, ali energija i usluge i dalje snažno poskupljuju.
-I|DZS, HRT, Novi list, Index.hr
-T|Umro Warren Buffett
-X|Warren Buffett, jedan od najpoznatijih ulagača u povijesti, umro je u utorak u 96. godini, objavio je Berkshire Hathaway, tvrtka koju je desetljećima vodio. S mjesta izvršnog direktora povukao se krajem 2025., a nasljednik mu je Greg Abel, kojeg je sam odabrao. Njegovo bogatstvo procjenjuje se na oko 160 milijardi dolara, a prema Al Jazeeri troje djece trebalo bi ga do 2034. raspodijeliti obiteljskim zakladama.
-Z|Buffett je postao simbol dugoročnog ulaganja; njegova pisma dioničarima generacije ulagača čitaju kao udžbenik.
-I|NPR, Al Jazeera, Fox Business, Yahoo Finance
-T|Hrvatska i Slovenija o nuklearnoj energiji
-X|Ministar gospodarstva Ante Šušnjar rekao je za HRT da su Hrvatska i Slovenija razgovarale o proširenju kapaciteta nuklearne elektrane Krško i mogućem slovenskom ulaganju u buduće hrvatske nuklearne projekte. Prema njegovim riječima, udruživanje sa susjedima moglo bi znatno smanjiti troškove gradnje novih nuklearki. Dodao je da dio ulagača odustaje od natječaja za priključenje na mrežu.
-I|Energetika-net, HRT
+T|ECB pred povećanjem kamata
+X|Inflacija u eurozoni u studenome je, prema brzoj procjeni Eurostata, usporila na 3,7 posto, s 4 posto u listopadu, a temeljna inflacija na 2,4 posto. Unatoč tome, više članova Upravnog vijeća ECB-a, među njima Yannis Stournaras i Olli Rehn, daje do znanja da je povećanje kamatnih stopa na sjednici 17. prosinca vrlo vjerojatno; tržišta očekuju povećanje od 0,25 postotnih bodova. Stournaras je dodao da je put kamata u 2027. vrlo neizvjestan. Euro je blizu najniže razine prema dolaru u 20 mjeseci.
+Z|Više kamate ECB-a znače skuplje kredite s promjenjivom kamatom, ali i bolje prinose na štednju i trezorske zapise.
+I|Morningstar, FXStreet
+T|Nezaposlenost u Hrvatskoj i dalje niska
+X|Prema DZS-u, stopa registrirane nezaposlenosti u listopadu je iznosila 3,6 posto, nakon 3,4 posto u rujnu, a broj zaposlenih bio je oko 1,76 milijuna, 0,9 posto manje nego godinu ranije. Po anketnoj metodologiji Eurostata, nezaposlenost u Hrvatskoj u listopadu iznosila je 4,4 posto, znatno ispod prosjeka EU-a od 6,2 posto; u eurozoni je porasla na 6,6 posto.
+I|DZS, HRT, Forbes Hrvatska, IstraIN
+T|Bitcoin pao nakon upozorenja o šifriranju
+X|Nakon upozorenja američke NSA da otkrića umjetne inteligencije utječu na kriptografiju koja se danas koristi, bitcoin je pao na najnižu razinu u dvije godine; izvori navode pad od šest do više od deset posto. Dionice Microsofta, Alphabeta, Mete i Amazona pale su između 2 i 2,5 posto, a dionice tvrtki za kibernetičku sigurnost porasle su. Adam Back iz tvrtke Blockstream ocijenio je da upozorenje ne donosi ništa novo.
+Z|Sigurnost bitcoina počiva na kriptografiji za koju se strahuje da bi je buduća tehnologija mogla probiti.
+I|CBS News, CoinDesk, Invezz, StockTitan
 T|Ukratko
-X|Krajem prosinca istječe prijelazni rok iz Zakona o upravljanju i održavanju zgrada: suvlasnici koji ne usvoje propisane programe održavanja morat će plaćati peterostruki iznos zadnje pričuve, pa bi pričuva od 40 eura mogla narasti na 200 eura mjesečno. Zagrebačka burza u srijedu je trgovala uz slab promet; Crobex je oko 16 sati bio na 4.441,90 boda (+0,21 %), a najviše se trgovalo dionicama Atlantic grupe.
-Z|Vlasnici stanova trebali bi provjeriti je li njihova zgrada na vrijeme usvojila program održavanja.
-I|N1, Glas Istre
+X|Crobex je u četvrtak treći dan zaredom porastao, za 0,29 posto na 4.454 boda, a Crobex10 za 0,59 posto na 2.937 bodova; redovni promet dionicama bio je oko 1,4 milijuna eura, uz blok-transakciju dionicama Končara od gotovo 529 tisuća eura. Infobip je tijekom Cyber Weekenda zabilježio 8,83 milijarde interakcija porukama, 18,9 posto više nego lani.
+I|Glas Istre/Hina, IstraIN
 S|Tehnologija i AI
-T|AWS: model Ergo i novi čipovi
-X|Na konferenciji re:Invent u Las Vegasu Amazon Web Services predstavio je Ergo, svoj AI model otvorenih težina. Prema AWS-u, na čipovima Trainium3 u servisu Bedrock radi brzinom od oko 400 tokena u sekundi, a cijena je 1 dolar za milijun ulaznih i 3 dolara za milijun izlaznih tokena; brža inačica Ergo Turbo u ograničenom je pretpregledu. Predstavljen je i sustav Trainium3SR, koji Trainium3 spaja s novim čipom temeljenim na SRAM memoriji radi bržeg i energetski učinkovitijeg generiranja odgovora. Trainium4 najavljen je za drugu polovicu 2027. Većina novosti zasad je u pretpregledu, a brojke o učinkovitosti dolaze od samog AWS-a.
-Z|Amazon gradi vlastite čipove i modele kako bi manje ovisio o Nvidiji i konkurirao OpenAI-ju i Googleu.
-I|Quartz, InsideAI News, About Amazon
-T|Claude prvi put u vlastitim podatkovnim centrima
-X|AWS i Anthropic objavili su da će velike tvrtke prvi put moći pokretati modele Claude u vlastitim podatkovnim centrima (on-premises), preko AWS-ove ponude AI Factories i servisa Bedrock. Anthropic je ovaj tjedan objavio i aplikaciju Claude za Apple Watch, dostupnu na svim planovima, uključujući besplatni.
-Z|Banke, državne službe i drugi s osjetljivim podacima dosad nisu mogli koristiti Claude bez slanja podataka u oblak.
-I|TechCrunch, Quartz, MacRumors
-T|Europa Clipper danas prolazi pokraj Zemlje
-X|NASA-ina letjelica Europa Clipper danas prolazi pokraj Zemlje i koristi njezinu gravitaciju kako bi ubrzala i promijenila putanju prema Jupiteru. Najbliže će proći na oko 3.200 kilometara, zapadno od Afrike. Tijekom preleta bit će uključeni znanstveni instrumenti, a magnetometar će se jedini put nakon lansiranja moći precizno kalibrirati prema Zemljinu magnetskom polju. U orbitu oko Jupitera trebala bi ući 11. travnja 2030., a prvi prelet Jupiterova mjeseca Europe planiran je u ožujku 2031.
-Z|Misija će istražiti može li ocean ispod leda Europe imati uvjete za život.
-I|NASA, Universe Today, Newsweek
-K|Rješenje jučerašnje mozgalice: napuni posudu od 5 litara i iz nje napuni posudu od 3 litre, pa u većoj ostanu 2 litre. Prolij malu posudu i u nju prelij te 2 litre. Ponovno napuni veliku posudu i iz nje dolij malu do vrha; stane još samo 1 litra, pa u velikoj ostanu točno 4 litre. Preporuka za čitanje: "The Snowball: Warren Buffett and the Business of Life" Alice Schroeder (2008), opsežna biografija nastala uz Buffettovu suradnju, koja prati kako je dječak iz Omahe postao jedan od najbogatijih ljudi na svijetu i zašto je toliko vjerovao u strpljivo, dugoročno ulaganje.
+T|NSA i tehnološki divovi: hitno na postkvantno šifriranje
+X|Američka agencija NSA u srijedu je pozvala operatere državnih mreža da ubrzaju prijelaz na postkvantno šifriranje, navodeći kao razlog i današnja otkrića umjetne inteligencije, a ne samo buduća kvantna računala. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI i Oracle u zajedničkoj su izjavi "snažno podržali" poziv da organizacije što prije prijeđu na NIST-ove postkvantne standarde. Anthropic je u ponedjeljak objavio istraživanje o novim metodama kojima bi buduće kvantno računalo teoretski moglo napasti rešetkastu (lattice) kriptografiju, ali navodi da ono nema praktične posljedice za današnje sustave. Nije jasno odnosi li se upozorenje NSA na to istraživanje.
+Z|Šifriranje štiti bankarstvo, poruke i osobne podatke; prijelaz na nove standarde dugotrajan je posao za tvrtke i državu.
+I|CNBC, Al Jazeera, Axios, The Record
+T|Jensen Huang priznao krijumčarenje čipova
+X|Na trosatnom saslušanju pred senatskim Odborom za bankarstvo šef Nvidije Jensen Huang prvi je put javno priznao da su čipovi te tvrtke krijumčareni u Kinu, nakon što je to dugo poricao. Tvrdi da se to događalo mnogo koraka dalje u opskrbnom lancu, a ne kroz Nvidijine isporuke. Senatori su ga ispitivali i o singapurskoj tvrtki Megaspeed, za koju se sumnja da je krijumčarila čipove, a za koju Huang kaže da ne vjeruje da je odgovorna. Odbor je izglasao da će ministru trgovine Howardu Lutnicku poslati sudski poziv ako se ne pojavi na saslušanju kasnije ovaj mjesec.
+Z|Izvozna ograničenja za AI čipove ključni su alat SAD-a u tehnološkom nadmetanju s Kinom.
+I|NPR, NBC News, CBC, BNN Bloomberg
+T|Anthropic odgađa novi model
+X|Anthropic je odgodio početak treniranja svog sljedećeg velikog modela za najmanje šest tjedana, sa studenoga 2026. na siječanj 2027., i premjestio više od 100 zaposlenika u timove za sigurnost. Tvrtka navodi da odgodu nije potaknuo nikakav sigurnosni incident. Uvodi i dobrovoljno pravilo od 14 dana čekanja između treniranja novog modela i njegova korištenja za razvoj sljedećih modela, a šef tvrtke Dario Amodei traži da Kongres zakonom propiše takvu stanku, u početku možda od 60 do 90 dana.
+Z|Prvi je put da jedan od vodećih AI laboratorija javno usporava razvoj i traži zakonsko ograničenje brzine samopoboljšavanja AI-ja.
+I|MacRumors, The Decoder, Tech Times
+T|Ukratko
+X|Google je predstavio Gemini 4 Live i Gemini 4 Live Translate, modele za glasovni razgovor i prijevod uživo; Live Translate dolazi u aplikaciju Google Translate za Android i iOS i radi s bilo kojim slušalicama. Za vBulletin, popularni softver za forume, objavljen je javni eksploit za kritičnu ranjivost koja omogućuje izvršavanje naredbi bez prijave; zakrpa postoji od 19. studenoga pa administratori trebaju odmah ažurirati.
+I|VentureBeat, Search Engine Roundtable, The Hacker News
+K|Pojam dana – postkvantna kriptografija: To su metode šifriranja osmišljene tako da ih ne mogu probiti ni klasična ni buduća kvantna računala. Današnje šifriranje, primjerice RSA, oslanja se na matematičke probleme koje bi dovoljno snažno kvantno računalo moglo brzo riješiti. Zato je američki institut NIST 2024. objavio prve standarde postkvantne kriptografije, a većina ih se temelji na takozvanim rešetkama (lattices), geometrijskim strukturama u kojima je pronalaženje određenih točaka iznimno teško. Problem je što se podaci ukradeni danas mogu spremiti i dešifrirati godinama kasnije, pa stručnjaci savjetuju da se s prijelazom ne čeka.
