@@ -2,7 +2,7 @@ D|2026-12-04
 N|Jutarnji pregled
 R|Vijesti od 3. prosinca 2026.
 V|Zagreb danas: oblačno i hladno, otprilike od -4 do 1 °C, bez oborina. Za vikend na Jadranu jaka do olujna bura.
-G|2026-12-04T05:12:25Z
+G|2026-12-04T10:45:15Z
 U|NSA je upozorila da otkrića umjetne inteligencije utječu na današnje šifriranje, a osam tehnoloških divova, među njima Apple, Google, Microsoft, OpenAI i Anthropic, poziva na hitan prijelaz na postkvantnu kriptografiju.
 U|Sabor je raspravljao o zakonima kojima se ukida umanjenje braniteljskih i drugih povlaštenih mirovina i uvodi godišnji dragovoljački dodatak.
 U|Crna Gora poslala je Hrvatskoj prijedlog o granici na tridesetak stranica; premijer Plenković poručio je da je riječ o hrvatskom teritoriju.

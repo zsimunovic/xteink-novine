@@ -86,5 +86,5 @@ Mijenjaj ovu datoteku ako želiš promijeniti što ulazi u novine.
    - `rubrike` – lista `{naziv, clanci: [{naslov, tekst, zasto?, izvor}]}`
    - `zanimljivost` – `{tekst, autor?}`
 5. `python3 napravi_epub.py izdanja/GGGG-MM-DD.json`
-6. `python3 napravi_katalog.py`
+6. `python3 napravi_katalog.py` (index.html i najnovije.txt za InkApp; OPDS se više ne generira)
 7. Commit ("Izdanje GGGG-MM-DD") i push na `main`.
