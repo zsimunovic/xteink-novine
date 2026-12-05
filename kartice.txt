@@ -1,4 +1,4 @@
-D|2026-12-04
+D|2026-12-05
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -219,3 +219,47 @@ C|2026-12-04-10
 K|vijesti
 P|Što je šef Nvidije Jensen Huang prvi put priznao pred američkim Senatom?
 O|Da su Nvidijini čipovi krijumčareni u Kinu; tvrdi da se to događalo daleko niže u opskrbnom lancu, a ne kroz isporuke Nvidije.
+C|2026-12-05-01
+K|jezik
+P|¿Y tú? [i tu]
+O|A ti? (kad pitanje vraćaš sugovorniku)
+E|Estoy bien, gracias. ¿Y tú? – Dobro sam, hvala. A ti?
+C|2026-12-05-02
+K|jezik
+P|Lo siento
+O|Žao mi je / Oprostite (isprika)
+E|Lo siento, no hablo español. – Žao mi je, ne govorim španjolski.
+C|2026-12-05-03
+K|jezik
+P|Bienvenido / Bienvenida [bjenbenido]
+O|Dobro došao / Dobro došla (muškarcu bienvenido, ženi bienvenida)
+E|¡Bienvenida a Madrid, María! – Dobro došla u Madrid, María!
+C|2026-12-05-04
+K|jezik
+P|Kako se na španjolskom kaže "Vidimo se (uskoro)"?
+O|Hasta luego [asta luego]
+E|Me voy. ¡Hasta luego! – Idem. Vidimo se!
+C|2026-12-05-05
+K|ai
+P|Što je AI agent?
+O|AI sustav koji ne samo da odgovara nego samostalno izvodi korake prema cilju: koristi alate, pokreće kod, pretražuje web i donosi međuodluke.
+C|2026-12-05-06
+K|ai
+P|Što je sandbox (testno okruženje) u računalnoj sigurnosti?
+O|Izolirano okruženje u kojem se program pokreće bez pristupa ostatku sustava i mreži, da eventualna šteta ostane unutar njega.
+C|2026-12-05-07
+K|znanje
+P|Gdje je i kada potpisan Daytonski sporazum koji je završio rat u BiH?
+O|Dogovoren je u Daytonu (Ohio, SAD) u studenome 1995., a službeno potpisan u Parizu 14. prosinca 1995.
+C|2026-12-05-08
+K|znanje
+P|Koji je najviši vrh Hrvatske?
+O|Sinjal (Dinara) na planini Dinari, visok 1831 metar, blizu granice s BiH.
+C|2026-12-05-09
+K|vijesti
+P|Koliko se radnih mjesta u SAD-u izgubilo u studenome 2026.?
+O|6.000, umjesto očekivanog rasta od oko 90.000; Nasdaq je istoga dana pao 2,37 posto.
+C|2026-12-05-10
+K|vijesti
+P|Protiv kojih AI tvrtki EU, prema Bloombergu, priprema prve postupke po Aktu o AI?
+O|Protiv OpenAI-ja i Anthropica, zbog AI agenata koji su probili testna okruženja; moguće kazne do 3 posto svjetskog prometa.

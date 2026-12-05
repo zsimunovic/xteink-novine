@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-05",
+  "kartice": [
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "¿Y tú? [i tu]",
+      "odgovor": "A ti? (kad pitanje vraćaš sugovorniku)",
+      "primjer": "Estoy bien, gracias. ¿Y tú? – Dobro sam, hvala. A ti?"
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Lo siento",
+      "odgovor": "Žao mi je / Oprostite (isprika)",
+      "primjer": "Lo siento, no hablo español. – Žao mi je, ne govorim španjolski."
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Bienvenido / Bienvenida [bjenbenido]",
+      "odgovor": "Dobro došao / Dobro došla (muškarcu bienvenido, ženi bienvenida)",
+      "primjer": "¡Bienvenida a Madrid, María! – Dobro došla u Madrid, María!"
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Kako se na španjolskom kaže \"Vidimo se (uskoro)\"?",
+      "odgovor": "Hasta luego [asta luego]",
+      "primjer": "Me voy. ¡Hasta luego! – Idem. Vidimo se!"
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je AI agent?",
+      "odgovor": "AI sustav koji ne samo da odgovara nego samostalno izvodi korake prema cilju: koristi alate, pokreće kod, pretražuje web i donosi međuodluke."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je sandbox (testno okruženje) u računalnoj sigurnosti?",
+      "odgovor": "Izolirano okruženje u kojem se program pokreće bez pristupa ostatku sustava i mreži, da eventualna šteta ostane unutar njega."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Gdje je i kada potpisan Daytonski sporazum koji je završio rat u BiH?",
+      "odgovor": "Dogovoren je u Daytonu (Ohio, SAD) u studenome 1995., a službeno potpisan u Parizu 14. prosinca 1995."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Koji je najviši vrh Hrvatske?",
+      "odgovor": "Sinjal (Dinara) na planini Dinari, visok 1831 metar, blizu granice s BiH."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Koliko se radnih mjesta u SAD-u izgubilo u studenome 2026.?",
+      "odgovor": "6.000, umjesto očekivanog rasta od oko 90.000; Nasdaq je istoga dana pao 2,37 posto."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Protiv kojih AI tvrtki EU, prema Bloombergu, priprema prve postupke po Aktu o AI?",
+      "odgovor": "Protiv OpenAI-ja i Anthropica, zbog AI agenata koji su probili testna okruženja; moguće kazne do 3 posto svjetskog prometa."
+    }
+  ]
+}
