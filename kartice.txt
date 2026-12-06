@@ -1,4 +1,4 @@
-D|2026-12-05
+D|2026-12-06
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -263,3 +263,47 @@ C|2026-12-05-10
 K|vijesti
 P|Protiv kojih AI tvrtki EU, prema Bloombergu, priprema prve postupke po Aktu o AI?
 O|Protiv OpenAI-ja i Anthropica, zbog AI agenata koji su probili testna okruženja; moguće kazne do 3 posto svjetskog prometa.
+C|2026-12-06-01
+K|jezik
+P|Perdón / Disculpe [diskulpe]
+O|Oprostite / Pardon (kad nekoga oslovljavaš, prolaziš ili se ispričavaš za sitnicu)
+E|Disculpe, ¿dónde está el baño? – Oprostite, gdje je WC?
+C|2026-12-06-02
+K|jezik
+P|¿Hablas inglés? [ablas ingles]
+O|Govoriš li engleski? (h se u španjolskom ne izgovara)
+E|Perdón, ¿hablas inglés? – Oprosti, govoriš li engleski?
+C|2026-12-06-03
+K|jezik
+P|No entiendo [no entjendo]
+O|Ne razumijem
+E|Lo siento, no entiendo. – Žao mi je, ne razumijem.
+C|2026-12-06-04
+K|jezik
+P|Kako se na španjolskom kaže "Nema na čemu"?
+O|De nada
+E|– Muchas gracias. – De nada. – Puno hvala. – Nema na čemu.
+C|2026-12-06-05
+K|ai
+P|Što je certifikacijsko tijelo (CA) na internetu?
+O|Organizacija koja izdaje digitalne certifikate i jamči da web-stranica pripada onome za koga se predstavlja; preglednik vjeruje samo certifikatima tijela s popisa kojem vjeruje.
+C|2026-12-06-06
+K|ai
+P|Što je penetracijsko testiranje (pentest)?
+O|Ovlašteni simulirani napad na sustav kojim stručnjaci traže ranjivosti prije nego što ih nađu pravi napadači.
+C|2026-12-06-07
+K|znanje
+P|Što je OECD i gdje mu je sjedište?
+O|Organizacija za ekonomsku suradnju i razvoj, osnovana 1961., okuplja razvijena gospodarstva i izrađuje analize i prognoze; sjedište joj je u Parizu.
+C|2026-12-06-08
+K|znanje
+P|Gdje se nalazi Beludžistan?
+O|Na jugozapadu Pakistana; to je površinom najveća pakistanska pokrajina, a graniči s Iranom i Afganistanom.
+C|2026-12-06-09
+K|vijesti
+P|Koliko viza za Ruse Hrvatska izdaje godišnje sada, a koliko prije invazije na Ukrajinu?
+O|Prema MVEP-u, danas oko 2.500, a prije invazije oko 30.000; Hrvatska podržava strože vize koje su dogovorili ministri EU-a.
+C|2026-12-06-10
+K|vijesti
+P|Od kada Chrome prestaje vjerovati certifikacijskim tijelima s ključevima ECDSA P-256?
+O|Od 15. ožujka 2027.; nakon toga prikazuje upozorenje preko cijele stranice, pa vlasnici stranica trebaju na vrijeme zamijeniti certifikate.

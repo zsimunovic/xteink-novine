@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-06",
+  "kartice": [
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Perdón / Disculpe [diskulpe]",
+      "odgovor": "Oprostite / Pardon (kad nekoga oslovljavaš, prolaziš ili se ispričavaš za sitnicu)",
+      "primjer": "Disculpe, ¿dónde está el baño? – Oprostite, gdje je WC?"
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "¿Hablas inglés? [ablas ingles]",
+      "odgovor": "Govoriš li engleski? (h se u španjolskom ne izgovara)",
+      "primjer": "Perdón, ¿hablas inglés? – Oprosti, govoriš li engleski?"
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "No entiendo [no entjendo]",
+      "odgovor": "Ne razumijem",
+      "primjer": "Lo siento, no entiendo. – Žao mi je, ne razumijem."
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Kako se na španjolskom kaže \"Nema na čemu\"?",
+      "odgovor": "De nada",
+      "primjer": "– Muchas gracias. – De nada. – Puno hvala. – Nema na čemu."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je certifikacijsko tijelo (CA) na internetu?",
+      "odgovor": "Organizacija koja izdaje digitalne certifikate i jamči da web-stranica pripada onome za koga se predstavlja; preglednik vjeruje samo certifikatima tijela s popisa kojem vjeruje."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je penetracijsko testiranje (pentest)?",
+      "odgovor": "Ovlašteni simulirani napad na sustav kojim stručnjaci traže ranjivosti prije nego što ih nađu pravi napadači."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Što je OECD i gdje mu je sjedište?",
+      "odgovor": "Organizacija za ekonomsku suradnju i razvoj, osnovana 1961., okuplja razvijena gospodarstva i izrađuje analize i prognoze; sjedište joj je u Parizu."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Gdje se nalazi Beludžistan?",
+      "odgovor": "Na jugozapadu Pakistana; to je površinom najveća pakistanska pokrajina, a graniči s Iranom i Afganistanom."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Koliko viza za Ruse Hrvatska izdaje godišnje sada, a koliko prije invazije na Ukrajinu?",
+      "odgovor": "Prema MVEP-u, danas oko 2.500, a prije invazije oko 30.000; Hrvatska podržava strože vize koje su dogovorili ministri EU-a."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Od kada Chrome prestaje vjerovati certifikacijskim tijelima s ključevima ECDSA P-256?",
+      "odgovor": "Od 15. ožujka 2027.; nakon toga prikazuje upozorenje preko cijele stranice, pa vlasnici stranica trebaju na vrijeme zamijeniti certifikate."
+    }
+  ]
+}
