@@ -1,0 +1,126 @@
+{
+  "datum": "2026-12-07",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 5. i 6. prosinca 2026.",
+  "vrijeme": "Zagreb: hladno i uglavnom suho, temperature otprilike od -3 do 6 °C (detaljna prognoza jutros nije bila dostupna).",
+  "ukratko": [
+    "Gadi Eisenkot javio je izraelskom predsjedniku da je sastavio vladu koja bi trebala smijeniti Netanyahua; glasanje o povjerenju očekuje se za nekoliko dana.",
+    "Izraelski napad u Gazi ubio je zapovjednika vojnog krila Hamasa Nafeza Sabiha, petog čelnika tog krila ubijenog od listopada 2023.",
+    "Jemenski Huti dronom su pogodili neboder Al Faisaliah u Rijadu; prema saudijskoj civilnoj zaštiti, šteta je ograničena i nema ozlijeđenih.",
+    "MVEP demantira navode Iran Internationala da je Hrvatska protjerala iranskog vojnog atašea.",
+    "Američka središnja banka (Fed) u srijedu odlučuje o kamatama; tržišta i analitičari većinom očekuju povećanje za 0,25 postotnih bodova."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "Dubrovnik obilježio 35. obljetnicu obrane Grada",
+          "tekst": "Dubrovnik je na blagdan svetog Nikole obilježio Dan dubrovačkih branitelja i 35. obljetnicu napada od 6. prosinca 1991., najtežeg napada na Grad i tvrđavu Imperijal na Srđu, koji su branitelji odbili. Višednevni program uključivao je križni put na Srđ, izložbu \"Dubrovnik – studeni, prosinac 1991.\", mimohod Dubrovačke gradske glazbe i misu zadušnicu u katedrali, a završio je koncertom Miroslava Škore na Stradunu. Poginulim braniteljima i civilima počast su odali roditelji poginulih i izaslanik predsjednika Republike, umirovljeni general-pukovnik Marijan Mareković.",
+          "izvor": "DubrovnikNet, Radio 105, Dalmacija News"
+        },
+        {
+          "naslov": "MVEP: Hrvatska nije protjerala iranskog diplomata",
+          "tekst": "Iran International objavio je da je Hrvatska protjerala pukovnika iranske Revolucionarne garde koji je u Zagrebu bio vojni ataše, navodno zbog organiziranja sabotaža i terorističkih operacija u Europi; francuski Le Point identificirao ga je kao Mahmouda Mohaghegha. Ministarstvo vanjskih i europskih poslova to je demantiralo: Hrvatska dosad nije protjerala nijednu osobu s iranskom diplomatskom akreditacijom niti ju je proglasila nepoželjnom, a sigurnosne provjere osoblja iranskog veleposlanstva provode se prema domaćim zakonima i Bečkoj konvenciji. Vijest je stigla nakon što je Bosna i Hercegovina prošlog tjedna protjerala četvoricu Iranaca, među njima tri diplomata.",
+          "zasto": "Zasad postoji samo tvrdnja jednog medija i službeni demanti, bez neovisne potvrde.",
+          "izvor": "HRT, Nacional, Dnevno.hr"
+        },
+        {
+          "naslov": "Hrstić nakon akcije EPPO-a: bolnice nisu bankomati",
+          "tekst": "Ured europskog javnog tužitelja (EPPO) proveo je istražne radnje zbog moguće korupcije pri nabavi medicinske opreme u Općoj bolnici Varaždin i bolnici u Varaždinskim Toplicama; prema dostupnim informacijama, sumnje se odnose na 2023. godinu. Ministrica zdravstva Irena Hrstić poručila je da javne bolnice nisu bankomati i da zdravstvo nije ničija privatna blagajna. Pozdravila je ostavku ravnatelja Opće bolnice Varaždin, a od ravnatelja očekuje ostavke ako se sumnje potvrde.",
+          "zasto": "Riječ je o nabavi opreme plaćene javnim novcem, a ministrica traži osobnu odgovornost uprava.",
+          "izvor": "Dnevnik.hr, Net.hr, Nacional"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Prema prosinačkom istraživanju CRO Demoskopa, HDZ je i dalje prvi s 24,7 posto, ali na najnižoj razini u trećem Plenkovićevu mandatu; SDP ima 18,2, Možemo! 11,8 (pad s 13,6 posto), a Most 10,2 posto. Više od 73 posto ispitanika smatra da zemlja ide u krivom smjeru. HDZ je u subotu na društvenim mrežama odgovorio Sandri Benčić (Možemo!) i varaždinskom gradonačelniku Nevenu Bosilju da o potvrđivanju optužnice odlučuje optužno vijeće Županijskog suda u Zagrebu, a ne glavni državni odvjetnik.",
+          "izvor": "N1, Glas Istre, Dnevnik.hr"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "Eisenkot sastavio vladu, Netanyahu pred smjenom",
+          "tekst": "Bivši načelnik izraelskog glavnog stožera Gadi Eisenkot u nedjelju je obavijestio predsjednika Isaaca Herzoga da je sastavio vladu, a glasanje o povjerenju u Knesetu očekuje se za nekoliko dana. Ako dobije potporu, vlada bi smijenila premijera Benjamina Netanyahua. Netanyahuov Likud tvrdi da je Eisenkot izabrao koaliciju koju kontroliraju \"podržavatelji terorizma\". Prema nekim izvješćima, nova vlada mogla bi promijeniti politiku vojne obveze za ultraortodoksne Židove.",
+          "zasto": "Bila bi to prva vlada bez Netanyahua nakon dugog niza godina, usred ratova s Hamasom i Iranom.",
+          "izvor": "Dawn, Times of Israel, Il Sole 24 Ore"
+        },
+        {
+          "naslov": "U Gazi ubijen zapovjednik vojnog krila Hamasa",
+          "tekst": "Izraelska vojska objavila je da je u zračnom napadu na Gazu rano u nedjelju ubila Nafeza Sabiha, zapovjednika vojnog krila Hamasa; Hamas je njegovu smrt potvrdio na Telegramu. Sabih je peti čelnik Hamasova vojnog krila u Gazi ubijen od izbijanja rata u listopadu 2023. Izvješća o broju poginulih u napadu na stambenu zgradu razlikuju se, od četiri do šest. Netanyahu i ministar obrane Israel Katz napad su opisali kao dio ofenzivne politike vlade.",
+          "izvor": "Jerusalem Post, WESH (AP), Yahoo News"
+        },
+        {
+          "naslov": "Hutijski dron pogodio neboder u Rijadu",
+          "tekst": "Dron je u nedjelju udario u istočno pročelje nebodera Al Faisaliah u Rijadu, prvog nebotičnika izgrađenog u Saudijskoj Arabiji. Saudijska civilna zaštita navodi da je šteta ograničena i da nema ozlijeđenih, a vlasti kažu da su presrele nekoliko drugih dronova ispaljenih na Rijad. Odgovornost su preuzeli jemenski Huti, čiji je glasnogovornik Yahya Saree napad nazvao odmazdom za saudijske zračne napade na Sanu dan ranije; Saree je 5. prosinca prijetio napadom na taj neboder i sjedište Saudi Aramca. Prema Reutersu, to je peti hutijski napad na poslovni neboder u Rijadu od studenoga.",
+          "zasto": "Napadi na saudijsku prijestolnicu dio su novog bojišta šireg rata s Iranom.",
+          "izvor": "Al-Monitor, Reuters, AP"
+        },
+        {
+          "naslov": "Zapad spreman na pregovore, Rusija bez datuma",
+          "tekst": "Predstavnici SAD-a, Europske unije, NATO-a i Ukrajine sastali su se u petak i u zajedničkoj izjavi pozvali Rusiju da pristane na datum pregovora o kraju rata. Prema Politicu, europski saveznici dogovorili su okvir pregovora koji predviđa postupno ukidanje sankcija Moskvi ako se pridržava mirovnog sporazuma, uz mogućnost njihova vraćanja. Kremlj je europsku ulogu nazvao besmislenom, ali kaže da je spreman primiti europske predstavnike ako pojasne ciljeve. Washington Post piše da američki izaslanici Witkoff i Kushner govore o napretku, dok kritičari upozoravaju na nedostatak pisanih tragova njihovih razgovora. Posljednji krug pregovora, u Abu Dhabiju 10. i 11. studenoga, završio je bez proboja.",
+          "izvor": "Yahoo News, Politico, Washington Post"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Gambija je u subotu birala predsjednika; aktualni predsjednik Adama Barrow traži treći mandat, a kandidat treba više od 50 posto glasova da izbjegne drugi krug. Rezultati jutros još nisu bili službeno potvrđeni u izvorima.",
+          "izvor": "Africa Center for Strategic Studies, Kuwait Times"
+        }
+      ]
+    },
+    {
+      "naziv": "Ekonomija i financije",
+      "clanci": [
+        {
+          "naslov": "Fed u srijedu, očekuje se rast kamata",
+          "tekst": "Američka središnja banka (Fed) sastaje se 8. i 9. prosinca, a odluka se objavljuje u srijedu u 20 sati po našem vremenu. Unatoč neočekivanom padu broja zaposlenih u studenome (minus 6.000), tržišta prema alatu CME FedWatch s više od 90 posto vjerojatnosti očekuju povećanje kamata za 0,25 postotnih boda, na raspon od 4,00 do 4,25 posto. Kao razlog navodi se inflacija koja je posljednjih mjeseci bila viša od očekivanja, a pažnja je i na novim projekcijama za 2027.",
+          "zasto": "Više američke kamate utječu na tečaj dolara, cijenu zaduživanja i burze diljem svijeta, pa i na odluke ECB-a.",
+          "izvor": "Yahoo Finance, MarketWatch, Chase"
+        },
+        {
+          "naslov": "Danas nove cijene goriva",
+          "tekst": "Vlada danas određuje najviše maloprodajne cijene goriva koje vrijede od utorka. Do tada vrijedi 1,52 eura po litri za benzin, 1,76 eura za dizel i 1,19 eura za plavi dizel. Prema neslužbenim procjenama koje je objavio RTL, benzin bi mogao poskupjeti oko 3 centa, dizel 1 cent, a plavi dizel 2 centa.",
+          "izvor": "Morski.hr, Baranja info, RTL"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Upis dionica Tommy Grupe završio je 4. prosinca; prema pisanju bh-index.com, tvrtka je objavila da je zaprimila interes za svih 2,15 milijuna ponuđenih dionica, u vrijednosti od oko 220 milijuna eura. Konačnu cijenu (raspon je 83 do 93 eura) uprava određuje najkasnije tri radna dana nakon isteka ponude, a uvrštenje na Zagrebačku burzu očekuje se 9. prosinca.",
+          "izvor": "financije.hr, bh-index.com"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "Woolworths: napadači pristupili bazi od 14 milijuna kupaca",
+          "tekst": "Australski trgovački lanac Woolworths objavio je 4. prosinca da su kibernetički kriminalci provalili u bazu podataka s oko 14 milijuna zapisa o australskim kupcima. Pristupljeno je imenima, datumima rođenja, adresama, e-mail adresama, brojevima telefona i brojevima kartica vjernosti Everyday Rewards, ali ne i podacima o platnim karticama, bankovnim računima ni lozinkama. Koliko je kupaca stvarno pogođeno još se utvrđuje; aplikacija i web-stranica programa vjernosti privremeno su ograničene, a tvrtka upozorava na prevare u kojima se napadači predstavljaju kao Woolworths.",
+          "zasto": "Ovakvi podaci najčešće služe za uvjerljivije phishing poruke, pa je oprez prema neočekivanim porukama \"trgovine\" uvijek dobar savjet.",
+          "izvor": "BleepingComputer, The Next Web, iTnews"
+        },
+        {
+          "naslov": "DoorDash: napadači koristili AI alate",
+          "tekst": "Platforma za dostavu DoorDash objavila je da su napadači uz pomoć automatiziranih AI alata pristupili podacima korisnika, uglavnom u SAD-u, Kanadi, Australiji i Novom Zelandu. Otkrivena su imena, e-mail adrese, brojevi telefona i adrese dostave, a lozinke, brojevi platnih kartica i bankovni podaci nisu. Tvrtka nije objavila koliko je ljudi pogođeno ni kako su točno AI alati korišteni.",
+          "zasto": "Nakon nedavnog upozorenja FBI-ja, to je još jedan slučaj u kojem tvrtka javno povezuje napad s autonomnim AI alatima.",
+          "izvor": "BleepingComputer, TechCrunch, The Next Web"
+        },
+        {
+          "naslov": "Kritična rupa u TeamCityju iskorištena dan nakon objave",
+          "tekst": "Napadači iskorištavaju kritičnu ranjivost CVE-2026-136858 u alatu JetBrains TeamCity On-Premises za automatsko izgrađivanje softvera. Ranjivost omogućuje da se napadač bez prijave predstavi kao legitimni agent za izgradnju (build agent) i ukrade tajne poput ključeva i lozinki. Prema SecurityWeeku, napadi na mamce tvrtke watchTowr počeli su otprilike dan nakon objave. JetBrains je objavio zakrpu.",
+          "zasto": "Krađa tajni iz CI sustava može otvoriti put do napada na lanac opskrbe softverom, pa vlastite TeamCity poslužitelje treba odmah zakrpati.",
+          "izvor": "BleepingComputer, SecurityWeek, Help Net Security"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Perplexity je objavio da je između 24. listopada i 8. studenoga odbio napad autonomnog AI agenta koji je pokušavao ukrasti pristupne podatke za AI modele na Amazon Bedrocku; napadač je koristio alat otvorenog koda Cairn, a na njegovu poslužitelju pronađeni su tragovi napada na još dvije tvrtke. Europska misija BepiColombo, koja je stigla u orbitu Merkura, u noći s 9. na 10. prosinca trebala bi se razdvojiti na dvije letjelice, europsku MPO i japansku Mio; ESA potvrdu očekuje 10. prosinca.",
+          "izvor": "BleepingComputer, ESA, SpacePolicyOnline"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Pojam dana – referentna kamatna stopa: To je kamata koju središnja banka (u SAD-u Fed, u eurozoni ECB) određuje za posudbu novca bankama. Kad je središnja banka podigne, bankama je novac skuplji, pa poskupljuju i krediti građanima i tvrtkama, a štednja postaje isplativija. Time se usporava potrošnja i obuzdava inflacija, ali se i usporava gospodarstvo. Zato tržišta tako pozorno prate srijedu, kada Fed objavljuje odluku."
+  }
+}

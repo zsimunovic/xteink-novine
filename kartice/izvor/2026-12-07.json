@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-07",
+  "kartice": [
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "uno, dos, tres",
+      "odgovor": "jedan, dva, tri",
+      "primjer": "Uno, dos, tres… ¡vamos! – Jedan, dva, tri… idemo!"
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "cuatro, cinco [kuatro, sinko]",
+      "odgovor": "četiri, pet (c ispred e i i izgovara se kao s, ispred a, o, u kao k)",
+      "primjer": "Tengo cinco euros. – Imam pet eura."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "seis, siete [sejs, sjete]",
+      "odgovor": "šest, sedam",
+      "primjer": "Son las siete. – Sedam je sati."
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Kako se na španjolskom kaže \"Ne razumijem\"?",
+      "odgovor": "No entiendo [no entjendo]",
+      "primjer": "Perdón, no entiendo. – Oprostite, ne razumijem."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je CI/CD sustav u razvoju softvera?",
+      "odgovor": "Kontinuirana integracija i isporuka: alati (npr. TeamCity, GitHub Actions) koji pri svakoj promjeni koda automatski grade, testiraju i isporučuju softver."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je napad na lanac opskrbe softverom (supply chain attack)?",
+      "odgovor": "Napad u kojem se zlonamjerni kod ubacuje u alat, biblioteku ili nadogradnju kojoj žrtve vjeruju, pa se širi na sve njezine korisnike."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Koji je planet najbliži Suncu?",
+      "odgovor": "Merkur; ujedno je najmanji planet Sunčeva sustava, a jedan obilazak oko Sunca traje mu oko 88 zemaljskih dana."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Koja je najmanja država na afričkom kopnu?",
+      "odgovor": "Gambija; uska je zemlja uz rijeku Gambiju, a osim kratke atlantske obale sa svih je strana okružena Senegalom."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Koju godišnjicu je Dubrovnik obilježio 6. prosinca 2026.?",
+      "odgovor": "35. obljetnicu napada od 6. prosinca 1991., najtežeg napada na Grad i Srđ, koji su branitelji odbili; taj se dan obilježava kao Dan dubrovačkih branitelja."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Tko je u prosincu 2026. javio da je sastavio novu izraelsku vladu?",
+      "odgovor": "Gadi Eisenkot, bivši načelnik glavnog stožera; njegova vlada trebala bi smijeniti Netanyahua ako dobije povjerenje Kneseta."
+    }
+  ]
+}
