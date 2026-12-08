@@ -1,71 +1,73 @@
-D|2026-12-07
+D|2026-12-08
 N|Jutarnji pregled
-R|Vijesti od 5. i 6. prosinca 2026.
-V|Zagreb: hladno i uglavnom suho, temperature otprilike od -3 do 6 °C (detaljna prognoza jutros nije bila dostupna).
-G|2026-12-07T05:12:44Z
-U|Gadi Eisenkot javio je izraelskom predsjedniku da je sastavio vladu koja bi trebala smijeniti Netanyahua; glasanje o povjerenju očekuje se za nekoliko dana.
-U|Izraelski napad u Gazi ubio je zapovjednika vojnog krila Hamasa Nafeza Sabiha, petog čelnika tog krila ubijenog od listopada 2023.
-U|Jemenski Huti dronom su pogodili neboder Al Faisaliah u Rijadu; prema saudijskoj civilnoj zaštiti, šteta je ograničena i nema ozlijeđenih.
-U|MVEP demantira navode Iran Internationala da je Hrvatska protjerala iranskog vojnog atašea.
-U|Američka središnja banka (Fed) u srijedu odlučuje o kamatama; tržišta i analitičari većinom očekuju povećanje za 0,25 postotnih bodova.
+R|Vijesti od 7. prosinca 2026. (uz nekoliko važnih vijesti s kraja prošlog tjedna)
+V|Zagreb danas: hladno i suho, uglavnom oblačno, od oko -5 °C ujutro do 2–4 °C poslijepodne (detaljna prognoza jutros nije bila dostupna).
+G|2026-12-08T05:12:21Z
+U|Od danas je benzin skuplji 3 centa (1,55 eura po litri), a dizel i plavi dizel ostaju na 1,76 i 1,19 eura.
+U|Glasanje o vladi Gadija Eisenkota u Knesetu očekuje se ovaj tjedan, a moglo bi se odlučiti jednim glasom.
+U|Iran tvrdi da su četiri tankera u Hormuškom tjesnacu udarila u mine i zapalila se; Reuters to nije mogao potvrditi.
+U|Dionice Tommyja sutra počinju kotirati na Zagrebačkoj burzi.
+U|DoorDash: prema servisu Have I Been Pwned, curenje podataka pogodilo je više od 273 milijuna korisnika.
 S|Hrvatska
-T|Dubrovnik obilježio 35. obljetnicu obrane Grada
-X|Dubrovnik je na blagdan svetog Nikole obilježio Dan dubrovačkih branitelja i 35. obljetnicu napada od 6. prosinca 1991., najtežeg napada na Grad i tvrđavu Imperijal na Srđu, koji su branitelji odbili. Višednevni program uključivao je križni put na Srđ, izložbu "Dubrovnik – studeni, prosinac 1991.", mimohod Dubrovačke gradske glazbe i misu zadušnicu u katedrali, a završio je koncertom Miroslava Škore na Stradunu. Poginulim braniteljima i civilima počast su odali roditelji poginulih i izaslanik predsjednika Republike, umirovljeni general-pukovnik Marijan Mareković.
-I|DubrovnikNet, Radio 105, Dalmacija News
-T|MVEP: Hrvatska nije protjerala iranskog diplomata
-X|Iran International objavio je da je Hrvatska protjerala pukovnika iranske Revolucionarne garde koji je u Zagrebu bio vojni ataše, navodno zbog organiziranja sabotaža i terorističkih operacija u Europi; francuski Le Point identificirao ga je kao Mahmouda Mohaghegha. Ministarstvo vanjskih i europskih poslova to je demantiralo: Hrvatska dosad nije protjerala nijednu osobu s iranskom diplomatskom akreditacijom niti ju je proglasila nepoželjnom, a sigurnosne provjere osoblja iranskog veleposlanstva provode se prema domaćim zakonima i Bečkoj konvenciji. Vijest je stigla nakon što je Bosna i Hercegovina prošlog tjedna protjerala četvoricu Iranaca, među njima tri diplomata.
-Z|Zasad postoji samo tvrdnja jednog medija i službeni demanti, bez neovisne potvrde.
-I|HRT, Nacional, Dnevno.hr
-T|Hrstić nakon akcije EPPO-a: bolnice nisu bankomati
-X|Ured europskog javnog tužitelja (EPPO) proveo je istražne radnje zbog moguće korupcije pri nabavi medicinske opreme u Općoj bolnici Varaždin i bolnici u Varaždinskim Toplicama; prema dostupnim informacijama, sumnje se odnose na 2023. godinu. Ministrica zdravstva Irena Hrstić poručila je da javne bolnice nisu bankomati i da zdravstvo nije ničija privatna blagajna. Pozdravila je ostavku ravnatelja Opće bolnice Varaždin, a od ravnatelja očekuje ostavke ako se sumnje potvrde.
-Z|Riječ je o nabavi opreme plaćene javnim novcem, a ministrica traži osobnu odgovornost uprava.
-I|Dnevnik.hr, Net.hr, Nacional
+T|Plenković i Fukuyama na Economist Croatia Summitu
+X|U zagrebačkom hotelu Sheraton u ponedjeljak je održan treći Economist Croatia Summit pod naslovom "Održavanje reformi usred strateških promjena i izazova". Premijer Andrej Plenković govorio je na otvaranju zajedno s američkim politologom Francisom Fukuyamom. Prema Novom listu, dvojica se nisu složila oko pozadine prosvjeda u Srbiji: Fukuyama smatra da mladi postaju pravi akteri u društvu. O pregovorima o novom proračunu EU-a Plenković je, prenosi HRT, rekao da postoji djelomičan načelni dogovor i da misli kako dogovor nije daleko.
+I|HRT, Novi list, Vlada RH
+T|Zagreb prvi put u deset godina smanjuje proračun
+X|Gradska skupština u ponedjeljak je na dnevnom redu imala proračun Grada Zagreba za 2027. od oko 3,3 milijarde eura, koji je prema pisanju Net.hr-a prvi put u deset godina manji nego godinu ranije; vladajući SDP i Možemo za to krive Vladu. Gradonačelnik Tomislav Tomašević rekao je u stanci sjednice da će neke gradske usluge ostati iste, a nekima će se morati povećati cijene. Ispred Skupštine prosvjedovali su stanovnici Dankovca zbog odvodnje; Tomašević je rekao da očekuje početak radova na proljeće.
+Z|Manji proračun i najavljena poskupljenja izravno se tiču svih Zagrepčana.
+I|Net.hr, Zagreb.info
 T|Ukratko
-X|Prema prosinačkom istraživanju CRO Demoskopa, HDZ je i dalje prvi s 24,7 posto, ali na najnižoj razini u trećem Plenkovićevu mandatu; SDP ima 18,2, Možemo! 11,8 (pad s 13,6 posto), a Most 10,2 posto. Više od 73 posto ispitanika smatra da zemlja ide u krivom smjeru. HDZ je u subotu na društvenim mrežama odgovorio Sandri Benčić (Možemo!) i varaždinskom gradonačelniku Nevenu Bosilju da o potvrđivanju optužnice odlučuje optužno vijeće Županijskog suda u Zagrebu, a ne glavni državni odvjetnik.
-I|N1, Glas Istre, Dnevnik.hr
+X|Na suđenju trojici bivših osječkih sudaca optuženih za primanje mita od Zdravka Mamića svjedočio je Zdenko Mamić, Zdravkov bratić, koji je rekao da je radio u obiteljskom restoranu. Ministarstvo demografije i useljeništva otvorilo je natječaj za priznanje "Poslodavac prijatelj obitelji", s rokom prijave do 8. veljače 2027. U Osijeku do 10. prosinca traju 37. Krležini dani.
+I|HRT
 S|Svijet
-T|Eisenkot sastavio vladu, Netanyahu pred smjenom
-X|Bivši načelnik izraelskog glavnog stožera Gadi Eisenkot u nedjelju je obavijestio predsjednika Isaaca Herzoga da je sastavio vladu, a glasanje o povjerenju u Knesetu očekuje se za nekoliko dana. Ako dobije potporu, vlada bi smijenila premijera Benjamina Netanyahua. Netanyahuov Likud tvrdi da je Eisenkot izabrao koaliciju koju kontroliraju "podržavatelji terorizma". Prema nekim izvješćima, nova vlada mogla bi promijeniti politiku vojne obveze za ultraortodoksne Židove.
-Z|Bila bi to prva vlada bez Netanyahua nakon dugog niza godina, usred ratova s Hamasom i Iranom.
-I|Dawn, Times of Israel, Il Sole 24 Ore
-T|U Gazi ubijen zapovjednik vojnog krila Hamasa
-X|Izraelska vojska objavila je da je u zračnom napadu na Gazu rano u nedjelju ubila Nafeza Sabiha, zapovjednika vojnog krila Hamasa; Hamas je njegovu smrt potvrdio na Telegramu. Sabih je peti čelnik Hamasova vojnog krila u Gazi ubijen od izbijanja rata u listopadu 2023. Izvješća o broju poginulih u napadu na stambenu zgradu razlikuju se, od četiri do šest. Netanyahu i ministar obrane Israel Katz napad su opisali kao dio ofenzivne politike vlade.
-I|Jerusalem Post, WESH (AP), Yahoo News
-T|Hutijski dron pogodio neboder u Rijadu
-X|Dron je u nedjelju udario u istočno pročelje nebodera Al Faisaliah u Rijadu, prvog nebotičnika izgrađenog u Saudijskoj Arabiji. Saudijska civilna zaštita navodi da je šteta ograničena i da nema ozlijeđenih, a vlasti kažu da su presrele nekoliko drugih dronova ispaljenih na Rijad. Odgovornost su preuzeli jemenski Huti, čiji je glasnogovornik Yahya Saree napad nazvao odmazdom za saudijske zračne napade na Sanu dan ranije; Saree je 5. prosinca prijetio napadom na taj neboder i sjedište Saudi Aramca. Prema Reutersu, to je peti hutijski napad na poslovni neboder u Rijadu od studenoga.
-Z|Napadi na saudijsku prijestolnicu dio su novog bojišta šireg rata s Iranom.
-I|Al-Monitor, Reuters, AP
-T|Zapad spreman na pregovore, Rusija bez datuma
-X|Predstavnici SAD-a, Europske unije, NATO-a i Ukrajine sastali su se u petak i u zajedničkoj izjavi pozvali Rusiju da pristane na datum pregovora o kraju rata. Prema Politicu, europski saveznici dogovorili su okvir pregovora koji predviđa postupno ukidanje sankcija Moskvi ako se pridržava mirovnog sporazuma, uz mogućnost njihova vraćanja. Kremlj je europsku ulogu nazvao besmislenom, ali kaže da je spreman primiti europske predstavnike ako pojasne ciljeve. Washington Post piše da američki izaslanici Witkoff i Kushner govore o napretku, dok kritičari upozoravaju na nedostatak pisanih tragova njihovih razgovora. Posljednji krug pregovora, u Abu Dhabiju 10. i 11. studenoga, završio je bez proboja.
-I|Yahoo News, Politico, Washington Post
+T|Eisenkotova vlada ovisi o jednom glasu
+X|Nakon što je Gadi Eisenkot javio da je sastavio vladu, glasanje o povjerenju u Knesetu mora se održati najkasnije do iduće nedjelje, a izraelski mediji spominju srijedu ili četvrtak. Prema Reutersu, Eisenkot ima 47 glasova u Knesetu od 120 zastupnika, a Netanyahu 46. Ključna je ultraortodoksna stranka Ujedinjeni judaizam Tore sa sedam zastupnika, koja je najavila da će glasati protiv ako ne postigne dogovor. Eisenkot je pozvao i Likud da se pridruži, a Likud njegovu vladu naziva manjinskom vladom koju kontroliraju "podržavatelji terorizma".
+Z|Ishod odlučuje hoće li Izraelom nakon dugog niza godina vladati netko drugi osim Netanyahua.
+I|Reuters, Al Jazeera, Ynet
+T|Iran: četiri tankera udarila u mine u Hormuzu
+X|Iranska vojska i Revolucionarna garda objavile su u ponedjeljak da su četiri tankera u Hormuškom tjesnacu udarila u mine i zapalila se; Reuters to nije mogao odmah provjeriti. Prema iranskim tvrdnjama, od 2. prosinca minama je pogođeno više tankera koji su pokušavali zaobići američku pomorsku blokadu iranskih luka. Američko središnje zapovjedništvo (CENTCOM) tvrdi da su glavni plovni putovi očišćeni od mina. CENTCOM je ujedno preliminarno utvrdio da je američki F-16 koji je pao kod tjesnaca 4. prosinca pogodila vlastita strana; pilot je dobro, a Pentagon će izraz "prijateljska vatra" ubuduće zamijeniti izrazom "pogrešno ciljanje".
+Z|Hormuški tjesnac ključan je za opskrbu naftom, pa napetosti ondje utječu i na cijene goriva u Europi.
+I|Reuters, CBS News, Al Jazeera, The Hill
+T|Kremlj: nema dogovora o pregovorima prije Nove godine
+X|Glasnogovornik Kremlja Dmitrij Peskov rekao je da nema konkretnog dogovora o novom krugu trostranih pregovora SAD-a, Ukrajine i Rusije prije Nove godine, ali da bi bilo preuranjeno reći da je proces zapeo. Šef ukrajinskog predsjedničkog ureda Kirilo Budanov kaže da Kijev sljedeći sastanak očekuje ovaj tjedan, no datum nije određen. Posljednji krug u Abu Dhabiju nije smanjio razlike. Papa Lav XIV. ponovio je poziv na kraj rata.
+I|Ukrainska pravda, Yahoo News (Reuters)
+T|EU proračun: odlučuje se na summitu 17. i 18. prosinca
+X|Nakon što studeni summit nije donio dogovor o višegodišnjem proračunu EU-a za razdoblje 2028.–2034., čelnici ga pokušavaju dogovoriti na Europskom vijeću 17. i 18. prosinca. Francuski predsjednik Emmanuel Macron kaže da je 31. prosinca apsolutna granica, jer bi se u suprotnom razgovori nastavili tek u drugoj polovici iduće godine. Na isti je rok vezan i predloženi zajam Ukrajini od 45 milijardi eura, koji kao i proračun traži jednoglasnost.
+Z|Iz proračuna EU-a financira se velik dio hrvatskih ulaganja, od poljoprivrede do kohezijskih projekata.
+I|Euronews, Agence Europe
 T|Ukratko
-X|Gambija je u subotu birala predsjednika; aktualni predsjednik Adama Barrow traži treći mandat, a kandidat treba više od 50 posto glasova da izbjegne drugi krug. Rezultati jutros još nisu bili službeno potvrđeni u izvorima.
-I|Africa Center for Strategic Studies, Kuwait Times
+X|U požaru kamiona u tunelu Jikeng na autocesti u kineskoj pokrajini Fujian u noći s 4. na 5. prosinca poginulo je 26 ljudi, većinom putnika autobusa koji je vozio iza kamiona; istragu nadzire kinesko Državno vijeće. Malezija je u ponedjeljak počela vraćati više od 1.400 državljana Mjanmara, unatoč upozorenjima organizacija za ljudska prava.
+I|Euronews, CCTV, Yahoo News
 S|Ekonomija i financije
-T|Fed u srijedu, očekuje se rast kamata
-X|Američka središnja banka (Fed) sastaje se 8. i 9. prosinca, a odluka se objavljuje u srijedu u 20 sati po našem vremenu. Unatoč neočekivanom padu broja zaposlenih u studenome (minus 6.000), tržišta prema alatu CME FedWatch s više od 90 posto vjerojatnosti očekuju povećanje kamata za 0,25 postotnih boda, na raspon od 4,00 do 4,25 posto. Kao razlog navodi se inflacija koja je posljednjih mjeseci bila viša od očekivanja, a pažnja je i na novim projekcijama za 2027.
-Z|Više američke kamate utječu na tečaj dolara, cijenu zaduživanja i burze diljem svijeta, pa i na odluke ECB-a.
-I|Yahoo Finance, MarketWatch, Chase
-T|Danas nove cijene goriva
-X|Vlada danas određuje najviše maloprodajne cijene goriva koje vrijede od utorka. Do tada vrijedi 1,52 eura po litri za benzin, 1,76 eura za dizel i 1,19 eura za plavi dizel. Prema neslužbenim procjenama koje je objavio RTL, benzin bi mogao poskupjeti oko 3 centa, dizel 1 cent, a plavi dizel 2 centa.
-I|Morski.hr, Baranja info, RTL
+T|Od danas benzin skuplji 3 centa
+X|Vlada je na telefonskoj sjednici odredila nove najviše cijene goriva koje vrijede sedam dana od danas. Benzin stoji 1,55 eura po litri (3 centa više), dizel ostaje 1,76 eura, a plavi dizel 1,19 eura. Poskupljuje i UNP: 1,85 eura po kilogramu u spremnicima (8 centi više) i 2,43 eura u bocama (9 centi više). Prema izračunu Vlade, bez regulacije bi benzin stajao 1,64, dizel 1,93, a plavi dizel 1,25 eura.
+I|Tportal, Net.hr, Cronika
+T|Tommy sutra na Zagrebačkoj burzi
+X|Zagrebačka burza odobrila je uvrštenje 8.544.330 redovnih dionica Tommyja nominalne vrijednosti jednog eura na službeno tržište, a prvi dan trgovanja je srijeda, 9. prosinca. U javnoj ponudi, koja je završila 4. prosinca, ulagatelji su iskazali interes od oko 220 milijuna eura za svih 2,15 milijuna ponuđenih dionica, uz raspon cijene od 83 do 93 eura. Tvrtka očekuje 180 do 200 milijuna eura za rast i razvoj.
+Z|Riječ je o jednoj od najvećih javnih ponuda dionica na hrvatskom tržištu, u kojoj su mogli sudjelovati i mali ulagatelji.
+I|N1, Bloomberg Adria, financije.hr
+T|Novi trezorski zapisi s prinosom 2,75 posto
+X|Prema HRT-u, od ponedjeljka 7. prosinca građani mogu upisivati nove trezorske zapise Ministarstva financija, s godišnjim prinosom od 2,75 posto. Uvjete i rokove upisa treba provjeriti u službenom javnom pozivu na stranicama Ministarstva financija.
+I|HRT
 T|Ukratko
-X|Upis dionica Tommy Grupe završio je 4. prosinca; prema pisanju bh-index.com, tvrtka je objavila da je zaprimila interes za svih 2,15 milijuna ponuđenih dionica, u vrijednosti od oko 220 milijuna eura. Konačnu cijenu (raspon je 83 do 93 eura) uprava određuje najkasnije tri radna dana nakon isteka ponude, a uvrštenje na Zagrebačku burzu očekuje se 9. prosinca.
-I|financije.hr, bh-index.com
+X|Američka središnja banka (Fed) danas počinje dvodnevni sastanak; odluka o kamatama objavljuje se u srijedu u 20 sati po našem vremenu, a tržišta većinom očekuju povećanje za 0,25 postotnih bodova.
+I|Yahoo Finance, MarketWatch
 S|Tehnologija i AI
-T|Woolworths: napadači pristupili bazi od 14 milijuna kupaca
-X|Australski trgovački lanac Woolworths objavio je 4. prosinca da su kibernetički kriminalci provalili u bazu podataka s oko 14 milijuna zapisa o australskim kupcima. Pristupljeno je imenima, datumima rođenja, adresama, e-mail adresama, brojevima telefona i brojevima kartica vjernosti Everyday Rewards, ali ne i podacima o platnim karticama, bankovnim računima ni lozinkama. Koliko je kupaca stvarno pogođeno još se utvrđuje; aplikacija i web-stranica programa vjernosti privremeno su ograničene, a tvrtka upozorava na prevare u kojima se napadači predstavljaju kao Woolworths.
-Z|Ovakvi podaci najčešće služe za uvjerljivije phishing poruke, pa je oprez prema neočekivanim porukama "trgovine" uvijek dobar savjet.
-I|BleepingComputer, The Next Web, iTnews
-T|DoorDash: napadači koristili AI alate
-X|Platforma za dostavu DoorDash objavila je da su napadači uz pomoć automatiziranih AI alata pristupili podacima korisnika, uglavnom u SAD-u, Kanadi, Australiji i Novom Zelandu. Otkrivena su imena, e-mail adrese, brojevi telefona i adrese dostave, a lozinke, brojevi platnih kartica i bankovni podaci nisu. Tvrtka nije objavila koliko je ljudi pogođeno ni kako su točno AI alati korišteni.
-Z|Nakon nedavnog upozorenja FBI-ja, to je još jedan slučaj u kojem tvrtka javno povezuje napad s autonomnim AI alatima.
-I|BleepingComputer, TechCrunch, The Next Web
-T|Kritična rupa u TeamCityju iskorištena dan nakon objave
-X|Napadači iskorištavaju kritičnu ranjivost CVE-2026-136858 u alatu JetBrains TeamCity On-Premises za automatsko izgrađivanje softvera. Ranjivost omogućuje da se napadač bez prijave predstavi kao legitimni agent za izgradnju (build agent) i ukrade tajne poput ključeva i lozinki. Prema SecurityWeeku, napadi na mamce tvrtke watchTowr počeli su otprilike dan nakon objave. JetBrains je objavio zakrpu.
-Z|Krađa tajni iz CI sustava može otvoriti put do napada na lanac opskrbe softverom, pa vlastite TeamCity poslužitelje treba odmah zakrpati.
-I|BleepingComputer, SecurityWeek, Help Net Security
+T|DoorDash: pogođeno više od 273 milijuna korisnika
+X|Servis Have I Been Pwned objavio je da je krađa podataka iz platforme za dostavu DoorDash pogodila više od 273 milijuna ljudi. Otkrivena su imena, e-mail adrese, brojevi telefona te mjesta i adrese dostave. Napadači su iskoristili propust koji tvrtka nije imenovala; DoorDash kaže da je prekinuo neovlašteni pristup i zakrpao pogođene sustave.
+Z|Ovakvi podaci obično završavaju u uvjerljivim phishing porukama, pa korisnici trebaju biti oprezni s porukama koje se predstavljaju kao DoorDash.
+I|TechCrunch, Have I Been Pwned
+T|OpenAI tvrdi da je njegov AI oborio slavnu matematičku hipotezu
+X|OpenAI je objavio da je neobjavljeni interni model opovrgnuo glatku četverodimenzionalnu Poincaréovu hipotezu, tako što je konstruirao beskonačno mnogo takozvanih egzotičnih četverodimenzionalnih sfera. Glavni rad ima 177 stranica, a OpenAI je u svoj javni repozitorij matematičkih radova dodao šest rukopisa; jedan je slučaj provjeren u alatu za formalne dokaze Lean. Rad nije recenziran, vanjski matematičari tek su počeli provjeru, a sam OpenAI rukopise opisuje kao sirove istraživačke podatke koji mogu sadržavati pogreške.
+Z|Ako se potvrdi, bio bi to prvi slučaj da AI riješi jedan od najpoznatijih otvorenih problema topologije; zasad je to samo tvrdnja.
+I|The Next Web, NewsLantern
+T|Nvidia obećala Pekingu da neće prenijeti tehnologiju u SAD
+X|CBS News objavio je da se Nvidia 2020. obvezala kineskim regulatorima da neće "prenijeti ključnu tehnologiju u Sjedinjene Države" kako bi dobila odobrenje za preuzimanje Mellanoxa vrijedno 6,9 milijardi dolara. Glavni pravni savjetnik Nvidije Tim Teter potvrdio je dogovor prošli tjedan pred Kongresom, a kongresnik John Moolenaar nazvao ga je tajnim sporazumom. CBS navodi kineske dokumente prema kojima je dogovor pomogao državnim kineskim tvrtkama zaobići američka izvozna ograničenja; Nvidia tvrdi da je uvijek poštovala izvozne propise.
+I|CBS News, Beinsure
+T|YouTube ne plaća pretplatnički udio za potpuno AI glazbu
+X|YouTube je objavio da pjesme koje je u cijelosti stvorila umjetna inteligencija više neće dobivati udio prihoda od pretplata na YouTube Music i Premium, ali mogu i dalje zarađivati od oglasa. Pjesme u kojima je AI samo pomoćni alat zadržavaju pravo na isplatu, a tvrtka nije objasnila kako će razlikovati jedno od drugog. Izvođači koji se prijave dobivaju alat za prijavu AI imitacija svog glasa. Potez podržavaju Universal, Sony i Warner, a Tidal od 9. prosinca potpuno zabranjuje AI pjesme.
+I|Music Business Worldwide, Digital Trends, Dexerto
 T|Ukratko
-X|Perplexity je objavio da je između 24. listopada i 8. studenoga odbio napad autonomnog AI agenta koji je pokušavao ukrasti pristupne podatke za AI modele na Amazon Bedrocku; napadač je koristio alat otvorenog koda Cairn, a na njegovu poslužitelju pronađeni su tragovi napada na još dvije tvrtke. Europska misija BepiColombo, koja je stigla u orbitu Merkura, u noći s 9. na 10. prosinca trebala bi se razdvojiti na dvije letjelice, europsku MPO i japansku Mio; ESA potvrdu očekuje 10. prosinca.
-I|BleepingComputer, ESA, SpacePolicyOnline
-K|Pojam dana – referentna kamatna stopa: To je kamata koju središnja banka (u SAD-u Fed, u eurozoni ECB) određuje za posudbu novca bankama. Kad je središnja banka podigne, bankama je novac skuplji, pa poskupljuju i krediti građanima i tvrtkama, a štednja postaje isplativija. Time se usporava potrošnja i obuzdava inflacija, ali se i usporava gospodarstvo. Zato tržišta tako pozorno prate srijedu, kada Fed objavljuje odluku.
+X|Osiguravatelj Liberty Mutual istražuje dobavljača koji je obrađivao fotografije šteta u njegovoj aplikaciji, nakon što je iznuđivačka skupina Redwire objavila fotografije domova klijenata. Japanski pružatelj hotelskih rezervacija Check Inn prijavio je neovlašteni pristup 5. prosinca; mogli su procuriti podaci o rezervacijama, brojevi putovnica i datumi rođenja, ali ne i brojevi kartica.
+I|Malwarebytes, Check Inn
+K|Zanimljivost: Matematičar John Milnor 1956. otkrio je da postoje "egzotične sfere" – oblici koji su topološki isti kao obična sfera, ali se na njima ne može glatko računati na isti način. Kasnije je dokazano da sedmodimenzionalna sfera ima točno 28 različitih glatkih struktura, a Milnor je za taj rad dobio Fieldsovu medalju 1962. Dimenzija četiri posebno je čudna: običan četverodimenzionalni prostor jedini među svim prostorima te vrste ima beskonačno mnogo egzotičnih inačica. Upravo je pitanje postoji li egzotična četverodimenzionalna sfera ono što OpenAI sada tvrdi da je riješio.

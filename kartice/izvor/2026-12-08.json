@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-08",
+  "kartice": [
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "ocho, nueve [očo, nuebe]",
+      "odgovor": "osam, devet",
+      "primjer": "Tengo ocho años. – Imam osam godina."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "diez [djes]",
+      "odgovor": "deset (z se u Latinskoj Americi izgovara kao s, u većem dijelu Španjolske kao engleski th)",
+      "primjer": "Son diez euros. – To je deset eura."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "cero [sero]",
+      "odgovor": "nula",
+      "primjer": "Mi número empieza con cero. – Moj broj počinje nulom."
+    },
+    {
+      "kat": "jezik",
+      "tema": "pozdravi i predstavljanje",
+      "prednja": "Kako se na španjolskom kaže \"Laku noć\"?",
+      "odgovor": "Buenas noches [buenas noče]",
+      "primjer": "Buenas noches, hasta mañana. – Laku noć, do sutra."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je Lean u matematici i programiranju?",
+      "odgovor": "Programski jezik i alat za formalne dokaze: računalo korak po korak provjerava je li matematički dokaz potpuno ispravan."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Čemu služi servis Have I Been Pwned?",
+      "odgovor": "Besplatnom provjerom e-mail adrese pokazuje je li se ona pojavila u poznatim curenjima podataka, pa korisnik zna treba li promijeniti lozinke."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Tko je dokazao Poincaréovu hipotezu (u tri dimenzije)?",
+      "odgovor": "Ruski matematičar Grigorij Perelman, u radovima iz 2002.–2003.; odbio je Fieldsovu medalju 2006. i nagradu Clay instituta od milijun dolara."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Od kada je euro službena valuta u Hrvatskoj?",
+      "odgovor": "Od 1. siječnja 2023., kada je Hrvatska postala 20. članica europodručja, a kuna je zamijenjena po tečaju 7,53450 kuna za euro."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Kolika je najviša cijena benzina u Hrvatskoj od 8. prosinca 2026.?",
+      "odgovor": "1,55 eura po litri (3 centa više); dizel ostaje 1,76, a plavi dizel 1,19 eura."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Kada dionice Tommyja počinju kotirati na Zagrebačkoj burzi?",
+      "odgovor": "U srijedu, 9. prosinca 2026.; u javnoj ponudi ulagatelji su iskazali interes od oko 220 milijuna eura."
+    }
+  ]
+}
