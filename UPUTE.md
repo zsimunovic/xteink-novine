@@ -34,11 +34,12 @@ Mijenjaj ovu datoteku ako želiš promijeniti što ulazi u novine.
      nije izvor činjenica: činjenice uzmi iz pravih izvora ili pretrage, a ne iz naslova.
 - **Vrijeme za Zagreb:** vrlo kratko, prvi redak u "Ukratko" (npr. "Zagreb danas: 2–7 °C,
   kiša poslijepodne. Upozorenje: jaka bura."). Ako nema upozorenja, ne spominji ih.
-  **Iduća 3 dana** (`skupi_vijesti.py` ih daje ispod današnje prognoze): dodaj jednu kratku
-  rečenicu samo ako dolazi veća promjena, npr. snijeg, jaka kiša, jak vjetar ili bura, pad ili
-  porast temperature za 5 °C ili više, prvi mraz ili upozorenje. Primjer: "Od utorka hladnije,
-  jutra oko -4 °C." ili "U srijedu snijeg, 5–10 cm." Ako nema većih promjena, ne piši ništa o
-  idućim danima. Cijelo polje `vrijeme` neka ostane do dvije rečenice.
+  **Iduća 3 dana** (`skupi_vijesti.py` ih daje ispod današnje prognoze): UVIJEK dodaj jednu
+  kratku rečenicu s prognozom za iduća 3 dana, u obliku "Idućih dana: čet 0/7 °C, oblačno;
+  pet 1/10 °C; sub -1/6 °C, sunčano." (najniža/najviša temperatura i kratko vrijeme). Ako
+  dolazi veća promjena (snijeg, jaka kiša, jak vjetar ili bura, pad ili porast temperature za
+  5 °C ili više, prvi mraz, upozorenje), istakni je. Ako Open-Meteo nije dostupan, uzmi
+  podatke s meteo.hr (DHMZ) web pretragom. Cijelo polje `vrijeme` neka ostane do dvije rečenice.
 - **Za kraj** (polje `zanimljivost`, 3–6 rečenica). Vrsta ovisi o danu u tjednu:
   - ponedjeljak i petak: **Pojam dana** – jedan pojam iz današnjih vijesti objašnjen jednostavno
     (npr. trezorski zapisi, ransomware, inflacija jezgre). Tekst počni s "Pojam dana – <pojam>: ".

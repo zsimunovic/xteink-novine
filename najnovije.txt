@@ -1,8 +1,8 @@
 D|2026-12-09
 N|Jutarnji pregled
 R|Vijesti od 8. prosinca 2026.
-V|Zagreb danas: pretežno oblačno, mjestimice magla, od oko -1 °C ujutro do 3 °C; moguća slaba oborina na granici kiše i snijega (detaljna prognoza i upozorenja jutros nisu bili dostupni).
-G|2026-12-09T05:11:33Z
+V|Zagreb danas: pretežno oblačno, mjestimice magla, od oko -1 °C ujutro do 3 °C, moguća slaba oborina na granici kiše i snijega. Idućih dana (DHMZ): čet 0/7 °C, pet 1/10 °C, sub -1/6 °C.
+G|2026-12-09T22:49:18Z
 U|Domovinski pokret prijeti izlaskom iz koalicije ako se uredi spomen-područje Aleksandri Zec; Plenković kaže da je HDZ spreman na sve opcije.
 U|Dionice Tommyja danas prvi put kotiraju na Zagrebačkoj burzi.
 U|Trump prijeti povlačenjem vojnika iz inozemstva i prekidom pomoći Ukrajini ako u petak dođe do zatvaranja američke vlade.
