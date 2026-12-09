@@ -1,4 +1,4 @@
-D|2026-12-08
+D|2026-12-09
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -395,3 +395,47 @@ C|2026-12-08-10
 K|vijesti
 P|Kada dionice Tommyja počinju kotirati na Zagrebačkoj burzi?
 O|U srijedu, 9. prosinca 2026.; u javnoj ponudi ulagatelji su iskazali interes od oko 220 milijuna eura.
+C|2026-12-09-01
+K|jezik
+P|once [onse]
+O|jedanaest
+E|El autobús sale a las once. – Autobus kreće u jedanaest.
+C|2026-12-09-02
+K|jezik
+P|doce [dose]
+O|dvanaest
+E|Quiero doce huevos. – Želim dvanaest jaja.
+C|2026-12-09-03
+K|jezik
+P|trece [trese]
+O|trinaest
+E|Mi hijo tiene trece años. – Moj sin ima trinaest godina.
+C|2026-12-09-04
+K|jezik
+P|Kako se na španjolskom kaže "pet"?
+O|cinco [sinko]
+E|Son cinco euros. – To je pet eura.
+C|2026-12-09-05
+K|ai
+P|Što je MCP (Model Context Protocol)?
+O|Otvoreni standard koji je Anthropic objavio 2024. za povezivanje AI modela i agenata s vanjskim alatima i izvorima podataka na jedinstven način.
+C|2026-12-09-06
+K|ai
+P|Što je frontier (granični) AI model?
+O|Najnapredniji model svoje generacije, na samoj granici mogućnosti; na takve se modele najčešće odnose prijedlozi posebnih sigurnosnih pravila.
+C|2026-12-09-07
+K|znanje
+P|Koji je najveći tjelesni organ čovjeka?
+O|Koža: kod odrasle osobe ima površinu oko 1,5–2 m² i čini oko 15 posto tjelesne mase.
+C|2026-12-09-08
+K|znanje
+P|Koje države graniče s Hrvatskom?
+O|Slovenija, Mađarska, Srbija, Bosna i Hercegovina i Crna Gora; morem graniči i s Italijom.
+C|2026-12-09-09
+K|vijesti
+P|Koliko bi od 2027. iznosila jednokratna potpora za novorođeno dijete u Hrvatskoj?
+O|803,42 eura umjesto 618,02 eura (30 posto više); iznos će ubuduće svake godine određivati Vlada.
+C|2026-12-09-10
+K|vijesti
+P|Zbog čega Domovinski pokret u prosincu 2026. prijeti izlaskom iz koalicije?
+O|Zbog plana uređenja spomen-područja Aleksandri Zec na Medvednici; Penava kaže da DP odmah izlazi ako se ono izgradi.

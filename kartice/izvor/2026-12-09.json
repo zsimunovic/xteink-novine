@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-09",
+  "kartice": [
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "once [onse]",
+      "odgovor": "jedanaest",
+      "primjer": "El autobús sale a las once. – Autobus kreće u jedanaest."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "doce [dose]",
+      "odgovor": "dvanaest",
+      "primjer": "Quiero doce huevos. – Želim dvanaest jaja."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "trece [trese]",
+      "odgovor": "trinaest",
+      "primjer": "Mi hijo tiene trece años. – Moj sin ima trinaest godina."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "Kako se na španjolskom kaže \"pet\"?",
+      "odgovor": "cinco [sinko]",
+      "primjer": "Son cinco euros. – To je pet eura."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je MCP (Model Context Protocol)?",
+      "odgovor": "Otvoreni standard koji je Anthropic objavio 2024. za povezivanje AI modela i agenata s vanjskim alatima i izvorima podataka na jedinstven način."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je frontier (granični) AI model?",
+      "odgovor": "Najnapredniji model svoje generacije, na samoj granici mogućnosti; na takve se modele najčešće odnose prijedlozi posebnih sigurnosnih pravila."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Koji je najveći tjelesni organ čovjeka?",
+      "odgovor": "Koža: kod odrasle osobe ima površinu oko 1,5–2 m² i čini oko 15 posto tjelesne mase."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Koje države graniče s Hrvatskom?",
+      "odgovor": "Slovenija, Mađarska, Srbija, Bosna i Hercegovina i Crna Gora; morem graniči i s Italijom."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Koliko bi od 2027. iznosila jednokratna potpora za novorođeno dijete u Hrvatskoj?",
+      "odgovor": "803,42 eura umjesto 618,02 eura (30 posto više); iznos će ubuduće svake godine određivati Vlada."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Zbog čega Domovinski pokret u prosincu 2026. prijeti izlaskom iz koalicije?",
+      "odgovor": "Zbog plana uređenja spomen-područja Aleksandri Zec na Medvednici; Penava kaže da DP odmah izlazi ako se ono izgradi."
+    }
+  ]
+}

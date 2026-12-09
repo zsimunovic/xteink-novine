@@ -1,0 +1,126 @@
+{
+  "datum": "2026-12-09",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 8. prosinca 2026.",
+  "vrijeme": "Zagreb danas: pretežno oblačno, mjestimice magla, od oko -1 °C ujutro do 3 °C; moguća slaba oborina na granici kiše i snijega (detaljna prognoza i upozorenja jutros nisu bili dostupni).",
+  "ukratko": [
+    "Domovinski pokret prijeti izlaskom iz koalicije ako se uredi spomen-područje Aleksandri Zec; Plenković kaže da je HDZ spreman na sve opcije.",
+    "Dionice Tommyja danas prvi put kotiraju na Zagrebačkoj burzi.",
+    "Trump prijeti povlačenjem vojnika iz inozemstva i prekidom pomoći Ukrajini ako u petak dođe do zatvaranja američke vlade.",
+    "Glasanje o Eisenkotovoj vladi u Knesetu mora se održati najkasnije do ponedjeljka 14. prosinca.",
+    "Microsoftov predsjednik Brad Smith traži od Kongresa zakon o sigurnosti AI-ja do sredine 2027.: \"AI nam izmiče kontroli.\""
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "Penava prijeti raskidom koalicije zbog spomen-područja Aleksandri Zec",
+          "tekst": "Predsjednik Domovinskog pokreta Ivan Penava poručio je da DP \"momentalno\" napušta vladajuću koaliciju ako se izgradi spomen-područje Aleksandri Zec na Adolfovcu na Medvednici. Ministar poljoprivrede David Vlajčić (DP) odbio je izdati dozvolu za projekt, koji obuhvaća uređenje okoliša oko spomen-ploče iz 2023., klupe i obnovu postojeće kućice. Premijer Andrej Plenković nakon sjednice vrha HDZ-a rekao je da su partnerima dali vremena da razmisle, da je riječ o tehničkom pitanju i da je HDZ spreman na sve izazove i opcije; na pitanje je li moguća većina bez DP-a odgovorio je potvrdno. Kritizirao je i Vlajčića što je javno istupio bez dogovora u Vladi i koaliciji. Oporba (Možemo, SDP) podupire projekt.",
+          "zasto": "Ovo je najozbiljnija prijetnja stabilnosti vladajuće većine otkako je Sabor prošlog tjedna izglasao proračun.",
+          "izvor": "HRT, Index.hr, Dnevnik.hr, Novi list, Net.hr"
+        },
+        {
+          "naslov": "Jednokratna potpora za novorođeno dijete raste na 803 eura",
+          "tekst": "Sabor je raspravljao o izmjenama Zakona o rodiljnim i roditeljskim potporama, koje je predstavio ministar Šipić. Jednokratna novčana potpora za novorođeno dijete raste za 30 posto, s 618,02 na 803,42 eura, a cilj je oko 1.000 eura do 2028. Iznos se više neće određivati izravno u zakonu, nego odlukom Vlade za svaku godinu, ali ne smije biti manji od 140 posto proračunske osnovice ni od iznosa iz prethodne godine. Zakon bi trebao vrijediti od 1. siječnja 2027. Oporba i HSLS traže da se iznos usklađuje s inflacijom i troškovima života.",
+          "zasto": "Izravno se tiče svih obitelji koje od iduće godine dobiju dijete.",
+          "izvor": "Glas Istre, Ferata, OG Portal"
+        },
+        {
+          "naslov": "Crna Gora predlaže sastanak o granici u petak i spominje Haag",
+          "tekst": "Crna Gora predložila je da se pregovarački timovi za razgraničenje sastanu u petak, 11. prosinca, u Podgorici. Podgorica je 2. prosinca predala nacrt osnovnih elemenata ugovora o kopnenoj granici, Boki kotorskoj i granici teritorijalnog mora, a ako se bilateralno ne dogovori, smatra da spor treba ići Međunarodnom sudu pravde u Haagu. Premijer Plenković rekao je da arbitraža za Hrvatsku nije opcija; Zagreb najprije želi ugovorom potvrditi kopnenu granicu, a pitanje granice veže uz zatvaranje crnogorskog pregovaračkog poglavlja 31 s EU-om.",
+          "izvor": "Novi list, Tportal, Al Jazeera Balkans, Dnevnik.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Identificirano je devet žrtava Domovinskog rata, među njima i 20-godišnji branitelj Vukovara. Prema Ekonomskom institutu Zagreb, indeks oglašenih slobodnih radnih mjesta (OVI) u studenome je bio 19,1 posto manji nego godinu ranije. Isplata studenih mirovina počela je u utorak, 8. prosinca. Grad Gospić ponovno je otvorio postupak građevinske dozvole za tvornicu litija, a investitor Jedro DS Innovation kaže da će pribaviti sve dozvole, uključujući procjenu utjecaja na okoliš.",
+          "izvor": "Tportal, Narod.hr"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "Trump prijeti povlačenjem vojske i prekidom pomoći Ukrajini",
+          "tekst": "Američki predsjednik Donald Trump objavio je na Truth Socialu da bi zatvaranje savezne vlade, ako Kongres do petka u ponoć ne osigura financiranje, značilo povlačenje vojnika iz Azije, Europe (uključujući NATO) i Afrike te prestanak strane pomoći, uključujući Ukrajini. Jedan dužnosnik rekao je da bi pomoć Ukrajini bila \"prvi učinak\". Pentagonove smjernice za zatvaranje vlade iz siječnja 2026. predviđaju da se operacije u inozemstvu nastavljaju kad je riječ o zaštiti života i imovine, a mediji poput Al Jazeere i U.S. Newsa sumnjaju da je takvo povlačenje izvedivo.",
+          "zasto": "Prijetnja se izravno tiče europske sigurnosti i podrške Ukrajini.",
+          "izvor": "The Hill, CNBC, NBC News, Al Jazeera, U.S. News"
+        },
+        {
+          "naslov": "Eisenkotova vlada: glasanje do ponedjeljka",
+          "tekst": "Gadi Eisenkot službeno je obavijestio predsjednika Kneseta Matana Kahanu da je sastavio vladu, čime je počeo teći rok od sedam dana: glasanje o povjerenju mora se održati najkasnije u ponedjeljak, 14. prosinca. Izvori iz stranke Yashar kažu da neće biti prije srijede. Eisenkot traži vrijeme za dogovor s ultraortodoksnim Ujedinjenim judaizmom Tore i kako bi zastupnici Yashara koji se protive vladi ovisnoj o arapskim ili haredskim strankama stigli podnijeti ostavke. Za izbor vlade dovoljno je više glasova za nego protiv, ne 61 glas.",
+          "izvor": "Times of Israel, Ynet, JNS"
+        },
+        {
+          "naslov": "Iran prekinuo izravne kontakte sa SAD-om; tanker gori kod Omana",
+          "tekst": "Iranski ministar vanjskih poslova Abas Aragči rekao je da su prekinuti kontakti s američkim izaslanikom Steveom Witkoffom i da komunikacija sada ide samo preko posrednika, ali da je Iran otvoren za razgovore s timom potpredsjednika J. D. Vancea. Prema Anadoluu, rekao je da bi Iran odmah ponovno otvorio plovidbu Hormuškim tjesnacem ako Washington provede ranije dogovorene mjere, a zanijekao je umiješanost u pad američkog F-16. U tjesnacu je 7. prosinca, oko devet nautičkih milja od omanskog Khasaba, tanker za ukapljeni plin pogođen projektilom i zapalio se; britanski UKMTO kaže da je posada sigurna i nije naveo tko je napao.",
+          "zasto": "Hormuški tjesnac ključan je za svjetsku opskrbu naftom i plinom.",
+          "izvor": "Anadolu, Yeni Şafak, UKMTO, Arab Times, Safety4Sea"
+        },
+        {
+          "naslov": "AfD u Saskoj-Anhaltu: jedan glas manje pa izbor u drugom krugu",
+          "tekst": "Kandidat krajnje desne Alternative za Njemačku (AfD) Ulrich Siegmund u prvom je krugu izbora za premijera njemačke savezne pokrajine Saske-Anhalt dobio 41 glas, jedan manje od potrebne većine od 42 u parlamentu s 83 zastupnika, ali dva više nego što AfD ima mandata. Prema Al Jazeeri, izabran je u drugom krugu, čime bi AfD prvi put vodio vladu neke njemačke pokrajine; nakon toga prosvjednici su se sukobili s policijom. AfD je pobijedio na pokrajinskim izborima 6. rujna s 43,8 posto glasova.",
+          "zasto": "Prvi put od Drugog svjetskog rata krajnja desnica preuzima vlast u nekoj njemačkoj pokrajini.",
+          "izvor": "Al Jazeera, Cyprus Mail, SCMP"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Zelenski je u Finskoj s premijerom Petterijem Orpom suorganizirao summit o skloništima za civile u Ukrajini, a saveznici su prema Helsinki Timesu obećali više od 100 milijuna eura. Pakistan tvrdi da je zračnim napadima u afganistanskoj pokrajini Nimroz ubio više od tri desetine militanata povezanih s napadom na rudnik bakra i zlata Reko Diq; Kabul kaže da su poginula tri pripadnika njegovih snaga.",
+          "izvor": "Yle, Helsinki Times, Reuters, Arab News"
+        }
+      ]
+    },
+    {
+      "naziv": "Ekonomija i financije",
+      "clanci": [
+        {
+          "naslov": "Tommy danas na Zagrebačkoj burzi",
+          "tekst": "Danas, 9. prosinca, počinje trgovanje s 8.544.330 redovnih dionica Tommyja na službenom tržištu Zagrebačke burze. U javnoj ponudi od 23. studenoga do 4. prosinca ulagatelji su iskazali interes od oko 220 milijuna eura za svih 2,15 milijuna ponuđenih dionica; prema Tportalu, dionica je u ponudi stajala 83 eura, na dnu raspona od 83 do 93 eura.",
+          "zasto": "Riječ je o jednoj od najvećih javnih ponuda u povijesti hrvatskog tržišta kapitala; prvi dan trgovanja pokazat će kako tržište vrednuje tvrtku.",
+          "izvor": "HRT, Tportal, Index.hr"
+        },
+        {
+          "naslov": "Nvidia pala nakon odgode tromjesečnog izvješća",
+          "tekst": "Dionice Nvidije pale su u ponedjeljak oko 7 posto nakon što tvrtka nije na vrijeme predala tromjesečno izvješće (10-Q) američkoj komisiji za vrijednosne papire, navodeći značajne slabosti internih kontrola, dijelom povezane s \"tonom na vrhu\" uprave. Već u petak, nakon što je Semafor objavio da se odgoda očekuje, dionica je pala 7,8 posto. Nvidia tvrdi da prijašnji rezultati vrijede, a rok za izvješće sada je 9. prosinca.",
+          "zasto": "Nvidia je jedna od najvrjednijih tvrtki na svijetu i velik dio mirovinskih i investicijskih fondova u nju je uložen.",
+          "izvor": "Yahoo Finance, Investing.com, Seeking Alpha"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Američka središnja banka (Fed) danas u 20 sati po našem vremenu objavljuje odluku o kamatama. Ford završava proizvodnju automobila u Njemačkoj, a Volkswagen u restrukturiranju planira ukinuti do 100.000 radnih mjesta.",
+          "izvor": "Tportal, Yahoo Finance"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "Microsoft: \"AI nam izmiče kontroli\"",
+          "tekst": "Predsjednik Microsofta Brad Smith u blogu \"AI safety can't wait\" pozvao je američki Kongres da u prvoj polovici 2027. dvostranački donese sveobuhvatan zakon o sigurnosti umjetne inteligencije. Navodi odmetnute AI agente te sve više curenja podataka i ispada sustava. Microsoft predlaže da vlada može zaustaviti objavu najnaprednijeg modela koji ocijeni preopasnim, da pružatelji oblaka znaju koji korisnici pristupaju modelima i da privatne tvrtke ne grade AI za razbijanje šifriranja. Uz blog je objavljen bijeli dokument od 65 stranica. Trumpova administracija i šef Nvidije Jensen Huang protive se strožoj regulaciji.",
+          "zasto": "Rijetko je da jedna od najvećih AI tvrtki sama traži zakonsku mogućnost zabrane modela.",
+          "izvor": "CNBC, The Next Web, Digital Trends"
+        },
+        {
+          "naslov": "Nvidia, OpenAI, Microsoft i Notion za zajednički standard AI agenata",
+          "tekst": "Prema Bloombergu, Nvidia, OpenAI, Microsoft i Notion osnivaju skupinu koja bi omogućila da korisnici prenose podatke između AI agenata različitih tvrtki. Potpisali su otvoreno pismo \"Interoperable Context\" kojim pozivaju i druge da se pridruže, a rad se nastavlja na postojeće standarde MCP (koji je pokrenuo Anthropic), AGENTS.md i Agent Skills.",
+          "izvor": "Reuters/Bloomberg, The Next Web"
+        },
+        {
+          "naslov": "Nestlé istražuje mogući napad, iznuđivači traže 80 milijuna dolara",
+          "tekst": "Nestlé istražuje mogući kibernetički incident nakon što je skupina Emperador tvrdila da je ukrala interne podatke i zatražila 80 milijuna dolara u bitcoinu ili moneru, uz odbrojavanje do objave podataka oko 26. prosinca. Tvrtka kaže da su uključeni vanjski stručnjaci i da poslovanje nije pogođeno. Količina podataka koju skupina navodi (51 GB) ne podudara se s onom na njezinoj stranici (17 GB).",
+          "izvor": "Cybersecurity News"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Njujorški mirovinski fond NYCERS potvrdio je da je napadnut ransomwareom jedan njegov dobavljač, nakon što je skupina INC Ransom tvrdila da je ukrala podatke članova; fond kaže da njegovi sustavi nisu probijeni. GitHub je Copilot Fusion učinio dostupnim u svim Copilot paketima.",
+          "izvor": "Breach News, agregatori AI vijesti"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Mozgalica: Otac i sin zajedno imaju 36 godina. Otac je točno 30 godina stariji od sina. Koliko je godina sinu? (Oprez: prvi odgovor koji padne na pamet obično nije točan.) Rješenje u sutrašnjem izdanju."
+  }
+}
