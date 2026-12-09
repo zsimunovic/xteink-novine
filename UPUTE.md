@@ -12,6 +12,10 @@ Mijenjaj ovu datoteku ako želiš promijeniti što ulazi u novine.
   nagađanje ni izmišljanje: piši samo ono što stoji u izvorima.
 - **Rubrike, ovim redom:**
   1. **Hrvatska** – politika, društvo, zdravstvo, važne odluke Vlade i Sabora.
+     **Zagreb:** uvijek uvrsti i 1–2 najvažnije vijesti iz Zagreba (Gradska skupština i
+     gradonačelnik, promet i ZET, komunalne usluge i cijene, gradnja, škole i vrtići, važni
+     događaji u gradu). Svaka je zaseban članak u rubrici "Hrvatska", s naslovom koji počinje
+     sa "Zagreb: ". Ako taj dan nema ništa važno iz Zagreba, preskoči.
   2. **Svijet** – geopolitika, EU, SAD, ratovi, veliki događaji.
   3. **Ekonomija i financije** – posebno: hrvatske tvrtke i startupi (Rimac, Infobip,
      Zagrebačka burza…), nekretnine, kamate, mirovine, porezi, trezorci, osobne financije.
