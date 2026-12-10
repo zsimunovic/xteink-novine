@@ -1,4 +1,4 @@
-D|2026-12-09
+D|2026-12-10
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -439,3 +439,47 @@ C|2026-12-09-10
 K|vijesti
 P|Zbog čega Domovinski pokret u prosincu 2026. prijeti izlaskom iz koalicije?
 O|Zbog plana uređenja spomen-područja Aleksandri Zec na Medvednici; Penava kaže da DP odmah izlazi ako se ono izgradi.
+C|2026-12-10-01
+K|jezik
+P|catorce [katorse]
+O|četrnaest
+E|Hay catorce sillas. – Ima četrnaest stolica.
+C|2026-12-10-02
+K|jezik
+P|quince [kinse]
+O|petnaest (qu se izgovara kao k)
+E|Son quince euros. – To je petnaest eura.
+C|2026-12-10-03
+K|jezik
+P|dieciséis [djesisejs]
+O|šesnaest (doslovno "deset i šest"; tako se grade brojevi do devetnaest)
+E|Mi hija tiene dieciséis años. – Moja kći ima šesnaest godina.
+C|2026-12-10-04
+K|jezik
+P|Kako se na španjolskom kaže "osam"?
+O|ocho [očo]
+E|Trabajo ocho horas. – Radim osam sati.
+C|2026-12-10-05
+K|ai
+P|Što je ransomware?
+O|Zlonamjerni softver koji šifrira ili ukrade podatke žrtve, a napadači traže otkupninu (često u kriptovaluti) za ključ ili za to da podatke ne objave.
+C|2026-12-10-06
+K|ai
+P|Zašto se AI modeli treniraju na grafičkim procesorima (GPU)?
+O|GPU istodobno izvodi tisuće jednostavnih računskih operacija, a treniranje modela uglavnom je golemo množenje matrica koje se dobro dijeli na paralelne dijelove.
+C|2026-12-10-07
+K|znanje
+P|Što je referentna kamatna stopa središnje banke?
+O|Kamata po kojoj središnja banka posuđuje novac bankama ili im plaća depozite; njome utječe na cijenu kredita i štednje te tako na inflaciju.
+C|2026-12-10-08
+K|znanje
+P|Koja je najdulja rijeka u Europi?
+O|Volga, duga oko 3.500 km; cijelim tokom teče kroz Rusiju i ulijeva se u Kaspijsko jezero.
+C|2026-12-10-09
+K|vijesti
+P|Na koliko je Fed podigao kamatnu stopu u prosincu 2026.?
+O|Za 0,25 postotnih bodova, na raspon od 4,00 do 4,25 posto; drugo povećanje te godine. Predsjednik Feda je Kevin Warsh.
+C|2026-12-10-10
+K|vijesti
+P|Što se 10. prosinca 2026. promijenilo za zagrebački tramvaj 8?
+O|Linija 8 od 10. prosinca 2026. vozi novom prugom na Sarajevskoj cesti (oko 1,9 km), a produženjem će povezati Mihaljevac s Hrelićem.

@@ -1,0 +1,126 @@
+{
+  "datum": "2026-12-10",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 9. prosinca 2026.",
+  "vrijeme": "Zagreb danas (DHMZ, Grič): od oko 1 °C ujutro do 7 °C. Idućih dana: pet 1/10 °C; sub -1/5 °C; ned -2/5 °C – za vikend osjetno hladnije, najviše dnevne temperature pale bi za oko 5 °C.",
+  "ukratko": [
+    "Američka središnja banka (Fed) podigla je kamatnu stopu za 0,25 postotnih bodova, na raspon od 4,00 do 4,25 posto.",
+    "Dionica Tommyja na prvi dan trgovanja Zagrebačkom burzom ostala je na cijeni iz ponude od 83 eura, uz najveći promet dana.",
+    "Penava ostaje pri prijetnji izlaskom DP-a iz koalicije zbog spomen-područja Aleksandri Zec: \"Točka.\"",
+    "Američkom Senatu nije uspjelo proceduralno glasanje o financiranju; savezna vlada mogla bi se zatvoriti nakon petka.",
+    "Zagreb: tramvaji linije 8 od danas u 14.30 voze novom prugom na Sarajevskoj cesti."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "Penava ne odustaje: \"Točka\"",
+          "tekst": "Predsjednik Domovinskog pokreta Ivan Penava ostao je pri prijetnji da će DP napustiti vladajuću koaliciju ako se omogući uređenje spomen-područja Aleksandri Zec na Adolfovcu na Medvednici. \"Stav sam rekao i ne mogu ga jasnije opisati\", rekao je, a na pitanje o izlasku iz koalicije odgovorio je samo: \"Točka.\" DP je održao sjednicu predsjedništva stranke, no odluka o izlasku iz koalicije nije objavljena. Premijer Andrej Plenković ranije je rekao da svi koalicijski partneri osim DP-a smatraju da je riječ o tehničkom, a ne političkom pitanju, da DP ima vremena promisliti te da je HDZ spreman na sve opcije. Udruge civilnih stradalnika iz Domovinskog rata poručile su da u Hrvatskoj već postoji spomenik ubijenoj djeci.",
+          "zasto": "O ishodu ovisi hoće li vladajuća većina ostati u sadašnjem sastavu.",
+          "izvor": "Dnevnik.hr, Telegram, Net.hr, HRT"
+        },
+        {
+          "naslov": "Zagreb: tramvaj 8 od danas novom prugom na Sarajevskoj cesti",
+          "tekst": "Od danas, četvrtka 10. prosinca, od 14.30 sati tramvaji linije 8 svakodnevno voze novom prugom na Sarajevskoj cesti. Riječ je o produženju linije od oko 1,9 kilometara, koja će povezati Mihaljevac s Hrelićem; to je prvo proširenje tramvajske mreže u Zagrebu nakon dvadesetak godina. Prema ZET-u, s ovim izmjenama počinje voziti i nova noćna linija 35, a otvaraju se i nove autobusne stanice Kaptol – škola i Majke Terezije. Cestovni dio rekonstruirane Sarajevske ceste otvoren je početkom listopada, a cijeli projekt, s obilaznicom i okretištem, trebao bi biti gotov 2028.",
+          "zasto": "Novi Zagreb dobiva prvo proširenje tramvajske mreže nakon dva desetljeća.",
+          "izvor": "ZET, Croatia Week, Dnevnik.hr"
+        },
+        {
+          "naslov": "Zagreb: potpisan novi kolektivni ugovor u ZET-u",
+          "tekst": "Nakon pet mjeseci pregovora u ZET-u je 8. prosinca potpisan novi kolektivni ugovor. Sklopljen je na tri godine, a među dogovorenim promjenama je povećanje osnovice plaće za 5,7 posto.",
+          "izvor": "Novi list"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Vlada je na telefonskoj sjednici 7. prosinca donijela uredbe kojima nastavlja regulirati cijene goriva i Saboru uputila amandman na izmjene Zakona o rodiljnim i roditeljskim potporama. Od 15. prosinca do 15. siječnja, dok Sabor ne zasjeda, Vlada prema ranije donesenom zakonu može preuzeti dio njegovih ovlasti.",
+          "izvor": "Vlada RH, Direktno"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "SAD pred zatvaranjem savezne vlade",
+          "tekst": "Kongres se utrkuje s vremenom jer privremeno financiranje američke savezne vlade istječe na kraju petka, 11. prosinca. Prijedlog u Senatu u srijedu nije prošao proceduralno glasanje. Zastupnički dom i Senat guraju različite prijedloge: Dom želi jednostavno produljenje financiranja do 19. ožujka, a senatori žele u jedan zakon spojiti i niz drugih neusvojenih stavki. Prema Congress.govu, do 7. prosinca nije donesen nijedan od 12 redovnih proračunskih zakona za fiskalnu 2027. Pregovore otežava i spor oko financiranja obrane, a predsjednik Trump poručio je da će prekinuti potporu Ukrajini ako se vlada zatvori. Bilo bi to četvrto zatvaranje vlade od 2025.",
+          "zasto": "Trump je ishod izravno vezao uz pomoć Ukrajini i američke vojnike u Europi.",
+          "izvor": "CNBC, Washington Post, CSMonitor"
+        },
+        {
+          "naslov": "Ukrajina, SAD i Europljani o nastavku mirovnih pregovora",
+          "tekst": "Nakon tjednog virtualnog sastanka šef ukrajinskog izaslanstva Rustem Umerov rekao je da su strane usuglasile stajališta o daljnjem tijeku pregovora; razgovaralo se i o sigurnosnim jamstvima te poslijeratnom \"planu prosperiteta za Ukrajinu\". Američki izaslanik Jared Kushner potvrdio je to, ali upozorio da mirovne napore i dalje čekaju veliki izazovi. Kushner i Steve Witkoff razgovarali su s Putinovim savjetnikom Jurijem Ušakovom o završnim detaljima velike razmjene zarobljenika. Ukrajina želi europske saveznike za pregovaračkim stolom, a Rusija se tome protivi. Prema ukrajinskom ratnom zrakoplovstvu, Rusija je preko noći ispalila 162 drona i balistički projektil.",
+          "izvor": "Reuters, Al Jazeera, Spokesman-Review"
+        },
+        {
+          "naslov": "Huti pogodili neboder u Rijadu, SAD proširio sankcije Iranu",
+          "tekst": "Projektil jemenskih Huta pogodio je neboder Kingdom Centre u Rijadu i ozlijedio 13 ljudi, prema saudijskoj civilnoj zaštiti sedam Saudijaca i šest stranaca. Napad je uslijedio nekoliko sati nakon što je glasnogovornik Huta pozvao na evakuaciju, a saudijska protuzračna obrana prema izvješćima je istog dana uništila dvije krstareće rakete. Američko ministarstvo financija sankcioniralo je 11 osoba, dva tankera i 22 tvrtke, među njima u Singapuru i Hong Kongu, a ministar Scott Bessent rekao je da američke snage prate trgovačke brodove kroz Hormuški tjesnac. Barel nafte Brent stajao je 8. prosinca oko 90,75 dolara.",
+          "zasto": "Sukob oko Hormuškog tjesnaca izravno utječe na cijene nafte i goriva.",
+          "izvor": "CNBC, Al Jazeera"
+        },
+        {
+          "naslov": "EU želi smanjiti ovisnost o jednom dobavljaču sirovina",
+          "tekst": "Europska komisija predstavila je paket mjera za ekonomsku sigurnost, prema kojem nijedan dobavljač izvan EU-a ne bi smio pokrivati više od 65 posto potreba Unije za bilo kojom strateškom sirovinom. Komisija bi dobila i šire ovlasti za uvođenje trgovinskih ograničenja bez prethodnog odobrenja Europskog parlamenta i država članica. Dužnosnici nisu imenovali nijednu zemlju, ali mediji paket povezuju s Kinom. Komisija je istog dana predložila i zabranu kaveza za perad i masovnog ubijanja jednodnevnih pilića.",
+          "izvor": "Washington Times, Tempo"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Izraelski Kneset mora najkasnije do ponedjeljka 14. prosinca glasati o vladi Gadija Eisenkota; ultraortodoksni Ujedinjeni judaizam Tore najavljuje glas protiv ako ne postigne koalicijski dogovor. Njemački kancelar Merz nazvao je izbor Ulricha Siegmunda (AfD) za premijera Saske-Anhalta \"dubokom prekretnicom\" za Njemačku. TikTok je prva društvena mreža kažnjena zbog navodnih prekršaja australske zabrane društvenih mreža za mlađe od 16 godina. Svjetska zdravstvena organizacija upozorava da bi nove borbe na istoku DR Konga mogle poništiti napredak u suzbijanju ebole.",
+          "izvor": "Times of Israel, JNS, Euronews, Havana Times"
+        }
+      ]
+    },
+    {
+      "naziv": "Ekonomija i financije",
+      "clanci": [
+        {
+          "naslov": "Fed podigao kamate na 4,00–4,25 posto",
+          "tekst": "Američka središnja banka podigla je referentnu kamatnu stopu za četvrt postotnog boda, na raspon od 4,00 do 4,25 posto, što je drugo povećanje ove godine i drugo u tri sastanka. U priopćenju stoji da inflacija ostaje povišena, a gospodarska aktivnost raste snažnim tempom; povećanje bi trebalo pomoći da se inflacija vrati na ciljanih 2 posto. Projekcije dužnosnika upućuju na daljnja povećanja 2027. Predsjednik Trump kritizirao je odluku, a predsjednik Feda Kevin Warsh rekao je da nije primio e-poruku iz Bijele kuće kojom se navodno tražilo smanjenje kamata.",
+          "zasto": "Više američke kamate utječu na tečaj dolara, svjetska tržišta i cijenu zaduživanja i u Europi.",
+          "izvor": "Federal Reserve, Yahoo Finance, Advisor Perspectives"
+        },
+        {
+          "naslov": "Tommy na burzi ostao na 83 eura",
+          "tekst": "Dionica trgovačkog lanca Tommy na prvi je dan trgovanja Zagrebačkom burzom ostala na cijeni iz javne ponude od 83 eura, uz gotovo 960 tisuća eura prometa, najviše od svih dionica toga dana. Bloomberg Adria piše da su ulagači bili oprezni jer je cijena u ponudi određena na dnu raspona (83 do 93 eura). U ponudi je prodano svih 2,15 milijuna dionica, a prikupljeno je oko 178,5 milijuna eura. CROBEX je porastao 0,4 posto, a CROBEX10 0,6 posto.",
+          "zasto": "Riječ je o najvećoj privatnoj javnoj ponudi dionica u Hrvatskoj.",
+          "izvor": "Tportal, Bloomberg Adria, Financije.hr, Glas Istre"
+        },
+        {
+          "naslov": "Nvidia predala zakašnjelo izvješće; istražuju je tri američke institucije",
+          "tekst": "Nvidia je 9. prosinca, u produljenom roku, predala tromjesečno izvješće (10-Q) američkoj komisiji za vrijednosne papire. Prema CNBC-u, u izvješću navodi da SEC, Ministarstvo pravosuđa i Ministarstvo trgovine istražuju pitanja povezana sa singapurskom tvrtkom Megaspeed i drugima. Uprava je istragu o odnosu direktora Jensena Huanga s bivšim čelnikom Megaspeeda pokrenula 8. studenoga. Nvidia tvrdi da utvrđene slabosti internih kontrola nisu dovele do pogrešaka u prijašnjim financijskim izvješćima i da je počela s popravcima. Tvrtka nije zakasnila s tromjesečnim izvješćem od rujna 2006., a dionica je prema CNBC-u pala 44 posto od rekorda u listopadu.",
+          "izvor": "CNBC, Stock Analysis, Yahoo Finance"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "Googleov Gemini agent za tvrtke koristit će i Claude i OpenAI",
+          "tekst": "Google je proširio svoj Gemini agent za poslovne korisnike Workspacea, a tvrtke će u njemu moći birati i modele konkurenata, a ne samo Googleove. Prema VentureBeatu, administratori od 9. prosinca mogu uključiti Anthropicove modele Claude Opus 5.5 i Sonnet 5.5, a OpenAI-jevi modeli dolaze kao probna verzija idući tjedan. Google uvodi i specijalizirane agente nazvane Minis te nudi plaćanje po potrošnji ili pretplatu s određenom količinom korištenja AI-ja.",
+          "zasto": "Rijedak je primjer da jedna velika AI tvrtka u vlastiti proizvod uključuje modele izravnih konkurenata.",
+          "izvor": "Axios, VentureBeat"
+        },
+        {
+          "naslov": "Proizvođači od sada odgovaraju i za neispravan softver",
+          "tekst": "Od 9. prosinca u EU-u, pa tako i u Hrvatskoj, vrijede nova pravila o odgovornosti za neispravne proizvode, prema kojima proizvođači mogu odgovarati za štetu i zbog neispravnog softvera. To proizlazi iz nove europske direktive o odgovornosti za proizvode, kojoj je to bio rok za primjenu u državama članicama.",
+          "zasto": "Kupci lakše mogu tražiti naknadu štete kada je uzrok greška u softveru, a ne samo u fizičkom proizvodu.",
+          "izvor": "Narodno.hr"
+        },
+        {
+          "naslov": "Nestlé: sad već dvije skupine tvrde da su ga hakirale",
+          "tekst": "Uz skupinu Emperador, koja od Nestléa traži 80 milijuna dolara u bitcoinu ili moneru, i druga hakerska skupina tvrdi da je provalila u sustave tvrtke. Emperador kaže da je uzeo i podatke o oko 987.900 zaposlenika; portal Help Net Security pregledao je uzorak, ali nije mogao potvrditi njegovu vjerodostojnost. Tim Symantec (Broadcom) u istraživanju objavljenom 9. prosinca povezuje Emperador sa skupinom koju prati pod imenom Imperialis.",
+          "izvor": "Help Net Security"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Američko sveučilište Baker University pristalo je platiti 50.000 dolara saveznoj državi Kansas zbog načina na koji je reagiralo na napad ransomwareom iz 2024., koji je pogodio više od 34.000 ljudi; ubuduće mora o takvom napadu obavijestiti FBI u roku od 24 sata. Delta Air Lines potvrdila je da zna za kibernetički napad povezan sa skupinom Inception, a putnici su podnijeli dvije skupne tužbe zbog podataka o putovnicama i karticama.",
+          "izvor": "KCTV5, BreachNews"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Rješenje jučerašnje mozgalice: sinu su 3 godine, a ocu 33. Zajedno imaju 36, a razlika je točno 30 godina (česti brzi odgovor \"6\" ne vrijedi, jer bi otac tada imao 30, a razlika bila 24). Preporuka za čitanje: Chris Miller, \"Chip War\" (\"Rat čipova\", 2022.). Uz današnje vijesti o Nvidiji i europskom planu da smanji ovisnost o pojedinim dobavljačima sirovina, knjiga pristupačno objašnjava kako su poluvodiči postali jedno od ključnih strateških pitanja svjetske politike i gospodarstva."
+  }
+}

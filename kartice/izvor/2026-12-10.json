@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-10",
+  "kartice": [
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "catorce [katorse]",
+      "odgovor": "četrnaest",
+      "primjer": "Hay catorce sillas. – Ima četrnaest stolica."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "quince [kinse]",
+      "odgovor": "petnaest (qu se izgovara kao k)",
+      "primjer": "Son quince euros. – To je petnaest eura."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "dieciséis [djesisejs]",
+      "odgovor": "šesnaest (doslovno \"deset i šest\"; tako se grade brojevi do devetnaest)",
+      "primjer": "Mi hija tiene dieciséis años. – Moja kći ima šesnaest godina."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "Kako se na španjolskom kaže \"osam\"?",
+      "odgovor": "ocho [očo]",
+      "primjer": "Trabajo ocho horas. – Radim osam sati."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je ransomware?",
+      "odgovor": "Zlonamjerni softver koji šifrira ili ukrade podatke žrtve, a napadači traže otkupninu (često u kriptovaluti) za ključ ili za to da podatke ne objave."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Zašto se AI modeli treniraju na grafičkim procesorima (GPU)?",
+      "odgovor": "GPU istodobno izvodi tisuće jednostavnih računskih operacija, a treniranje modela uglavnom je golemo množenje matrica koje se dobro dijeli na paralelne dijelove."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Što je referentna kamatna stopa središnje banke?",
+      "odgovor": "Kamata po kojoj središnja banka posuđuje novac bankama ili im plaća depozite; njome utječe na cijenu kredita i štednje te tako na inflaciju."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Koja je najdulja rijeka u Europi?",
+      "odgovor": "Volga, duga oko 3.500 km; cijelim tokom teče kroz Rusiju i ulijeva se u Kaspijsko jezero."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Na koliko je Fed podigao kamatnu stopu u prosincu 2026.?",
+      "odgovor": "Za 0,25 postotnih bodova, na raspon od 4,00 do 4,25 posto; drugo povećanje te godine. Predsjednik Feda je Kevin Warsh."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Što se 10. prosinca 2026. promijenilo za zagrebački tramvaj 8?",
+      "odgovor": "Linija 8 od 10. prosinca 2026. vozi novom prugom na Sarajevskoj cesti (oko 1,9 km), a produženjem će povezati Mihaljevac s Hrelićem."
+    }
+  ]
+}

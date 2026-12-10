@@ -1,71 +1,71 @@
-D|2026-12-09
+D|2026-12-10
 N|Jutarnji pregled
-R|Vijesti od 8. prosinca 2026.
-V|Zagreb danas: pretežno oblačno, mjestimice magla, od oko -1 °C ujutro do 3 °C, moguća slaba oborina na granici kiše i snijega. Idućih dana (DHMZ): čet 0/7 °C, pet 1/10 °C, sub -1/6 °C.
-G|2026-12-09T22:49:18Z
-U|Domovinski pokret prijeti izlaskom iz koalicije ako se uredi spomen-područje Aleksandri Zec; Plenković kaže da je HDZ spreman na sve opcije.
-U|Dionice Tommyja danas prvi put kotiraju na Zagrebačkoj burzi.
-U|Trump prijeti povlačenjem vojnika iz inozemstva i prekidom pomoći Ukrajini ako u petak dođe do zatvaranja američke vlade.
-U|Glasanje o Eisenkotovoj vladi u Knesetu mora se održati najkasnije do ponedjeljka 14. prosinca.
-U|Microsoftov predsjednik Brad Smith traži od Kongresa zakon o sigurnosti AI-ja do sredine 2027.: "AI nam izmiče kontroli."
+R|Vijesti od 9. prosinca 2026.
+V|Zagreb danas (DHMZ, Grič): od oko 1 °C ujutro do 7 °C. Idućih dana: pet 1/10 °C; sub -1/5 °C; ned -2/5 °C – za vikend osjetno hladnije, najviše dnevne temperature pale bi za oko 5 °C.
+G|2026-12-10T05:12:01Z
+U|Američka središnja banka (Fed) podigla je kamatnu stopu za 0,25 postotnih bodova, na raspon od 4,00 do 4,25 posto.
+U|Dionica Tommyja na prvi dan trgovanja Zagrebačkom burzom ostala je na cijeni iz ponude od 83 eura, uz najveći promet dana.
+U|Penava ostaje pri prijetnji izlaskom DP-a iz koalicije zbog spomen-područja Aleksandri Zec: "Točka."
+U|Američkom Senatu nije uspjelo proceduralno glasanje o financiranju; savezna vlada mogla bi se zatvoriti nakon petka.
+U|Zagreb: tramvaji linije 8 od danas u 14.30 voze novom prugom na Sarajevskoj cesti.
 S|Hrvatska
-T|Penava prijeti raskidom koalicije zbog spomen-područja Aleksandri Zec
-X|Predsjednik Domovinskog pokreta Ivan Penava poručio je da DP "momentalno" napušta vladajuću koaliciju ako se izgradi spomen-područje Aleksandri Zec na Adolfovcu na Medvednici. Ministar poljoprivrede David Vlajčić (DP) odbio je izdati dozvolu za projekt, koji obuhvaća uređenje okoliša oko spomen-ploče iz 2023., klupe i obnovu postojeće kućice. Premijer Andrej Plenković nakon sjednice vrha HDZ-a rekao je da su partnerima dali vremena da razmisle, da je riječ o tehničkom pitanju i da je HDZ spreman na sve izazove i opcije; na pitanje je li moguća većina bez DP-a odgovorio je potvrdno. Kritizirao je i Vlajčića što je javno istupio bez dogovora u Vladi i koaliciji. Oporba (Možemo, SDP) podupire projekt.
-Z|Ovo je najozbiljnija prijetnja stabilnosti vladajuće većine otkako je Sabor prošlog tjedna izglasao proračun.
-I|HRT, Index.hr, Dnevnik.hr, Novi list, Net.hr
-T|Jednokratna potpora za novorođeno dijete raste na 803 eura
-X|Sabor je raspravljao o izmjenama Zakona o rodiljnim i roditeljskim potporama, koje je predstavio ministar Šipić. Jednokratna novčana potpora za novorođeno dijete raste za 30 posto, s 618,02 na 803,42 eura, a cilj je oko 1.000 eura do 2028. Iznos se više neće određivati izravno u zakonu, nego odlukom Vlade za svaku godinu, ali ne smije biti manji od 140 posto proračunske osnovice ni od iznosa iz prethodne godine. Zakon bi trebao vrijediti od 1. siječnja 2027. Oporba i HSLS traže da se iznos usklađuje s inflacijom i troškovima života.
-Z|Izravno se tiče svih obitelji koje od iduće godine dobiju dijete.
-I|Glas Istre, Ferata, OG Portal
-T|Crna Gora predlaže sastanak o granici u petak i spominje Haag
-X|Crna Gora predložila je da se pregovarački timovi za razgraničenje sastanu u petak, 11. prosinca, u Podgorici. Podgorica je 2. prosinca predala nacrt osnovnih elemenata ugovora o kopnenoj granici, Boki kotorskoj i granici teritorijalnog mora, a ako se bilateralno ne dogovori, smatra da spor treba ići Međunarodnom sudu pravde u Haagu. Premijer Plenković rekao je da arbitraža za Hrvatsku nije opcija; Zagreb najprije želi ugovorom potvrditi kopnenu granicu, a pitanje granice veže uz zatvaranje crnogorskog pregovaračkog poglavlja 31 s EU-om.
-I|Novi list, Tportal, Al Jazeera Balkans, Dnevnik.hr
+T|Penava ne odustaje: "Točka"
+X|Predsjednik Domovinskog pokreta Ivan Penava ostao je pri prijetnji da će DP napustiti vladajuću koaliciju ako se omogući uređenje spomen-područja Aleksandri Zec na Adolfovcu na Medvednici. "Stav sam rekao i ne mogu ga jasnije opisati", rekao je, a na pitanje o izlasku iz koalicije odgovorio je samo: "Točka." DP je održao sjednicu predsjedništva stranke, no odluka o izlasku iz koalicije nije objavljena. Premijer Andrej Plenković ranije je rekao da svi koalicijski partneri osim DP-a smatraju da je riječ o tehničkom, a ne političkom pitanju, da DP ima vremena promisliti te da je HDZ spreman na sve opcije. Udruge civilnih stradalnika iz Domovinskog rata poručile su da u Hrvatskoj već postoji spomenik ubijenoj djeci.
+Z|O ishodu ovisi hoće li vladajuća većina ostati u sadašnjem sastavu.
+I|Dnevnik.hr, Telegram, Net.hr, HRT
+T|Zagreb: tramvaj 8 od danas novom prugom na Sarajevskoj cesti
+X|Od danas, četvrtka 10. prosinca, od 14.30 sati tramvaji linije 8 svakodnevno voze novom prugom na Sarajevskoj cesti. Riječ je o produženju linije od oko 1,9 kilometara, koja će povezati Mihaljevac s Hrelićem; to je prvo proširenje tramvajske mreže u Zagrebu nakon dvadesetak godina. Prema ZET-u, s ovim izmjenama počinje voziti i nova noćna linija 35, a otvaraju se i nove autobusne stanice Kaptol – škola i Majke Terezije. Cestovni dio rekonstruirane Sarajevske ceste otvoren je početkom listopada, a cijeli projekt, s obilaznicom i okretištem, trebao bi biti gotov 2028.
+Z|Novi Zagreb dobiva prvo proširenje tramvajske mreže nakon dva desetljeća.
+I|ZET, Croatia Week, Dnevnik.hr
+T|Zagreb: potpisan novi kolektivni ugovor u ZET-u
+X|Nakon pet mjeseci pregovora u ZET-u je 8. prosinca potpisan novi kolektivni ugovor. Sklopljen je na tri godine, a među dogovorenim promjenama je povećanje osnovice plaće za 5,7 posto.
+I|Novi list
 T|Ukratko
-X|Identificirano je devet žrtava Domovinskog rata, među njima i 20-godišnji branitelj Vukovara. Prema Ekonomskom institutu Zagreb, indeks oglašenih slobodnih radnih mjesta (OVI) u studenome je bio 19,1 posto manji nego godinu ranije. Isplata studenih mirovina počela je u utorak, 8. prosinca. Grad Gospić ponovno je otvorio postupak građevinske dozvole za tvornicu litija, a investitor Jedro DS Innovation kaže da će pribaviti sve dozvole, uključujući procjenu utjecaja na okoliš.
-I|Tportal, Narod.hr
+X|Vlada je na telefonskoj sjednici 7. prosinca donijela uredbe kojima nastavlja regulirati cijene goriva i Saboru uputila amandman na izmjene Zakona o rodiljnim i roditeljskim potporama. Od 15. prosinca do 15. siječnja, dok Sabor ne zasjeda, Vlada prema ranije donesenom zakonu može preuzeti dio njegovih ovlasti.
+I|Vlada RH, Direktno
 S|Svijet
-T|Trump prijeti povlačenjem vojske i prekidom pomoći Ukrajini
-X|Američki predsjednik Donald Trump objavio je na Truth Socialu da bi zatvaranje savezne vlade, ako Kongres do petka u ponoć ne osigura financiranje, značilo povlačenje vojnika iz Azije, Europe (uključujući NATO) i Afrike te prestanak strane pomoći, uključujući Ukrajini. Jedan dužnosnik rekao je da bi pomoć Ukrajini bila "prvi učinak". Pentagonove smjernice za zatvaranje vlade iz siječnja 2026. predviđaju da se operacije u inozemstvu nastavljaju kad je riječ o zaštiti života i imovine, a mediji poput Al Jazeere i U.S. Newsa sumnjaju da je takvo povlačenje izvedivo.
-Z|Prijetnja se izravno tiče europske sigurnosti i podrške Ukrajini.
-I|The Hill, CNBC, NBC News, Al Jazeera, U.S. News
-T|Eisenkotova vlada: glasanje do ponedjeljka
-X|Gadi Eisenkot službeno je obavijestio predsjednika Kneseta Matana Kahanu da je sastavio vladu, čime je počeo teći rok od sedam dana: glasanje o povjerenju mora se održati najkasnije u ponedjeljak, 14. prosinca. Izvori iz stranke Yashar kažu da neće biti prije srijede. Eisenkot traži vrijeme za dogovor s ultraortodoksnim Ujedinjenim judaizmom Tore i kako bi zastupnici Yashara koji se protive vladi ovisnoj o arapskim ili haredskim strankama stigli podnijeti ostavke. Za izbor vlade dovoljno je više glasova za nego protiv, ne 61 glas.
-I|Times of Israel, Ynet, JNS
-T|Iran prekinuo izravne kontakte sa SAD-om; tanker gori kod Omana
-X|Iranski ministar vanjskih poslova Abas Aragči rekao je da su prekinuti kontakti s američkim izaslanikom Steveom Witkoffom i da komunikacija sada ide samo preko posrednika, ali da je Iran otvoren za razgovore s timom potpredsjednika J. D. Vancea. Prema Anadoluu, rekao je da bi Iran odmah ponovno otvorio plovidbu Hormuškim tjesnacem ako Washington provede ranije dogovorene mjere, a zanijekao je umiješanost u pad američkog F-16. U tjesnacu je 7. prosinca, oko devet nautičkih milja od omanskog Khasaba, tanker za ukapljeni plin pogođen projektilom i zapalio se; britanski UKMTO kaže da je posada sigurna i nije naveo tko je napao.
-Z|Hormuški tjesnac ključan je za svjetsku opskrbu naftom i plinom.
-I|Anadolu, Yeni Şafak, UKMTO, Arab Times, Safety4Sea
-T|AfD u Saskoj-Anhaltu: jedan glas manje pa izbor u drugom krugu
-X|Kandidat krajnje desne Alternative za Njemačku (AfD) Ulrich Siegmund u prvom je krugu izbora za premijera njemačke savezne pokrajine Saske-Anhalt dobio 41 glas, jedan manje od potrebne većine od 42 u parlamentu s 83 zastupnika, ali dva više nego što AfD ima mandata. Prema Al Jazeeri, izabran je u drugom krugu, čime bi AfD prvi put vodio vladu neke njemačke pokrajine; nakon toga prosvjednici su se sukobili s policijom. AfD je pobijedio na pokrajinskim izborima 6. rujna s 43,8 posto glasova.
-Z|Prvi put od Drugog svjetskog rata krajnja desnica preuzima vlast u nekoj njemačkoj pokrajini.
-I|Al Jazeera, Cyprus Mail, SCMP
+T|SAD pred zatvaranjem savezne vlade
+X|Kongres se utrkuje s vremenom jer privremeno financiranje američke savezne vlade istječe na kraju petka, 11. prosinca. Prijedlog u Senatu u srijedu nije prošao proceduralno glasanje. Zastupnički dom i Senat guraju različite prijedloge: Dom želi jednostavno produljenje financiranja do 19. ožujka, a senatori žele u jedan zakon spojiti i niz drugih neusvojenih stavki. Prema Congress.govu, do 7. prosinca nije donesen nijedan od 12 redovnih proračunskih zakona za fiskalnu 2027. Pregovore otežava i spor oko financiranja obrane, a predsjednik Trump poručio je da će prekinuti potporu Ukrajini ako se vlada zatvori. Bilo bi to četvrto zatvaranje vlade od 2025.
+Z|Trump je ishod izravno vezao uz pomoć Ukrajini i američke vojnike u Europi.
+I|CNBC, Washington Post, CSMonitor
+T|Ukrajina, SAD i Europljani o nastavku mirovnih pregovora
+X|Nakon tjednog virtualnog sastanka šef ukrajinskog izaslanstva Rustem Umerov rekao je da su strane usuglasile stajališta o daljnjem tijeku pregovora; razgovaralo se i o sigurnosnim jamstvima te poslijeratnom "planu prosperiteta za Ukrajinu". Američki izaslanik Jared Kushner potvrdio je to, ali upozorio da mirovne napore i dalje čekaju veliki izazovi. Kushner i Steve Witkoff razgovarali su s Putinovim savjetnikom Jurijem Ušakovom o završnim detaljima velike razmjene zarobljenika. Ukrajina želi europske saveznike za pregovaračkim stolom, a Rusija se tome protivi. Prema ukrajinskom ratnom zrakoplovstvu, Rusija je preko noći ispalila 162 drona i balistički projektil.
+I|Reuters, Al Jazeera, Spokesman-Review
+T|Huti pogodili neboder u Rijadu, SAD proširio sankcije Iranu
+X|Projektil jemenskih Huta pogodio je neboder Kingdom Centre u Rijadu i ozlijedio 13 ljudi, prema saudijskoj civilnoj zaštiti sedam Saudijaca i šest stranaca. Napad je uslijedio nekoliko sati nakon što je glasnogovornik Huta pozvao na evakuaciju, a saudijska protuzračna obrana prema izvješćima je istog dana uništila dvije krstareće rakete. Američko ministarstvo financija sankcioniralo je 11 osoba, dva tankera i 22 tvrtke, među njima u Singapuru i Hong Kongu, a ministar Scott Bessent rekao je da američke snage prate trgovačke brodove kroz Hormuški tjesnac. Barel nafte Brent stajao je 8. prosinca oko 90,75 dolara.
+Z|Sukob oko Hormuškog tjesnaca izravno utječe na cijene nafte i goriva.
+I|CNBC, Al Jazeera
+T|EU želi smanjiti ovisnost o jednom dobavljaču sirovina
+X|Europska komisija predstavila je paket mjera za ekonomsku sigurnost, prema kojem nijedan dobavljač izvan EU-a ne bi smio pokrivati više od 65 posto potreba Unije za bilo kojom strateškom sirovinom. Komisija bi dobila i šire ovlasti za uvođenje trgovinskih ograničenja bez prethodnog odobrenja Europskog parlamenta i država članica. Dužnosnici nisu imenovali nijednu zemlju, ali mediji paket povezuju s Kinom. Komisija je istog dana predložila i zabranu kaveza za perad i masovnog ubijanja jednodnevnih pilića.
+I|Washington Times, Tempo
 T|Ukratko
-X|Zelenski je u Finskoj s premijerom Petterijem Orpom suorganizirao summit o skloništima za civile u Ukrajini, a saveznici su prema Helsinki Timesu obećali više od 100 milijuna eura. Pakistan tvrdi da je zračnim napadima u afganistanskoj pokrajini Nimroz ubio više od tri desetine militanata povezanih s napadom na rudnik bakra i zlata Reko Diq; Kabul kaže da su poginula tri pripadnika njegovih snaga.
-I|Yle, Helsinki Times, Reuters, Arab News
+X|Izraelski Kneset mora najkasnije do ponedjeljka 14. prosinca glasati o vladi Gadija Eisenkota; ultraortodoksni Ujedinjeni judaizam Tore najavljuje glas protiv ako ne postigne koalicijski dogovor. Njemački kancelar Merz nazvao je izbor Ulricha Siegmunda (AfD) za premijera Saske-Anhalta "dubokom prekretnicom" za Njemačku. TikTok je prva društvena mreža kažnjena zbog navodnih prekršaja australske zabrane društvenih mreža za mlađe od 16 godina. Svjetska zdravstvena organizacija upozorava da bi nove borbe na istoku DR Konga mogle poništiti napredak u suzbijanju ebole.
+I|Times of Israel, JNS, Euronews, Havana Times
 S|Ekonomija i financije
-T|Tommy danas na Zagrebačkoj burzi
-X|Danas, 9. prosinca, počinje trgovanje s 8.544.330 redovnih dionica Tommyja na službenom tržištu Zagrebačke burze. U javnoj ponudi od 23. studenoga do 4. prosinca ulagatelji su iskazali interes od oko 220 milijuna eura za svih 2,15 milijuna ponuđenih dionica; prema Tportalu, dionica je u ponudi stajala 83 eura, na dnu raspona od 83 do 93 eura.
-Z|Riječ je o jednoj od najvećih javnih ponuda u povijesti hrvatskog tržišta kapitala; prvi dan trgovanja pokazat će kako tržište vrednuje tvrtku.
-I|HRT, Tportal, Index.hr
-T|Nvidia pala nakon odgode tromjesečnog izvješća
-X|Dionice Nvidije pale su u ponedjeljak oko 7 posto nakon što tvrtka nije na vrijeme predala tromjesečno izvješće (10-Q) američkoj komisiji za vrijednosne papire, navodeći značajne slabosti internih kontrola, dijelom povezane s "tonom na vrhu" uprave. Već u petak, nakon što je Semafor objavio da se odgoda očekuje, dionica je pala 7,8 posto. Nvidia tvrdi da prijašnji rezultati vrijede, a rok za izvješće sada je 9. prosinca.
-Z|Nvidia je jedna od najvrjednijih tvrtki na svijetu i velik dio mirovinskih i investicijskih fondova u nju je uložen.
-I|Yahoo Finance, Investing.com, Seeking Alpha
-T|Ukratko
-X|Američka središnja banka (Fed) danas u 20 sati po našem vremenu objavljuje odluku o kamatama. Ford završava proizvodnju automobila u Njemačkoj, a Volkswagen u restrukturiranju planira ukinuti do 100.000 radnih mjesta.
-I|Tportal, Yahoo Finance
+T|Fed podigao kamate na 4,00–4,25 posto
+X|Američka središnja banka podigla je referentnu kamatnu stopu za četvrt postotnog boda, na raspon od 4,00 do 4,25 posto, što je drugo povećanje ove godine i drugo u tri sastanka. U priopćenju stoji da inflacija ostaje povišena, a gospodarska aktivnost raste snažnim tempom; povećanje bi trebalo pomoći da se inflacija vrati na ciljanih 2 posto. Projekcije dužnosnika upućuju na daljnja povećanja 2027. Predsjednik Trump kritizirao je odluku, a predsjednik Feda Kevin Warsh rekao je da nije primio e-poruku iz Bijele kuće kojom se navodno tražilo smanjenje kamata.
+Z|Više američke kamate utječu na tečaj dolara, svjetska tržišta i cijenu zaduživanja i u Europi.
+I|Federal Reserve, Yahoo Finance, Advisor Perspectives
+T|Tommy na burzi ostao na 83 eura
+X|Dionica trgovačkog lanca Tommy na prvi je dan trgovanja Zagrebačkom burzom ostala na cijeni iz javne ponude od 83 eura, uz gotovo 960 tisuća eura prometa, najviše od svih dionica toga dana. Bloomberg Adria piše da su ulagači bili oprezni jer je cijena u ponudi određena na dnu raspona (83 do 93 eura). U ponudi je prodano svih 2,15 milijuna dionica, a prikupljeno je oko 178,5 milijuna eura. CROBEX je porastao 0,4 posto, a CROBEX10 0,6 posto.
+Z|Riječ je o najvećoj privatnoj javnoj ponudi dionica u Hrvatskoj.
+I|Tportal, Bloomberg Adria, Financije.hr, Glas Istre
+T|Nvidia predala zakašnjelo izvješće; istražuju je tri američke institucije
+X|Nvidia je 9. prosinca, u produljenom roku, predala tromjesečno izvješće (10-Q) američkoj komisiji za vrijednosne papire. Prema CNBC-u, u izvješću navodi da SEC, Ministarstvo pravosuđa i Ministarstvo trgovine istražuju pitanja povezana sa singapurskom tvrtkom Megaspeed i drugima. Uprava je istragu o odnosu direktora Jensena Huanga s bivšim čelnikom Megaspeeda pokrenula 8. studenoga. Nvidia tvrdi da utvrđene slabosti internih kontrola nisu dovele do pogrešaka u prijašnjim financijskim izvješćima i da je počela s popravcima. Tvrtka nije zakasnila s tromjesečnim izvješćem od rujna 2006., a dionica je prema CNBC-u pala 44 posto od rekorda u listopadu.
+I|CNBC, Stock Analysis, Yahoo Finance
 S|Tehnologija i AI
-T|Microsoft: "AI nam izmiče kontroli"
-X|Predsjednik Microsofta Brad Smith u blogu "AI safety can't wait" pozvao je američki Kongres da u prvoj polovici 2027. dvostranački donese sveobuhvatan zakon o sigurnosti umjetne inteligencije. Navodi odmetnute AI agente te sve više curenja podataka i ispada sustava. Microsoft predlaže da vlada može zaustaviti objavu najnaprednijeg modela koji ocijeni preopasnim, da pružatelji oblaka znaju koji korisnici pristupaju modelima i da privatne tvrtke ne grade AI za razbijanje šifriranja. Uz blog je objavljen bijeli dokument od 65 stranica. Trumpova administracija i šef Nvidije Jensen Huang protive se strožoj regulaciji.
-Z|Rijetko je da jedna od najvećih AI tvrtki sama traži zakonsku mogućnost zabrane modela.
-I|CNBC, The Next Web, Digital Trends
-T|Nvidia, OpenAI, Microsoft i Notion za zajednički standard AI agenata
-X|Prema Bloombergu, Nvidia, OpenAI, Microsoft i Notion osnivaju skupinu koja bi omogućila da korisnici prenose podatke između AI agenata različitih tvrtki. Potpisali su otvoreno pismo "Interoperable Context" kojim pozivaju i druge da se pridruže, a rad se nastavlja na postojeće standarde MCP (koji je pokrenuo Anthropic), AGENTS.md i Agent Skills.
-I|Reuters/Bloomberg, The Next Web
-T|Nestlé istražuje mogući napad, iznuđivači traže 80 milijuna dolara
-X|Nestlé istražuje mogući kibernetički incident nakon što je skupina Emperador tvrdila da je ukrala interne podatke i zatražila 80 milijuna dolara u bitcoinu ili moneru, uz odbrojavanje do objave podataka oko 26. prosinca. Tvrtka kaže da su uključeni vanjski stručnjaci i da poslovanje nije pogođeno. Količina podataka koju skupina navodi (51 GB) ne podudara se s onom na njezinoj stranici (17 GB).
-I|Cybersecurity News
+T|Googleov Gemini agent za tvrtke koristit će i Claude i OpenAI
+X|Google je proširio svoj Gemini agent za poslovne korisnike Workspacea, a tvrtke će u njemu moći birati i modele konkurenata, a ne samo Googleove. Prema VentureBeatu, administratori od 9. prosinca mogu uključiti Anthropicove modele Claude Opus 5.5 i Sonnet 5.5, a OpenAI-jevi modeli dolaze kao probna verzija idući tjedan. Google uvodi i specijalizirane agente nazvane Minis te nudi plaćanje po potrošnji ili pretplatu s određenom količinom korištenja AI-ja.
+Z|Rijedak je primjer da jedna velika AI tvrtka u vlastiti proizvod uključuje modele izravnih konkurenata.
+I|Axios, VentureBeat
+T|Proizvođači od sada odgovaraju i za neispravan softver
+X|Od 9. prosinca u EU-u, pa tako i u Hrvatskoj, vrijede nova pravila o odgovornosti za neispravne proizvode, prema kojima proizvođači mogu odgovarati za štetu i zbog neispravnog softvera. To proizlazi iz nove europske direktive o odgovornosti za proizvode, kojoj je to bio rok za primjenu u državama članicama.
+Z|Kupci lakše mogu tražiti naknadu štete kada je uzrok greška u softveru, a ne samo u fizičkom proizvodu.
+I|Narodno.hr
+T|Nestlé: sad već dvije skupine tvrde da su ga hakirale
+X|Uz skupinu Emperador, koja od Nestléa traži 80 milijuna dolara u bitcoinu ili moneru, i druga hakerska skupina tvrdi da je provalila u sustave tvrtke. Emperador kaže da je uzeo i podatke o oko 987.900 zaposlenika; portal Help Net Security pregledao je uzorak, ali nije mogao potvrditi njegovu vjerodostojnost. Tim Symantec (Broadcom) u istraživanju objavljenom 9. prosinca povezuje Emperador sa skupinom koju prati pod imenom Imperialis.
+I|Help Net Security
 T|Ukratko
-X|Njujorški mirovinski fond NYCERS potvrdio je da je napadnut ransomwareom jedan njegov dobavljač, nakon što je skupina INC Ransom tvrdila da je ukrala podatke članova; fond kaže da njegovi sustavi nisu probijeni. GitHub je Copilot Fusion učinio dostupnim u svim Copilot paketima.
-I|Breach News, agregatori AI vijesti
-K|Mozgalica: Otac i sin zajedno imaju 36 godina. Otac je točno 30 godina stariji od sina. Koliko je godina sinu? (Oprez: prvi odgovor koji padne na pamet obično nije točan.) Rješenje u sutrašnjem izdanju.
+X|Američko sveučilište Baker University pristalo je platiti 50.000 dolara saveznoj državi Kansas zbog načina na koji je reagiralo na napad ransomwareom iz 2024., koji je pogodio više od 34.000 ljudi; ubuduće mora o takvom napadu obavijestiti FBI u roku od 24 sata. Delta Air Lines potvrdila je da zna za kibernetički napad povezan sa skupinom Inception, a putnici su podnijeli dvije skupne tužbe zbog podataka o putovnicama i karticama.
+I|KCTV5, BreachNews
+K|Rješenje jučerašnje mozgalice: sinu su 3 godine, a ocu 33. Zajedno imaju 36, a razlika je točno 30 godina (česti brzi odgovor "6" ne vrijedi, jer bi otac tada imao 30, a razlika bila 24). Preporuka za čitanje: Chris Miller, "Chip War" ("Rat čipova", 2022.). Uz današnje vijesti o Nvidiji i europskom planu da smanji ovisnost o pojedinim dobavljačima sirovina, knjiga pristupačno objašnjava kako su poluvodiči postali jedno od ključnih strateških pitanja svjetske politike i gospodarstva.
