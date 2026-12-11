@@ -1,71 +1,69 @@
-D|2026-12-10
+D|2026-12-11
 N|Jutarnji pregled
-R|Vijesti od 9. prosinca 2026.
-V|Zagreb danas (DHMZ, Grič): od oko 1 °C ujutro do 7 °C. Idućih dana: pet 1/10 °C; sub -1/5 °C; ned -2/5 °C – za vikend osjetno hladnije, najviše dnevne temperature pale bi za oko 5 °C.
-G|2026-12-10T05:12:01Z
-U|Američka središnja banka (Fed) podigla je kamatnu stopu za 0,25 postotnih bodova, na raspon od 4,00 do 4,25 posto.
-U|Dionica Tommyja na prvi dan trgovanja Zagrebačkom burzom ostala je na cijeni iz ponude od 83 eura, uz najveći promet dana.
-U|Penava ostaje pri prijetnji izlaskom DP-a iz koalicije zbog spomen-područja Aleksandri Zec: "Točka."
-U|Američkom Senatu nije uspjelo proceduralno glasanje o financiranju; savezna vlada mogla bi se zatvoriti nakon petka.
-U|Zagreb: tramvaji linije 8 od danas u 14.30 voze novom prugom na Sarajevskoj cesti.
+R|Vijesti od 10. prosinca 2026.
+V|Zagreb danas (DHMZ): od oko 0 °C ujutro do 10 °C, uglavnom suho. Idućih dana: sub -2/6 °C; ned -2/6 °C, moguća slaba oborina; pon oko 1/5 °C – za vikend osjetno hladnije, najviše dnevne temperature pale bi za oko 4 °C, uz jutarnji mraz.
+G|2026-12-11T05:12:27Z
+U|Gadi Eisenkot novi je izraelski premijer: Kneset je njegovu vladu potvrdio s 58 glasova za i 50 protiv, a Netanyahu prelazi u oporbu.
+U|Vlada je osnovala organizacijski odbor za posjet pape Lava XIV. Hrvatskoj, koji predvodi ministar Gordan Grlić Radman.
+U|Zagreb: podignuta je optužnica protiv šefa Čistoće Davora Vića i Zagrebačkog holdinga zbog odrona otpada na Jakuševcu 2023.; Tomašević je naziva politički motiviranom.
+U|Američki Senat prešao je na zakon Zastupničkog doma o financiranju savezne vlade do 19. ožujka; rok za izbjegavanje zatvaranja istječe danas.
+U|Dionica Tommyja drugog je dana trgovanja porasla 4,82 posto, na 87 eura.
 S|Hrvatska
-T|Penava ne odustaje: "Točka"
-X|Predsjednik Domovinskog pokreta Ivan Penava ostao je pri prijetnji da će DP napustiti vladajuću koaliciju ako se omogući uređenje spomen-područja Aleksandri Zec na Adolfovcu na Medvednici. "Stav sam rekao i ne mogu ga jasnije opisati", rekao je, a na pitanje o izlasku iz koalicije odgovorio je samo: "Točka." DP je održao sjednicu predsjedništva stranke, no odluka o izlasku iz koalicije nije objavljena. Premijer Andrej Plenković ranije je rekao da svi koalicijski partneri osim DP-a smatraju da je riječ o tehničkom, a ne političkom pitanju, da DP ima vremena promisliti te da je HDZ spreman na sve opcije. Udruge civilnih stradalnika iz Domovinskog rata poručile su da u Hrvatskoj već postoji spomenik ubijenoj djeci.
-Z|O ishodu ovisi hoće li vladajuća većina ostati u sadašnjem sastavu.
-I|Dnevnik.hr, Telegram, Net.hr, HRT
-T|Zagreb: tramvaj 8 od danas novom prugom na Sarajevskoj cesti
-X|Od danas, četvrtka 10. prosinca, od 14.30 sati tramvaji linije 8 svakodnevno voze novom prugom na Sarajevskoj cesti. Riječ je o produženju linije od oko 1,9 kilometara, koja će povezati Mihaljevac s Hrelićem; to je prvo proširenje tramvajske mreže u Zagrebu nakon dvadesetak godina. Prema ZET-u, s ovim izmjenama počinje voziti i nova noćna linija 35, a otvaraju se i nove autobusne stanice Kaptol – škola i Majke Terezije. Cestovni dio rekonstruirane Sarajevske ceste otvoren je početkom listopada, a cijeli projekt, s obilaznicom i okretištem, trebao bi biti gotov 2028.
-Z|Novi Zagreb dobiva prvo proširenje tramvajske mreže nakon dva desetljeća.
-I|ZET, Croatia Week, Dnevnik.hr
-T|Zagreb: potpisan novi kolektivni ugovor u ZET-u
-X|Nakon pet mjeseci pregovora u ZET-u je 8. prosinca potpisan novi kolektivni ugovor. Sklopljen je na tri godine, a među dogovorenim promjenama je povećanje osnovice plaće za 5,7 posto.
-I|Novi list
+T|Vlada osnovala odbor za doček pape Lava XIV.
+X|Vlada je na sjednici 10. prosinca osnovala organizacijski odbor za pripremu i praćenje posjeta pape Lava XIV. Hrvatskoj. Odbor vodi ministar vanjskih i europskih poslova Gordan Grlić Radman, a članovi su potpredsjednici Vlade, ministri i drugi predstavnici. Za operativnu provedbu odbor može osnovati operativni odbor, a stručne i administrativne poslove obavljat će Ministarstvo vanjskih i europskih poslova. Prema medijima, papa bi u Hrvatsku trebao doći u svibnju 2027. Premijer Plenković posjet je nazvao prilikom za Hrvatsku.
+Z|Papin posjet bit će jedan od najvećih organizacijskih i sigurnosnih pothvata iduće godine.
+I|Net.hr, Bitno.net, Narod.hr, Dnevno.hr
+T|Memorijalni muzej Franje Tuđmana u Nazorovoj 59
+X|Na 27. obljetnicu smrti prvog hrvatskog predsjednika Vlada je donijela zaključak kojim podupire uređenje memorijalnog muzejskog prostora u njegovoj nekadašnjoj kući u Nazorovoj 59 u Zagrebu. Ministar Branko Bačić najavio je početak otkupa dijela kuće. Stručnu pripremu, uspostavu i upravljanje budućim Memorijalnim muzejom preuzima Hrvatski povijesni muzej.
+I|Net.hr, Tportal, Viteški.ba
+T|Zagreb: optužnica protiv šefa Čistoće zbog Jakuševca
+X|Općinsko državno odvjetništvo u Novom Zagrebu podiglo je optužnicu protiv voditelja Čistoće Davora Vića i Zagrebačkog holdinga kao pravne osobe zbog odrona otpada na odlagalištu Jakuševec u prosincu 2023., u kojem su ozlijeđena tri radnika, a jednom je amputirana ruka. Vića terete za teško kazneno djelo protiv opće sigurnosti: prema tužiteljstvu, znao je za ranija odronjavanja, nije uspostavio siguran način rada, a izvođači su ga upozoravali da otpad treba odlagati drugdje. Holding se tereti za kršenje propisa o zaštiti na radu. Gradonačelnik Tomislav Tomašević optužnicu smatra politički motiviranom; kaže da je Vić za nju doznao iz medija, da Holding nije primio nikakve dokumente te da Vić neće podnijeti ostavku.
+Z|Riječ je o jednom od ključnih ljudi gradske komunalne uprave i o sigurnosti radnika na najvećem gradskom odlagalištu.
+I|Tportal, Telegram, Dnevnik.hr, Index.hr
 T|Ukratko
-X|Vlada je na telefonskoj sjednici 7. prosinca donijela uredbe kojima nastavlja regulirati cijene goriva i Saboru uputila amandman na izmjene Zakona o rodiljnim i roditeljskim potporama. Od 15. prosinca do 15. siječnja, dok Sabor ne zasjeda, Vlada prema ranije donesenom zakonu može preuzeti dio njegovih ovlasti.
-I|Vlada RH, Direktno
+X|Postupak mirenja Vlade i sindikata javnih službi završen je potpisivanjem dodatka Temeljnom kolektivnom ugovoru: osnovica plaće raste ukupno 4 posto u 2027. (3 posto od 1. siječnja), a uvodi se i naknada za prehranu od 30 eura od travnja te 50 eura od listopada. U sporu HDZ-a i Domovinskog pokreta oko spomen-područja Aleksandri Zec 10. prosinca nije bilo pomaka; prema Tportalu, DP neće sam izaći iz Vlade, nego čeka idući potez HDZ-a.
+I|Mirovina.hr, HRT, Lider, Tportal
 S|Svijet
-T|SAD pred zatvaranjem savezne vlade
-X|Kongres se utrkuje s vremenom jer privremeno financiranje američke savezne vlade istječe na kraju petka, 11. prosinca. Prijedlog u Senatu u srijedu nije prošao proceduralno glasanje. Zastupnički dom i Senat guraju različite prijedloge: Dom želi jednostavno produljenje financiranja do 19. ožujka, a senatori žele u jedan zakon spojiti i niz drugih neusvojenih stavki. Prema Congress.govu, do 7. prosinca nije donesen nijedan od 12 redovnih proračunskih zakona za fiskalnu 2027. Pregovore otežava i spor oko financiranja obrane, a predsjednik Trump poručio je da će prekinuti potporu Ukrajini ako se vlada zatvori. Bilo bi to četvrto zatvaranje vlade od 2025.
-Z|Trump je ishod izravno vezao uz pomoć Ukrajini i američke vojnike u Europi.
-I|CNBC, Washington Post, CSMonitor
-T|Ukrajina, SAD i Europljani o nastavku mirovnih pregovora
-X|Nakon tjednog virtualnog sastanka šef ukrajinskog izaslanstva Rustem Umerov rekao je da su strane usuglasile stajališta o daljnjem tijeku pregovora; razgovaralo se i o sigurnosnim jamstvima te poslijeratnom "planu prosperiteta za Ukrajinu". Američki izaslanik Jared Kushner potvrdio je to, ali upozorio da mirovne napore i dalje čekaju veliki izazovi. Kushner i Steve Witkoff razgovarali su s Putinovim savjetnikom Jurijem Ušakovom o završnim detaljima velike razmjene zarobljenika. Ukrajina želi europske saveznike za pregovaračkim stolom, a Rusija se tome protivi. Prema ukrajinskom ratnom zrakoplovstvu, Rusija je preko noći ispalila 162 drona i balistički projektil.
-I|Reuters, Al Jazeera, Spokesman-Review
-T|Huti pogodili neboder u Rijadu, SAD proširio sankcije Iranu
-X|Projektil jemenskih Huta pogodio je neboder Kingdom Centre u Rijadu i ozlijedio 13 ljudi, prema saudijskoj civilnoj zaštiti sedam Saudijaca i šest stranaca. Napad je uslijedio nekoliko sati nakon što je glasnogovornik Huta pozvao na evakuaciju, a saudijska protuzračna obrana prema izvješćima je istog dana uništila dvije krstareće rakete. Američko ministarstvo financija sankcioniralo je 11 osoba, dva tankera i 22 tvrtke, među njima u Singapuru i Hong Kongu, a ministar Scott Bessent rekao je da američke snage prate trgovačke brodove kroz Hormuški tjesnac. Barel nafte Brent stajao je 8. prosinca oko 90,75 dolara.
-Z|Sukob oko Hormuškog tjesnaca izravno utječe na cijene nafte i goriva.
-I|CNBC, Al Jazeera
-T|EU želi smanjiti ovisnost o jednom dobavljaču sirovina
-X|Europska komisija predstavila je paket mjera za ekonomsku sigurnost, prema kojem nijedan dobavljač izvan EU-a ne bi smio pokrivati više od 65 posto potreba Unije za bilo kojom strateškom sirovinom. Komisija bi dobila i šire ovlasti za uvođenje trgovinskih ograničenja bez prethodnog odobrenja Europskog parlamenta i država članica. Dužnosnici nisu imenovali nijednu zemlju, ali mediji paket povezuju s Kinom. Komisija je istog dana predložila i zabranu kaveza za perad i masovnog ubijanja jednodnevnih pilića.
-I|Washington Times, Tempo
-T|Ukratko
-X|Izraelski Kneset mora najkasnije do ponedjeljka 14. prosinca glasati o vladi Gadija Eisenkota; ultraortodoksni Ujedinjeni judaizam Tore najavljuje glas protiv ako ne postigne koalicijski dogovor. Njemački kancelar Merz nazvao je izbor Ulricha Siegmunda (AfD) za premijera Saske-Anhalta "dubokom prekretnicom" za Njemačku. TikTok je prva društvena mreža kažnjena zbog navodnih prekršaja australske zabrane društvenih mreža za mlađe od 16 godina. Svjetska zdravstvena organizacija upozorava da bi nove borbe na istoku DR Konga mogle poništiti napredak u suzbijanju ebole.
-I|Times of Israel, JNS, Euronews, Havana Times
+T|Eisenkot novi izraelski premijer, Netanyahu u oporbi
+X|Izraelski Kneset 10. prosinca izglasao je povjerenje vladi Gadija Eisenkota s 58 glasova za i 50 protiv, a Eisenkot i ministri odmah su prisegnuli. Bivši načelnik glavnog stožera tako postaje 15. premijer Izraela i smjenjuje Benjamina Netanyahua, koji je premijer bio 19 od posljednjih 30 godina i sada postaje vođa oporbe. Riječ je o manjinskoj vladi: prema AP-u, Eisenkot je pobijedio uz potporu arapskih zastupnika izvan koalicije i ultraortodoksnih zastupnika koji su prije podržavali Netanyahua, a prema Al Jazeeri stranka Ra'am glasala je za, dok je 11 zastupnika Zajedničke liste bilo suzdržano. Predsjednik Trump nazvao je Eisenkota i čestitao mu.
+Z|Završava dugo Netanyahuovo razdoblje, ali nova vlada ovisi o glasovima izvan vlastite koalicije.
+I|Al Jazeera, PBS/AP, NPR, Haaretz, UPI
+T|SAD: Senat prešao na prijedlog Doma kako bi izbjegao zatvaranje vlade
+X|Nakon što je senatski prijedlog financiranja u srijedu pao na proceduralnom glasanju (45:50), čelnik senatske većine John Thune uzeo je u razmatranje zakon koji je Zastupnički dom već izglasao s 344 glasa za i 74 protiv. Njime bi se savezna vlada financirala do 19. ožujka. Demokrati u Senatu pokazali su spremnost da ga podrže. Financiranje istječe danas, u petak 11. prosinca; proceduralno glasanje moglo bi biti danas, a konačno glasanje moglo bi se, bez jednoglasnog pristanka na ubrzanje, odužiti u vikend.
+Z|Ako zakon prođe, izbjeglo bi se četvrto zatvaranje američke vlade od 2025.
+I|Roll Call, Washington Post, CNN
+T|Ukrajina: dogovoreni stavovi, ali Rubio ne očekuje brz kraj rata
+X|Ukrajina, SAD i europski partneri usuglasili su stavove za iduću fazu mirovnih pregovora, a timovi idućih dana u Bruxellesu rade na dva skupa dokumenata: sigurnosnim jamstvima za Ukrajinu i planu obnove gospodarstva nakon rata. Američki državni tajnik Marco Rubio poručio je da vlade trebaju računati s nastavkom borbi i da SAD nema viška presretača koje bi ove zime dao za zaštitu ukrajinske energetske mreže. Kremlj se nada novoj rundi razgovora do kraja 2026. ili početkom 2027. Sastanak koalicije za protubalističku obranu Ukrajine zakazan je za 16. prosinca u Parizu.
+I|Al Jazeera, IntelliNews
+T|EU odgodio dogovor o dugoročnom proračunu
+X|Predsjednik Europskog vijeća António Costa odgodio je raspravu o idućem višegodišnjem proračunu EU-a s prosinačkog summita na novi sastanak u drugoj polovici siječnja 2027., s ciljem postizanja konačnog dogovora. Odluka je uslijedila nakon pisma vršitelja dužnosti španjolskog premijera da se trenutačno ne može obvezati na dogovor. Sastanak čelnika EU-a u Bruxellesu stoga je skraćen na 16. prosinca, kada je predviđena i večera s indijskim premijerom Narendrom Modijem, a donijet će se i odluke o imenovanjima u Europskoj središnjoj banci.
+Z|O dugoročnom proračunu EU-a ovisi koliko će europskog novca Hrvatska dobiti iduće desetljeće.
+I|Vijeće EU (Consilium)
 S|Ekonomija i financije
-T|Fed podigao kamate na 4,00–4,25 posto
-X|Američka središnja banka podigla je referentnu kamatnu stopu za četvrt postotnog boda, na raspon od 4,00 do 4,25 posto, što je drugo povećanje ove godine i drugo u tri sastanka. U priopćenju stoji da inflacija ostaje povišena, a gospodarska aktivnost raste snažnim tempom; povećanje bi trebalo pomoći da se inflacija vrati na ciljanih 2 posto. Projekcije dužnosnika upućuju na daljnja povećanja 2027. Predsjednik Trump kritizirao je odluku, a predsjednik Feda Kevin Warsh rekao je da nije primio e-poruku iz Bijele kuće kojom se navodno tražilo smanjenje kamata.
-Z|Više američke kamate utječu na tečaj dolara, svjetska tržišta i cijenu zaduživanja i u Europi.
-I|Federal Reserve, Yahoo Finance, Advisor Perspectives
-T|Tommy na burzi ostao na 83 eura
-X|Dionica trgovačkog lanca Tommy na prvi je dan trgovanja Zagrebačkom burzom ostala na cijeni iz javne ponude od 83 eura, uz gotovo 960 tisuća eura prometa, najviše od svih dionica toga dana. Bloomberg Adria piše da su ulagači bili oprezni jer je cijena u ponudi određena na dnu raspona (83 do 93 eura). U ponudi je prodano svih 2,15 milijuna dionica, a prikupljeno je oko 178,5 milijuna eura. CROBEX je porastao 0,4 posto, a CROBEX10 0,6 posto.
-Z|Riječ je o najvećoj privatnoj javnoj ponudi dionica u Hrvatskoj.
-I|Tportal, Bloomberg Adria, Financije.hr, Glas Istre
-T|Nvidia predala zakašnjelo izvješće; istražuju je tri američke institucije
-X|Nvidia je 9. prosinca, u produljenom roku, predala tromjesečno izvješće (10-Q) američkoj komisiji za vrijednosne papire. Prema CNBC-u, u izvješću navodi da SEC, Ministarstvo pravosuđa i Ministarstvo trgovine istražuju pitanja povezana sa singapurskom tvrtkom Megaspeed i drugima. Uprava je istragu o odnosu direktora Jensena Huanga s bivšim čelnikom Megaspeeda pokrenula 8. studenoga. Nvidia tvrdi da utvrđene slabosti internih kontrola nisu dovele do pogrešaka u prijašnjim financijskim izvješćima i da je počela s popravcima. Tvrtka nije zakasnila s tromjesečnim izvješćem od rujna 2006., a dionica je prema CNBC-u pala 44 posto od rekorda u listopadu.
-I|CNBC, Stock Analysis, Yahoo Finance
+T|Tommy drugi dan na burzi porastao gotovo 5 posto
+X|Dionica Tommyja drugog je dana trgovanja porasla 4,82 posto, na 87 eura, i bila najveći dobitnik dana; prvog je dana ostala na cijeni iz javne ponude od 83 eura. CROBEX je bio gotovo nepromijenjen (+0,01 posto, 4.495,73 boda), a CROBEX10 je pao 0,03 posto. Promet dionicama iznosio je 1,7 milijuna eura, manje nego dan prije. Najveći gubitnik bila je dionica Zagrebačke burze (-2,48 posto, 23,60 eura).
+I|Tportal, Hrportfolio
+T|ECB idući tjedan: očekuje se rast kamata na 2,75 posto
+X|Europska središnja banka 17. prosinca održava posljednji sastanak o kamatama ove godine. Svih 71 ekonomist u Reutersovoj anketi iz studenoga očekuje povećanje depozitne stope za 0,25 postotnih bodova, s 2,50 na 2,75 posto, a tržišta prema dostupnim procjenama to gotovo u potpunosti uračunavaju. Ekonomisti se razilaze oko toga hoće li uslijediti nova povećanja 2027. Inflacija u eurozoni bila je u studenome 3,7 posto prema prvoj procjeni, a ECB će predstaviti i nove projekcije, prvi put s procjenom za 2028.
+Z|Odluka ECB-a izravno utječe na kamate na kredite, osobito stambene s promjenjivom kamatom, i na štednju u Hrvatskoj.
+I|Morningstar, Admiral Markets, General Assets
+T|Nafta oko 90 dolara zbog Hormuškog tjesnaca
+X|Barel nafte Brent kretao se 10. prosinca oko 90 do 91 dolar. Cijenu drže novi napadi i sigurnosne prijetnje oko Hormuškog tjesnaca, kroz koji su, prema podacima MMF-ova PortWatcha, 6. prosinca prošla samo dva broda, naspram oko 85 dnevno prije krize. Rast koče veće zalihe u SAD-u i očekivanja viška nafte na tržištu. Američki ministar financija Scott Bessent rekao je da američki pritisak produbljuje gospodarske teškoće Irana i ograničava njegov izvoz nafte.
+Z|Cijena nafte izravno utječe na cijene goriva, koje Vlada ograničava uredbama.
+I|Trading Economics, Straits.live, Piq Markets
 S|Tehnologija i AI
-T|Googleov Gemini agent za tvrtke koristit će i Claude i OpenAI
-X|Google je proširio svoj Gemini agent za poslovne korisnike Workspacea, a tvrtke će u njemu moći birati i modele konkurenata, a ne samo Googleove. Prema VentureBeatu, administratori od 9. prosinca mogu uključiti Anthropicove modele Claude Opus 5.5 i Sonnet 5.5, a OpenAI-jevi modeli dolaze kao probna verzija idući tjedan. Google uvodi i specijalizirane agente nazvane Minis te nudi plaćanje po potrošnji ili pretplatu s određenom količinom korištenja AI-ja.
-Z|Rijedak je primjer da jedna velika AI tvrtka u vlastiti proizvod uključuje modele izravnih konkurenata.
-I|Axios, VentureBeat
-T|Proizvođači od sada odgovaraju i za neispravan softver
-X|Od 9. prosinca u EU-u, pa tako i u Hrvatskoj, vrijede nova pravila o odgovornosti za neispravne proizvode, prema kojima proizvođači mogu odgovarati za štetu i zbog neispravnog softvera. To proizlazi iz nove europske direktive o odgovornosti za proizvode, kojoj je to bio rok za primjenu u državama članicama.
-Z|Kupci lakše mogu tražiti naknadu štete kada je uzrok greška u softveru, a ne samo u fizičkom proizvodu.
-I|Narodno.hr
-T|Nestlé: sad već dvije skupine tvrde da su ga hakirale
-X|Uz skupinu Emperador, koja od Nestléa traži 80 milijuna dolara u bitcoinu ili moneru, i druga hakerska skupina tvrdi da je provalila u sustave tvrtke. Emperador kaže da je uzeo i podatke o oko 987.900 zaposlenika; portal Help Net Security pregledao je uzorak, ali nije mogao potvrditi njegovu vjerodostojnost. Tim Symantec (Broadcom) u istraživanju objavljenom 9. prosinca povezuje Emperador sa skupinom koju prati pod imenom Imperialis.
-I|Help Net Security
+T|New York Times tuži SpaceX-ovu AI tvrtku zbog Groka
+X|New York Times podnio je tužbu protiv SpaceX Super Intelligence, SpaceX-ove podružnice koja razvija chatbot Grok i koja se prije zvala xAI. Tvrdi da je Grok bez licence treniran na člancima Timesa te da na zahtjev korisnika dohvaća i prepisuje tekstove iza naplatnog zida, uključujući The Athletic i Wirecutter. Times traži odštetu u milijardama dolara, zabranu i uništenje svih modela i skupova podataka napravljenih na njegovim tekstovima. SpaceX se još nije očitovao. Times vodi slične sporove protiv OpenAI-ja, Microsofta i Perplexityja.
+Z|Ishod ovakvih tužbi odlučit će smiju li se AI modeli trenirati na novinarskim tekstovima bez dozvole.
+I|TheWrap, Tech Times, Yahoo Finance
+T|ChatGPT će upozoravati, prekidati razgovore i pauzirati račune
+X|OpenAI uvodi nove mjere za razgovore u kojima korisnik pokazuje uporno i zabrinjavajuće zanimanje za nasilje: ChatGPT najprije upozorava, zatim može prekinuti razgovor, a ponovljeni slučajevi vode do odjave i 24-satne suspenzije računa; posebna provjera i dalje može završiti trajnim zatvaranjem. Samo spominjanje nasilja nije dovoljno za prekid. Roditelji s povezanim računima mogu dobiti obavijest ako je razgovor tinejdžera prekinut zbog ozbiljne zabrinutosti. Mjere su razvijene sa specijaliziranom tvrtkom Moonshot i uvode se postupno; OpenAI priznaje da tehnologija ne može pouzdano predvidjeti tko će počiniti nasilje.
+I|CNBC, Quartz, Unite.AI
+T|Britanski regulator istražuje Metu zbog AI asistenata na WhatsAppu
+X|Britanska agencija za tržišno natjecanje (CMA) 9. prosinca pokrenula je istragu o mogućoj zlouporabi vladajućeg položaja Mete, jer bi ona mogla priječiti tuđim AI asistentima i agentima da preko WhatsAppa komuniciraju s korisnicima, dok vlastitom chatbotu Muse, uvedenom u Britaniji 23. studenoga, daje istaknuto mjesto. CMA razmatra privremene mjere kojima bi Meta morala vratiti ranije uvjete za konkurente dok istraga traje. Meta tvrdi da nema razloga za intervenciju. Europska komisija slične je privremene mjere Meti naložila u lipnju 2026.
+Z|Pitanje je hoće li najveće aplikacije za poruke biti otvorene i za AI asistente drugih tvrtki.
+I|GOV.UK (CMA), Euronews, The Next Web
 T|Ukratko
-X|Američko sveučilište Baker University pristalo je platiti 50.000 dolara saveznoj državi Kansas zbog načina na koji je reagiralo na napad ransomwareom iz 2024., koji je pogodio više od 34.000 ljudi; ubuduće mora o takvom napadu obavijestiti FBI u roku od 24 sata. Delta Air Lines potvrdila je da zna za kibernetički napad povezan sa skupinom Inception, a putnici su podnijeli dvije skupne tužbe zbog podataka o putovnicama i karticama.
-I|KCTV5, BreachNews
-K|Rješenje jučerašnje mozgalice: sinu su 3 godine, a ocu 33. Zajedno imaju 36, a razlika je točno 30 godina (česti brzi odgovor "6" ne vrijedi, jer bi otac tada imao 30, a razlika bila 24). Preporuka za čitanje: Chris Miller, "Chip War" ("Rat čipova", 2022.). Uz današnje vijesti o Nvidiji i europskom planu da smanji ovisnost o pojedinim dobavljačima sirovina, knjiga pristupačno objašnjava kako su poluvodiči postali jedno od ključnih strateških pitanja svjetske politike i gospodarstva.
+X|Prema izvješću tvrtke HeroDevs, gotovo tri četvrtine ranjivosti otkrivenih ove godine u osam popularnih open source okvira pogađa i starije verzije koje više ne dobivaju sigurnosne zakrpe; 287 paketa s najmanje 1.000 zvjezdica na GitHubu ima poznatu ranjivost bez ispravljene verzije. Proizvođač baterija LG Energy Solution nakon kibernetičkog napada otkrivenog 6. prosinca postupno je ponovno pokrenuo tvornice, do 8. prosinca njih 13 od 15. NASA je objavila prvih sedam snimki svemirskog teleskopa Nancy Grace Roman, među njima mozaik središta Mliječne staze s oko 300 milijuna zvijezda.
+I|SiliconANGLE, The Record, Astronomy, NPR
+K|Pojam dana – manjinska vlada: vlada čije stranke zajedno nemaju većinu zastupnika u parlamentu, pa za izglasavanje povjerenja, proračuna i zakona ovise o glasovima ili suzdržanosti stranaka izvan koalicije. Takva je nova izraelska vlada Gadija Eisenkota, koja je prošla zahvaljujući potpori i suzdržanosti zastupnika koji u njoj ne sjede. Manjinske vlade česte su u skandinavskim zemljama, gdje rade na temelju stalnih sporazuma s potpornim strankama. Njihova je slabost što svaki važan zakon zahtijeva novo pregovaranje, a rizik je da padnu čim potporne stranke povuku podršku.

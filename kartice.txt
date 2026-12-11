@@ -1,4 +1,4 @@
-D|2026-12-10
+D|2026-12-11
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -483,3 +483,47 @@ C|2026-12-10-10
 K|vijesti
 P|Što se 10. prosinca 2026. promijenilo za zagrebački tramvaj 8?
 O|Linija 8 od 10. prosinca 2026. vozi novom prugom na Sarajevskoj cesti (oko 1,9 km), a produženjem će povezati Mihaljevac s Hrelićem.
+C|2026-12-11-01
+K|jezik
+P|diecisiete [djesisjete]
+O|sedamnaest (diez + siete)
+E|El autobús diecisiete va al centro. – Autobus sedamnaest ide u centar.
+C|2026-12-11-02
+K|jezik
+P|dieciocho [djesiočo]
+O|osamnaest (diez + ocho)
+E|Tengo dieciocho años. – Imam osamnaest godina.
+C|2026-12-11-03
+K|jezik
+P|diecinueve [djesinuebe]
+O|devetnaest (diez + nueve)
+E|Vivo en el número diecinueve. – Živim na broju devetnaest.
+C|2026-12-11-04
+K|jezik
+P|Kako se na španjolskom kaže "dvanaest"?
+O|doce [dose]
+E|Es la una y doce. – Jedan je sat i dvanaest minuta.
+C|2026-12-11-05
+K|ai
+P|Što je naplatni zid (paywall)?
+O|Ograničenje na web-stranici koje sadržaj (npr. novinske članke) prikazuje samo pretplatnicima; ostali vide tek naslov ili početak teksta.
+C|2026-12-11-06
+K|ai
+P|Što je kraj podrške (end of life, EOL) za softver?
+O|Trenutak nakon kojeg proizvođač više ne izdaje ispravke ni sigurnosne zakrpe za neku verziju, pa nove ranjivosti u njoj ostaju otvorene.
+C|2026-12-11-07
+K|znanje
+P|Koliko sjedišta ima izraelski parlament Kneset?
+O|120; za većinu u Knesetu potreban je 61 zastupnik.
+C|2026-12-11-08
+K|znanje
+P|Što je višegodišnji financijski okvir (VFO) EU-a?
+O|Dugoročni proračun EU-a, obično za sedam godina, kojim se određuju gornje granice potrošnje po područjima; države ga moraju jednoglasno usvojiti.
+C|2026-12-11-09
+K|vijesti
+P|Tko je 10. prosinca 2026. postao izraelski premijer?
+O|Gadi Eisenkot, bivši načelnik glavnog stožera; Kneset je potvrdio njegovu manjinsku vladu s 58 glasova za i 50 protiv i smijenio Netanyahua.
+C|2026-12-11-10
+K|vijesti
+P|Gdje će biti Memorijalni muzej Franje Tuđmana i tko će njime upravljati?
+O|U njegovoj nekadašnjoj kući u Nazorovoj 59 u Zagrebu; upravljat će njime Hrvatski povijesni muzej (zaključak Vlade od 10. prosinca 2026.).

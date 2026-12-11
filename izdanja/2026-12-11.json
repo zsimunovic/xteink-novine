@@ -1,0 +1,122 @@
+{
+  "datum": "2026-12-11",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 10. prosinca 2026.",
+  "vrijeme": "Zagreb danas (DHMZ): od oko 0 °C ujutro do 10 °C, uglavnom suho. Idućih dana: sub -2/6 °C; ned -2/6 °C, moguća slaba oborina; pon oko 1/5 °C – za vikend osjetno hladnije, najviše dnevne temperature pale bi za oko 4 °C, uz jutarnji mraz.",
+  "ukratko": [
+    "Gadi Eisenkot novi je izraelski premijer: Kneset je njegovu vladu potvrdio s 58 glasova za i 50 protiv, a Netanyahu prelazi u oporbu.",
+    "Vlada je osnovala organizacijski odbor za posjet pape Lava XIV. Hrvatskoj, koji predvodi ministar Gordan Grlić Radman.",
+    "Zagreb: podignuta je optužnica protiv šefa Čistoće Davora Vića i Zagrebačkog holdinga zbog odrona otpada na Jakuševcu 2023.; Tomašević je naziva politički motiviranom.",
+    "Američki Senat prešao je na zakon Zastupničkog doma o financiranju savezne vlade do 19. ožujka; rok za izbjegavanje zatvaranja istječe danas.",
+    "Dionica Tommyja drugog je dana trgovanja porasla 4,82 posto, na 87 eura."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "Vlada osnovala odbor za doček pape Lava XIV.",
+          "tekst": "Vlada je na sjednici 10. prosinca osnovala organizacijski odbor za pripremu i praćenje posjeta pape Lava XIV. Hrvatskoj. Odbor vodi ministar vanjskih i europskih poslova Gordan Grlić Radman, a članovi su potpredsjednici Vlade, ministri i drugi predstavnici. Za operativnu provedbu odbor može osnovati operativni odbor, a stručne i administrativne poslove obavljat će Ministarstvo vanjskih i europskih poslova. Prema medijima, papa bi u Hrvatsku trebao doći u svibnju 2027. Premijer Plenković posjet je nazvao prilikom za Hrvatsku.",
+          "zasto": "Papin posjet bit će jedan od najvećih organizacijskih i sigurnosnih pothvata iduće godine.",
+          "izvor": "Net.hr, Bitno.net, Narod.hr, Dnevno.hr"
+        },
+        {
+          "naslov": "Memorijalni muzej Franje Tuđmana u Nazorovoj 59",
+          "tekst": "Na 27. obljetnicu smrti prvog hrvatskog predsjednika Vlada je donijela zaključak kojim podupire uređenje memorijalnog muzejskog prostora u njegovoj nekadašnjoj kući u Nazorovoj 59 u Zagrebu. Ministar Branko Bačić najavio je početak otkupa dijela kuće. Stručnu pripremu, uspostavu i upravljanje budućim Memorijalnim muzejom preuzima Hrvatski povijesni muzej.",
+          "izvor": "Net.hr, Tportal, Viteški.ba"
+        },
+        {
+          "naslov": "Zagreb: optužnica protiv šefa Čistoće zbog Jakuševca",
+          "tekst": "Općinsko državno odvjetništvo u Novom Zagrebu podiglo je optužnicu protiv voditelja Čistoće Davora Vića i Zagrebačkog holdinga kao pravne osobe zbog odrona otpada na odlagalištu Jakuševec u prosincu 2023., u kojem su ozlijeđena tri radnika, a jednom je amputirana ruka. Vića terete za teško kazneno djelo protiv opće sigurnosti: prema tužiteljstvu, znao je za ranija odronjavanja, nije uspostavio siguran način rada, a izvođači su ga upozoravali da otpad treba odlagati drugdje. Holding se tereti za kršenje propisa o zaštiti na radu. Gradonačelnik Tomislav Tomašević optužnicu smatra politički motiviranom; kaže da je Vić za nju doznao iz medija, da Holding nije primio nikakve dokumente te da Vić neće podnijeti ostavku.",
+          "zasto": "Riječ je o jednom od ključnih ljudi gradske komunalne uprave i o sigurnosti radnika na najvećem gradskom odlagalištu.",
+          "izvor": "Tportal, Telegram, Dnevnik.hr, Index.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Postupak mirenja Vlade i sindikata javnih službi završen je potpisivanjem dodatka Temeljnom kolektivnom ugovoru: osnovica plaće raste ukupno 4 posto u 2027. (3 posto od 1. siječnja), a uvodi se i naknada za prehranu od 30 eura od travnja te 50 eura od listopada. U sporu HDZ-a i Domovinskog pokreta oko spomen-područja Aleksandri Zec 10. prosinca nije bilo pomaka; prema Tportalu, DP neće sam izaći iz Vlade, nego čeka idući potez HDZ-a.",
+          "izvor": "Mirovina.hr, HRT, Lider, Tportal"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "Eisenkot novi izraelski premijer, Netanyahu u oporbi",
+          "tekst": "Izraelski Kneset 10. prosinca izglasao je povjerenje vladi Gadija Eisenkota s 58 glasova za i 50 protiv, a Eisenkot i ministri odmah su prisegnuli. Bivši načelnik glavnog stožera tako postaje 15. premijer Izraela i smjenjuje Benjamina Netanyahua, koji je premijer bio 19 od posljednjih 30 godina i sada postaje vođa oporbe. Riječ je o manjinskoj vladi: prema AP-u, Eisenkot je pobijedio uz potporu arapskih zastupnika izvan koalicije i ultraortodoksnih zastupnika koji su prije podržavali Netanyahua, a prema Al Jazeeri stranka Ra'am glasala je za, dok je 11 zastupnika Zajedničke liste bilo suzdržano. Predsjednik Trump nazvao je Eisenkota i čestitao mu.",
+          "zasto": "Završava dugo Netanyahuovo razdoblje, ali nova vlada ovisi o glasovima izvan vlastite koalicije.",
+          "izvor": "Al Jazeera, PBS/AP, NPR, Haaretz, UPI"
+        },
+        {
+          "naslov": "SAD: Senat prešao na prijedlog Doma kako bi izbjegao zatvaranje vlade",
+          "tekst": "Nakon što je senatski prijedlog financiranja u srijedu pao na proceduralnom glasanju (45:50), čelnik senatske većine John Thune uzeo je u razmatranje zakon koji je Zastupnički dom već izglasao s 344 glasa za i 74 protiv. Njime bi se savezna vlada financirala do 19. ožujka. Demokrati u Senatu pokazali su spremnost da ga podrže. Financiranje istječe danas, u petak 11. prosinca; proceduralno glasanje moglo bi biti danas, a konačno glasanje moglo bi se, bez jednoglasnog pristanka na ubrzanje, odužiti u vikend.",
+          "zasto": "Ako zakon prođe, izbjeglo bi se četvrto zatvaranje američke vlade od 2025.",
+          "izvor": "Roll Call, Washington Post, CNN"
+        },
+        {
+          "naslov": "Ukrajina: dogovoreni stavovi, ali Rubio ne očekuje brz kraj rata",
+          "tekst": "Ukrajina, SAD i europski partneri usuglasili su stavove za iduću fazu mirovnih pregovora, a timovi idućih dana u Bruxellesu rade na dva skupa dokumenata: sigurnosnim jamstvima za Ukrajinu i planu obnove gospodarstva nakon rata. Američki državni tajnik Marco Rubio poručio je da vlade trebaju računati s nastavkom borbi i da SAD nema viška presretača koje bi ove zime dao za zaštitu ukrajinske energetske mreže. Kremlj se nada novoj rundi razgovora do kraja 2026. ili početkom 2027. Sastanak koalicije za protubalističku obranu Ukrajine zakazan je za 16. prosinca u Parizu.",
+          "izvor": "Al Jazeera, IntelliNews"
+        },
+        {
+          "naslov": "EU odgodio dogovor o dugoročnom proračunu",
+          "tekst": "Predsjednik Europskog vijeća António Costa odgodio je raspravu o idućem višegodišnjem proračunu EU-a s prosinačkog summita na novi sastanak u drugoj polovici siječnja 2027., s ciljem postizanja konačnog dogovora. Odluka je uslijedila nakon pisma vršitelja dužnosti španjolskog premijera da se trenutačno ne može obvezati na dogovor. Sastanak čelnika EU-a u Bruxellesu stoga je skraćen na 16. prosinca, kada je predviđena i večera s indijskim premijerom Narendrom Modijem, a donijet će se i odluke o imenovanjima u Europskoj središnjoj banci.",
+          "zasto": "O dugoročnom proračunu EU-a ovisi koliko će europskog novca Hrvatska dobiti iduće desetljeće.",
+          "izvor": "Vijeće EU (Consilium)"
+        }
+      ]
+    },
+    {
+      "naziv": "Ekonomija i financije",
+      "clanci": [
+        {
+          "naslov": "Tommy drugi dan na burzi porastao gotovo 5 posto",
+          "tekst": "Dionica Tommyja drugog je dana trgovanja porasla 4,82 posto, na 87 eura, i bila najveći dobitnik dana; prvog je dana ostala na cijeni iz javne ponude od 83 eura. CROBEX je bio gotovo nepromijenjen (+0,01 posto, 4.495,73 boda), a CROBEX10 je pao 0,03 posto. Promet dionicama iznosio je 1,7 milijuna eura, manje nego dan prije. Najveći gubitnik bila je dionica Zagrebačke burze (-2,48 posto, 23,60 eura).",
+          "izvor": "Tportal, Hrportfolio"
+        },
+        {
+          "naslov": "ECB idući tjedan: očekuje se rast kamata na 2,75 posto",
+          "tekst": "Europska središnja banka 17. prosinca održava posljednji sastanak o kamatama ove godine. Svih 71 ekonomist u Reutersovoj anketi iz studenoga očekuje povećanje depozitne stope za 0,25 postotnih bodova, s 2,50 na 2,75 posto, a tržišta prema dostupnim procjenama to gotovo u potpunosti uračunavaju. Ekonomisti se razilaze oko toga hoće li uslijediti nova povećanja 2027. Inflacija u eurozoni bila je u studenome 3,7 posto prema prvoj procjeni, a ECB će predstaviti i nove projekcije, prvi put s procjenom za 2028.",
+          "zasto": "Odluka ECB-a izravno utječe na kamate na kredite, osobito stambene s promjenjivom kamatom, i na štednju u Hrvatskoj.",
+          "izvor": "Morningstar, Admiral Markets, General Assets"
+        },
+        {
+          "naslov": "Nafta oko 90 dolara zbog Hormuškog tjesnaca",
+          "tekst": "Barel nafte Brent kretao se 10. prosinca oko 90 do 91 dolar. Cijenu drže novi napadi i sigurnosne prijetnje oko Hormuškog tjesnaca, kroz koji su, prema podacima MMF-ova PortWatcha, 6. prosinca prošla samo dva broda, naspram oko 85 dnevno prije krize. Rast koče veće zalihe u SAD-u i očekivanja viška nafte na tržištu. Američki ministar financija Scott Bessent rekao je da američki pritisak produbljuje gospodarske teškoće Irana i ograničava njegov izvoz nafte.",
+          "zasto": "Cijena nafte izravno utječe na cijene goriva, koje Vlada ograničava uredbama.",
+          "izvor": "Trading Economics, Straits.live, Piq Markets"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "New York Times tuži SpaceX-ovu AI tvrtku zbog Groka",
+          "tekst": "New York Times podnio je tužbu protiv SpaceX Super Intelligence, SpaceX-ove podružnice koja razvija chatbot Grok i koja se prije zvala xAI. Tvrdi da je Grok bez licence treniran na člancima Timesa te da na zahtjev korisnika dohvaća i prepisuje tekstove iza naplatnog zida, uključujući The Athletic i Wirecutter. Times traži odštetu u milijardama dolara, zabranu i uništenje svih modela i skupova podataka napravljenih na njegovim tekstovima. SpaceX se još nije očitovao. Times vodi slične sporove protiv OpenAI-ja, Microsofta i Perplexityja.",
+          "zasto": "Ishod ovakvih tužbi odlučit će smiju li se AI modeli trenirati na novinarskim tekstovima bez dozvole.",
+          "izvor": "TheWrap, Tech Times, Yahoo Finance"
+        },
+        {
+          "naslov": "ChatGPT će upozoravati, prekidati razgovore i pauzirati račune",
+          "tekst": "OpenAI uvodi nove mjere za razgovore u kojima korisnik pokazuje uporno i zabrinjavajuće zanimanje za nasilje: ChatGPT najprije upozorava, zatim može prekinuti razgovor, a ponovljeni slučajevi vode do odjave i 24-satne suspenzije računa; posebna provjera i dalje može završiti trajnim zatvaranjem. Samo spominjanje nasilja nije dovoljno za prekid. Roditelji s povezanim računima mogu dobiti obavijest ako je razgovor tinejdžera prekinut zbog ozbiljne zabrinutosti. Mjere su razvijene sa specijaliziranom tvrtkom Moonshot i uvode se postupno; OpenAI priznaje da tehnologija ne može pouzdano predvidjeti tko će počiniti nasilje.",
+          "izvor": "CNBC, Quartz, Unite.AI"
+        },
+        {
+          "naslov": "Britanski regulator istražuje Metu zbog AI asistenata na WhatsAppu",
+          "tekst": "Britanska agencija za tržišno natjecanje (CMA) 9. prosinca pokrenula je istragu o mogućoj zlouporabi vladajućeg položaja Mete, jer bi ona mogla priječiti tuđim AI asistentima i agentima da preko WhatsAppa komuniciraju s korisnicima, dok vlastitom chatbotu Muse, uvedenom u Britaniji 23. studenoga, daje istaknuto mjesto. CMA razmatra privremene mjere kojima bi Meta morala vratiti ranije uvjete za konkurente dok istraga traje. Meta tvrdi da nema razloga za intervenciju. Europska komisija slične je privremene mjere Meti naložila u lipnju 2026.",
+          "zasto": "Pitanje je hoće li najveće aplikacije za poruke biti otvorene i za AI asistente drugih tvrtki.",
+          "izvor": "GOV.UK (CMA), Euronews, The Next Web"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Prema izvješću tvrtke HeroDevs, gotovo tri četvrtine ranjivosti otkrivenih ove godine u osam popularnih open source okvira pogađa i starije verzije koje više ne dobivaju sigurnosne zakrpe; 287 paketa s najmanje 1.000 zvjezdica na GitHubu ima poznatu ranjivost bez ispravljene verzije. Proizvođač baterija LG Energy Solution nakon kibernetičkog napada otkrivenog 6. prosinca postupno je ponovno pokrenuo tvornice, do 8. prosinca njih 13 od 15. NASA je objavila prvih sedam snimki svemirskog teleskopa Nancy Grace Roman, među njima mozaik središta Mliječne staze s oko 300 milijuna zvijezda.",
+          "izvor": "SiliconANGLE, The Record, Astronomy, NPR"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Pojam dana – manjinska vlada: vlada čije stranke zajedno nemaju većinu zastupnika u parlamentu, pa za izglasavanje povjerenja, proračuna i zakona ovise o glasovima ili suzdržanosti stranaka izvan koalicije. Takva je nova izraelska vlada Gadija Eisenkota, koja je prošla zahvaljujući potpori i suzdržanosti zastupnika koji u njoj ne sjede. Manjinske vlade česte su u skandinavskim zemljama, gdje rade na temelju stalnih sporazuma s potpornim strankama. Njihova je slabost što svaki važan zakon zahtijeva novo pregovaranje, a rizik je da padnu čim potporne stranke povuku podršku."
+  }
+}

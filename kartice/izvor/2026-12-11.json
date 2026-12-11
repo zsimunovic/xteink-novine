@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-11",
+  "kartice": [
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "diecisiete [djesisjete]",
+      "odgovor": "sedamnaest (diez + siete)",
+      "primjer": "El autobús diecisiete va al centro. – Autobus sedamnaest ide u centar."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "dieciocho [djesiočo]",
+      "odgovor": "osamnaest (diez + ocho)",
+      "primjer": "Tengo dieciocho años. – Imam osamnaest godina."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "diecinueve [djesinuebe]",
+      "odgovor": "devetnaest (diez + nueve)",
+      "primjer": "Vivo en el número diecinueve. – Živim na broju devetnaest."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "Kako se na španjolskom kaže \"dvanaest\"?",
+      "odgovor": "doce [dose]",
+      "primjer": "Es la una y doce. – Jedan je sat i dvanaest minuta."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je naplatni zid (paywall)?",
+      "odgovor": "Ograničenje na web-stranici koje sadržaj (npr. novinske članke) prikazuje samo pretplatnicima; ostali vide tek naslov ili početak teksta."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je kraj podrške (end of life, EOL) za softver?",
+      "odgovor": "Trenutak nakon kojeg proizvođač više ne izdaje ispravke ni sigurnosne zakrpe za neku verziju, pa nove ranjivosti u njoj ostaju otvorene."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Koliko sjedišta ima izraelski parlament Kneset?",
+      "odgovor": "120; za većinu u Knesetu potreban je 61 zastupnik."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Što je višegodišnji financijski okvir (VFO) EU-a?",
+      "odgovor": "Dugoročni proračun EU-a, obično za sedam godina, kojim se određuju gornje granice potrošnje po područjima; države ga moraju jednoglasno usvojiti."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Tko je 10. prosinca 2026. postao izraelski premijer?",
+      "odgovor": "Gadi Eisenkot, bivši načelnik glavnog stožera; Kneset je potvrdio njegovu manjinsku vladu s 58 glasova za i 50 protiv i smijenio Netanyahua."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Gdje će biti Memorijalni muzej Franje Tuđmana i tko će njime upravljati?",
+      "odgovor": "U njegovoj nekadašnjoj kući u Nazorovoj 59 u Zagrebu; upravljat će njime Hrvatski povijesni muzej (zaključak Vlade od 10. prosinca 2026.)."
+    }
+  ]
+}
