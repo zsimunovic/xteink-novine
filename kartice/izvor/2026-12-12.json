@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-12",
+  "kartice": [
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "veinte [bejnte]",
+      "odgovor": "dvadeset",
+      "primjer": "La clase tiene veinte alumnos. – Razred ima dvadeset učenika."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "¿Cuántos años tienes? [kuantos anjos tjenes]",
+      "odgovor": "Koliko imaš godina? (doslovno: \"Koliko godina imaš?\"; odgovor: Tengo … años)",
+      "primjer": "¿Cuántos años tienes? – Tengo veinte años. – Koliko imaš godina? – Imam dvadeset godina."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "el número [el numero]",
+      "odgovor": "broj (naglasak je na prvom slogu: NU-me-ro)",
+      "primjer": "¿Cuál es tu número de teléfono? – Koji je tvoj broj telefona?"
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "Kako se na španjolskom kaže \"trinaest\"?",
+      "odgovor": "trece [trese]",
+      "primjer": "Mi hermano tiene trece años. – Moj brat ima trinaest godina."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je infrastruktura kao kod (Infrastructure as Code, IaC)?",
+      "odgovor": "Pristup u kojem se poslužitelji, mreže i oblačni resursi opisuju u datotekama s kodom, pa se mogu automatski stvarati i verzionirati. Primjer alata je Terraform."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je HBM (High Bandwidth Memory)?",
+      "odgovor": "Memorija od više naslaganih DRAM čipova smještena uz procesor, s vrlo velikom propusnošću. Koristi se u GPU-ovima za AI; glavni proizvođači su SK hynix, Samsung i Micron."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Što mjeri indeks potrošačkih cijena (CPI)?",
+      "odgovor": "Promjenu cijena tipične košarice dobara i usluga koje kupuju kućanstva; njegova godišnja promjena najčešće se navodi kao stopa inflacije."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Koja je najviša planina Japana i koliko je visoka?",
+      "odgovor": "Fuji, aktivni vulkan visok 3.776 m, na otoku Honshu."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Koje je tri mogućnosti Plenković 11. prosinca 2026. naveo u sporu s DP-om?",
+      "odgovor": "Nastavak sadašnje koalicije, drukčiju koaliciju ili izbore; rekao je da izbori \"mogu biti sutra\" i DP-u dao još nekoliko dana."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Do kada je američki Kongres u prosincu 2026. produljio financiranje vlade?",
+      "odgovor": "Do 19. ožujka 2027.; Senat je privremeni zakon izglasao 11. prosinca s 82:14 i tako izbjegao zatvaranje vlade."
+    }
+  ]
+}

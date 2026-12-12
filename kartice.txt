@@ -1,4 +1,4 @@
-D|2026-12-11
+D|2026-12-12
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -527,3 +527,47 @@ C|2026-12-11-10
 K|vijesti
 P|Gdje će biti Memorijalni muzej Franje Tuđmana i tko će njime upravljati?
 O|U njegovoj nekadašnjoj kući u Nazorovoj 59 u Zagrebu; upravljat će njime Hrvatski povijesni muzej (zaključak Vlade od 10. prosinca 2026.).
+C|2026-12-12-01
+K|jezik
+P|veinte [bejnte]
+O|dvadeset
+E|La clase tiene veinte alumnos. – Razred ima dvadeset učenika.
+C|2026-12-12-02
+K|jezik
+P|¿Cuántos años tienes? [kuantos anjos tjenes]
+O|Koliko imaš godina? (doslovno: "Koliko godina imaš?"; odgovor: Tengo … años)
+E|¿Cuántos años tienes? – Tengo veinte años. – Koliko imaš godina? – Imam dvadeset godina.
+C|2026-12-12-03
+K|jezik
+P|el número [el numero]
+O|broj (naglasak je na prvom slogu: NU-me-ro)
+E|¿Cuál es tu número de teléfono? – Koji je tvoj broj telefona?
+C|2026-12-12-04
+K|jezik
+P|Kako se na španjolskom kaže "trinaest"?
+O|trece [trese]
+E|Mi hermano tiene trece años. – Moj brat ima trinaest godina.
+C|2026-12-12-05
+K|ai
+P|Što je infrastruktura kao kod (Infrastructure as Code, IaC)?
+O|Pristup u kojem se poslužitelji, mreže i oblačni resursi opisuju u datotekama s kodom, pa se mogu automatski stvarati i verzionirati. Primjer alata je Terraform.
+C|2026-12-12-06
+K|ai
+P|Što je HBM (High Bandwidth Memory)?
+O|Memorija od više naslaganih DRAM čipova smještena uz procesor, s vrlo velikom propusnošću. Koristi se u GPU-ovima za AI; glavni proizvođači su SK hynix, Samsung i Micron.
+C|2026-12-12-07
+K|znanje
+P|Što mjeri indeks potrošačkih cijena (CPI)?
+O|Promjenu cijena tipične košarice dobara i usluga koje kupuju kućanstva; njegova godišnja promjena najčešće se navodi kao stopa inflacije.
+C|2026-12-12-08
+K|znanje
+P|Koja je najviša planina Japana i koliko je visoka?
+O|Fuji, aktivni vulkan visok 3.776 m, na otoku Honshu.
+C|2026-12-12-09
+K|vijesti
+P|Koje je tri mogućnosti Plenković 11. prosinca 2026. naveo u sporu s DP-om?
+O|Nastavak sadašnje koalicije, drukčiju koaliciju ili izbore; rekao je da izbori "mogu biti sutra" i DP-u dao još nekoliko dana.
+C|2026-12-12-10
+K|vijesti
+P|Do kada je američki Kongres u prosincu 2026. produljio financiranje vlade?
+O|Do 19. ožujka 2027.; Senat je privremeni zakon izglasao 11. prosinca s 82:14 i tako izbjegao zatvaranje vlade.
