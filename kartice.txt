@@ -1,4 +1,4 @@
-D|2026-12-12
+D|2026-12-13
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -571,3 +571,47 @@ C|2026-12-12-10
 K|vijesti
 P|Do kada je američki Kongres u prosincu 2026. produljio financiranje vlade?
 O|Do 19. ožujka 2027.; Senat je privremeni zakon izglasao 11. prosinca s 82:14 i tako izbjegao zatvaranje vlade.
+C|2026-12-13-01
+K|jezik
+P|más / menos [mas / menos]
+O|plus / minus (kod računanja; más znači i "više", menos "manje")
+E|Dos más tres son cinco. – Dva plus tri je pet.
+C|2026-12-13-02
+K|jezik
+P|la docena [la dosena]
+O|tucet, dvanaest komada
+E|Quiero una docena de huevos. – Želim tucet jaja.
+C|2026-12-13-03
+K|jezik
+P|primero / primera
+O|prvi / prva (redni broj; ispred imenice muškog roda skraćuje se u primer)
+E|Es mi primer día. – To je moj prvi dan.
+C|2026-12-13-04
+K|jezik
+P|Kako se na španjolskom kaže "deset"?
+O|diez [djes]
+E|Son las diez. – Deset je sati.
+C|2026-12-13-05
+K|ai
+P|Što je multimodalni AI model?
+O|Model koji osim teksta može primati i obrađivati i druge vrste podataka, npr. slike, zvuk ili video, te ih povezivati u jednom odgovoru.
+C|2026-12-13-06
+K|ai
+P|Što je OAuth token?
+O|Digitalni "ključ" koji aplikaciji daje ograničen pristup računu bez davanja lozinke. Tko ga ukrade, može se predstavljati kao korisnik dok token ne istekne ili ne bude opozvan.
+C|2026-12-13-07
+K|znanje
+P|Tko su članovi skupine G20?
+O|19 država s najvećim gospodarstvima, Europska unija i, od 2023., Afrička unija.
+C|2026-12-13-08
+K|znanje
+P|Zašto dio pravoslavnih crkava slavi Božić 7. siječnja?
+O|Jer se drže julijanskog kalendara, koji za gregorijanskim kasni 13 dana, pa njihov 25. prosinca pada na naš 7. siječnja.
+C|2026-12-13-09
+K|vijesti
+P|Što se 12. prosinca 2026. dogodilo u Bariču kraj Beograda?
+O|Niz eksplozija razorio je tvornicu eksploziva Prva Iskra: najmanje 11 mrtvih i više od 1.700 ljudi zatražilo je liječničku pomoć.
+C|2026-12-13-10
+K|vijesti
+P|Za koje je dane Trump najavio blagdanska primirja u Ukrajini?
+O|Od 31. prosinca 2026. do 2. siječnja 2027. i od 6. do 8. siječnja 2027.; Kremlj kaže da je prijedlog došao od Putina.

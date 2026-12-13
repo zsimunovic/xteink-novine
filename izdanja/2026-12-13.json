@@ -1,0 +1,116 @@
+{
+  "datum": "2026-12-13",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 11. i 12. prosinca 2026.",
+  "vrijeme": "Zagreb danas (DHMZ): ujutro od -5 do -3 °C, poslijepodne oko 7 °C, od prijepodneva naoblačenje, navečer moguća slaba kiša. Idućih dana: pon 4/10 °C, kiša i osjetno toplije jutro; uto 3/6 °C, oblačno; sri 1/8 °C.",
+  "ukratko": [
+    "Članovi Domovinskog pokreta do danas u 17 sati izjašnjavaju se o mogućem izlasku iz koalicije s HDZ-om, nakon čega Penava treba objaviti zaključak stranačkog vodstva.",
+    "U nizu eksplozija u tvornici eksploziva Prva Iskra u Bariču kraj Beograda poginulo je najmanje 11 ljudi, a više od 1.700 ih je zatražilo liječničku pomoć; Srbija je proglasila tri dana žalosti.",
+    "Trump tvrdi da je Putin pristao na blagdanska primirja u Ukrajini od 31. prosinca do 2. siječnja i od 6. do 8. siječnja te na razmjenu zarobljenika.",
+    "OpenAI je predstavio novi glavni model GPT-6.3 Astra, prvi koji izravno razumije zvuk i video.",
+    "Prosvjedi mladih \"Vrijeme za promjene\" protiv korupcije i za priuštivo stanovanje održani su u više gradova, ali uz slab odaziv: u Zagrebu se okupilo stotinjak ljudi."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "DP danas odlučuje hoće li ostati u Vladi",
+          "tekst": "Predsjednik Domovinskog pokreta Ivan Penava pokrenuo je unutarstranačko elektroničko izjašnjavanje članova o mogućem izlasku iz vladajuće koalicije s HDZ-om; rok za odgovore je nedjelja, 13. prosinca, u 17 sati, a nakon toga Penava bi javnosti trebao priopćiti zaključak Predsjedništva stranke. Spor je izbio oko spomen-parka obitelji Zec na Sljemenu, za koji ministar poljoprivrede David Vlajčić iz DP-a odbija dati suglasnost. Penava je poručio da bi DP \"momentalno\" napustio koaliciju ako se park odobri mimo Vlajčića, a Vlajčić to naziva \"crvenom linijom koju nećemo prijeći\". Premijer Plenković prethodno je DP-u dao još nekoliko dana i rekao da su otvorene sve opcije, uključujući izbore.",
+          "zasto": "Ishod izjašnjavanja mogao bi odlučiti o opstanku sadašnje vladajuće većine ili o prijevremenim izborima.",
+          "izvor": "Glas Slavonije, Index.hr, Dnevno.hr, Hina"
+        },
+        {
+          "naslov": "Prosvjedi mladih uz slab odaziv",
+          "tekst": "Studentska inicijativa \"Vrijeme za promjene\" u subotu u 10 sati organizirala je prosvjede u više hrvatskih gradova; prema medijskim izvještajima, na Trgu bana Jelačića u Zagrebu okupilo se stotinjak ljudi, u Osijeku i Splitu po pedesetak, a u Zadru dvadesetak. Okupljeni su tražili priuštivije stanovanje, bolje obrazovanje, reformu zdravstva i socijalne skrbi te obračun s korupcijom, a upozoravali su i na liste čekanja u zdravstvu. Organizacijsku jezgru čini 15 studenata, čiji identitet uglavnom nije javan, a tvrde da nisu povezani ni s jednom strankom. Prosvjed je prvotno bio zakazan za 21. studenoga; organizatori kažu da će nastaviti s aktivnostima bez obzira na odaziv.",
+          "izvor": "N1, Novi list, HRT, Zagreb.info"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Hrvatska je izrazila solidarnost sa Srbijom nakon eksplozija u Bariču; Ministarstvo vanjskih poslova navodi da nema informacija o hrvatskim državljanima među stradalima. U Osijeku i Čepinu završio je dvodnevni sastanak ministara obrane Američko-jadranske povelje (A-5), kojim je ministar Ivan Anušić zaključio hrvatsko predsjedanje inicijativom u 2026.",
+          "izvor": "HRT, Vreme, Croatia Week"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "Srbija: eksplozije u tvornici eksploziva, najmanje 11 mrtvih",
+          "tekst": "Niz eksplozija u subotu u ranim jutarnjim satima razorio je tvornicu eksploziva Prva Iskra u Bariču kraj Beograda i obližnje kuće. Poginulo je najmanje 11 ljudi, a prema premijeru Đuri Macutu liječničku pomoć zatražilo je 1.772 ljudi. Generalni direktor tvornice kaže da je prva eksplozija bila u pogonu za sušenje eksploziva i pokrenula lančanu reakciju. Istragu je preuzelo tužiteljstvo za organizirani kriminal; vršitelj dužnosti ministra obrane Bratislav Gašić kaže da se ne isključuje ni sabotaža, ali nije iznio dokaze za to. Srbija je proglasila tri dana žalosti, a nekoliko sati kasnije izbio je i požar u tvornici oklopnih vozila u Kragujevcu. Pomoć su ponudili EU, SAD i zemlje regije, uključujući Hrvatsku.",
+          "zasto": "Riječ je o jednoj od najtežih industrijskih nesreća u regiji posljednjih godina, s tisućama ozlijeđenih.",
+          "izvor": "AP (PBS, ABC News), CBS News, France 24, SBS, Vreme"
+        },
+        {
+          "naslov": "Trump: Putin pristao na blagdanska primirja",
+          "tekst": "Američki predsjednik Donald Trump objavio je u petak da je ruski predsjednik Vladimir Putin pristao na primirje u Ukrajini od 31. prosinca do 2. siječnja i ponovno od 6. do 8. siječnja, oko Nove godine i pravoslavnog Božića. Kremlj tvrdi da je prijedlog došao od Putina, a Trump ga je, prema Putinovu savjetniku Juriju Ušakovu, odmah podržao. Trump je rekao i da je dogovorena razmjena zarobljenika. Ukrajinski predsjednik Zelenski kaže da će prijedlog podržati nakon razgovora s Trumpom. Primirje za Božić, 24. do 26. prosinca, i dalje nije dogovoreno, a ranija blagdanska primirja nisu se uvijek poštivala.",
+          "zasto": "Bilo bi to prvo dogovoreno zatišje nakon dugo vremena, no zasad samo nekoliko dana i bez jamstva da će se poštovati.",
+          "izvor": "Kyiv Independent, Axios, CBS News, ABC News"
+        },
+        {
+          "naslov": "Francuska: Lecornu preživio nepovjerenje, slijede nova glasanja",
+          "tekst": "Francuski premijer Sébastien Lecornu u petak je preživio dva glasanja o nepovjerenju: prijedlozi ljevice i socijalista dobili su 125 i 172 glasa, daleko manje od 288 potrebnih za rušenje vlade. Odmah potom ponovno je posegnuo za člankom 49.3 Ustava kako bi bez glasanja progurao drugi dio proračuna socijalnog osiguranja, čime se izložio novim prijedlozima za nepovjerenje. Prema Reutersu, opstanak duguje skupim ustupcima krajnje desnom Nacionalnom okupljanju, a Marine Le Pen daljnju potporu uvjetuje zadržavanjem porezne olakšice od 10 posto za umirovljenike.",
+          "izvor": "Reuters, AP, Bloomberg"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "U ponedjeljak i utorak u Trumpovu odmaralištu Doral kraj Miamija održava se summit skupine G20; dolaze, među ostalima, Xi Jinping, Narendra Modi, Lula da Silva i Mark Carney, Rusiju predstavlja ministar vanjskih poslova Lavrov, a ukrajinski predsjednik Zelenski kaže da nije pozvan. Ukrajinska služba za izvanredne situacije povećala je broj poginulih u ruskom napadu na dva autobusa u Zaporiškoj oblasti na 27.",
+          "izvor": "Fox8/AP, Clash Report, Euronews"
+        }
+      ]
+    },
+    {
+      "naziv": "Ekonomija i financije",
+      "clanci": [
+        {
+          "naslov": "Wall Street: oporavak čipova, ali loš tjedan",
+          "tekst": "Nakon velikog pada u četvrtak, američke su burze u petak završile mješovito: Nasdaq je porastao 1,09 posto, na 23.587,96 bodova, S&P 500 0,28 posto, na 7.066,17, a Dow Jones pao je 0,31 posto, na 48.993,88 bodova. Rast su predvodili proizvođači čipova; Broadcom je ojačao gotovo 9 posto, a Micron oko 7 posto. Na tjednoj razini S&P 500 izgubio je 3,2 posto, Dow 3,5 posto, a Nasdaq 2,5 posto, uz povećanje kamata Feda i sumnje u financiranje AI infrastrukture. Pad cijene nafte, s američkom WTI oko 77 dolara, podigao je dionice zrakoplovnih kompanija.",
+          "zasto": "Nakon najgoreg tjedna u dugo vremena tržišta ostaju nervozna, što se osjeti i u vrijednosti mirovinskih i investicijskih fondova.",
+          "izvor": "Eurasia Business News, Investrade, Portfolio Terminal"
+        },
+        {
+          "naslov": "JANAF-u produljena američka licenca za NIS",
+          "tekst": "Jadranski naftovod dobio je od američkog Ureda za kontrolu strane imovine (OFAC) novo produljenje licence, do 15. siječnja 2027., kojom može nastaviti ugovorne aktivnosti s Naftnom industrijom Srbije unatoč američkim sankcijama. NIS je dosad nekoliko puta dobivao kratkoročna produljenja, a JANAF-ov naftovod glavni je put opskrbe srpske rafinerije u Pančevu sirovom naftom.",
+          "zasto": "Prijevoz nafte za NIS važan je posao za JANAF, a nesigurnost oko licence ponavlja se svakih nekoliko tjedana.",
+          "izvor": "Hina, N1"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Sadašnje cijene goriva vrijede do ponedjeljka, 14. prosinca: Eurosuper 95 stoji 1,55 eura, Eurodizel 1,76 eura, a plavi dizel 1,19 eura po litri. Nafta je ovaj tjedan pojeftinila oko 7 posto, što se može odraziti na idući izračun cijena.",
+          "izvor": "Net.hr, Lika-Express, Trading Economics"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "OpenAI predstavio GPT-6.3 Astra",
+          "tekst": "OpenAI je 11. prosinca predstavio novi glavni model GPT-6.3 Astra, dostupan u ChatGPT-u i alatu Codex za korisnike paketa Plus, Pro, Business, Enterprise i Edu te u API-ju. Prvi je OpenAI-jev model koji izravno percipira zvuk i video, a u načinu \"Persistent\" može na jednom zadatku raditi do jednog dana. Cijene u API-ju iste su kao za GPT-6.2 Astra, 8 dolara za milijun ulaznih i 40 dolara za milijun izlaznih tokena, a pretplatnici dobivaju tri puta veće limite korištenja. Model stiže oko tri tjedna nakon što su korisnici kritizirali prethodnu verziju; OpenAI tvrdi da izlazak nije ubrzan zbog toga.",
+          "zasto": "Utrka velikih AI modela se ubrzava, a nove verzije stižu u razmacima od nekoliko tjedana.",
+          "izvor": "Fortune, MacRumors, VentureBeat, DataCamp"
+        },
+        {
+          "naslov": "Kibernetički napad na sustave za nezaposlene u SAD-u",
+          "tekst": "Guverner Marylanda Wes Moore 11. prosinca proglasio je izvanredno stanje nakon kibernetičkog napada na državni sustav za naknade za nezaposlene BEACON, koji je isključen nakon što je dobavljač Sagitec Solutions uočio nepravilnosti. Sustav privremeno ne prima nove zahtjeve, a još se istražuje jesu li ukradeni osobni podaci. Prema izvještajima, napad je dio šire kampanje koja je pogodila sustave u najmanje desetak, a prema nekim izvorima i 17 saveznih država. Maryland je angažirao i pripadnike Nacionalne garde specijalizirane za kibernetičku sigurnost, a surađuje s FBI-jem i saveznim Ministarstvom rada.",
+          "zasto": "Napad pokazuje koliko su ranjivi javni sustavi o kojima ovise isplate građanima, a slični sustavi postoje i u Hrvatskoj.",
+          "izvor": "CBS Baltimore, WBAL, WYPR, The Daily Record"
+        },
+        {
+          "naslov": "GitHub: zaraženo proširenje za VS Code odnijelo 4.300 repozitorija",
+          "tekst": "GitHub je objavio detalje svibanjskog upada: zlonamjerna verzija 18.95.0 proširenja Nx Console za Visual Studio Code automatski se instalirala na računalo jednog zaposlenika i ukrala njegov OAuth token za GitHub CLI. Napadači su njime u sat vremena preuzeli 3.566 internih repozitorija, a s kompromitiranim računima robota ukupno oko 4.300; pokrenuli su i neovlaštene GitHub Actions procese u 11 repozitorija i iz njih izvukli pristupne podatke. GitHub kaže da korisnički repozitoriji nisu pogođeni, ali da su izloženi neki ograničeni podaci o korisnicima. Nx savjetuje nadogradnju na verziju 18.100.0 ili noviju i promjenu svih pristupnih podataka na pogođenim računalima.",
+          "zasto": "Slučaj pokazuje da su automatski ažurirana proširenja za uređivače koda jedan od najopasnijih puteva napada na programere.",
+          "izvor": "Techzine, Cybersecurity News, FOSSwire"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Microsoft je izdao izvanredno sigurnosno ažuriranje za aktivno iskorištavanu ranjivost u web poslužitelju IIS koja omogućuje udaljeno izvršavanje koda. Napadači i dalje iskorištavaju kritičnu ranjivost u Fortinetovim alatima FortiManager i FortiAnalyzer.",
+          "izvor": "The Hacker News, The Cyber Sec Guru"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Rješenje jučerašnje mozgalice: plod treba izvući iz kutije s naljepnicom \"Jabuke i kruške\". Budući da je i ta naljepnica pogrešna, u kutiji je samo jedna vrsta voća; ako izvučeš jabuku, to je kutija s jabukama. Kutija označena kao \"Kruške\" tada ne može imati kruške (naljepnica je pogrešna) ni samo jabuke (njih si već pronašao), pa su u njoj jabuke i kruške, a u kutiji \"Jabuke\" su kruške. Ako izvučeš krušku, zaključuje se isto, samo obrnuto. Zanimljivost: na Veneri je dan dulji od godine. Planet se oko svoje osi okrene jednom u oko 243 zemaljska dana, a oko Sunca obiđe u oko 225 dana. Uz to se vrti unatrag u odnosu na većinu planeta, pa bi na Veneri Sunce izlazilo na zapadu i zalazilo na istoku."
+  }
+}

@@ -1,73 +1,65 @@
-D|2026-12-12
+D|2026-12-13
 N|Jutarnji pregled
-R|Vijesti od 11. prosinca 2026.
-V|Zagreb danas (DHMZ): ujutro oko 0 °C, poslijepodne do 5 °C, suho. Idućih dana: ned -1/7 °C, naoblačenje; pon kiša, bez veće promjene dnevne temperature, a jutra idućeg tjedna malo toplija.
-G|2026-12-12T05:11:51Z
-U|Plenković je Domovinskom pokretu dao još nekoliko dana: "Izbori, što se nas tiče, mogu biti sutra", a otvorene su i opcije nastavka koalicije ili nove koalicije.
-U|Američki Senat izglasao je s 82 glasa za i 14 protiv privremeno financiranje savezne vlade do 19. ožujka i tako, nekoliko sati prije roka, izbjegao zatvaranje vlade.
-U|Automobilska bomba u središtu Kijeva ubila je brigadnog generala Serhija Sirčenka i još troje ljudi; ruski napadi na autobuse u Zaporiškoj oblasti odnijeli su najmanje 20 života.
-U|Nakon što je američka inflacija u studenome ostala na 3,7 posto, burze su pale diljem svijeta: tajvanski i južnokorejski indeksi izgubili su više od 5 posto.
-U|Nafta Brent pojeftinila je oko 5 posto, na oko 85 dolara, najnižu razinu od kraja kolovoza.
+R|Vijesti od 11. i 12. prosinca 2026.
+V|Zagreb danas (DHMZ): ujutro od -5 do -3 °C, poslijepodne oko 7 °C, od prijepodneva naoblačenje, navečer moguća slaba kiša. Idućih dana: pon 4/10 °C, kiša i osjetno toplije jutro; uto 3/6 °C, oblačno; sri 1/8 °C.
+G|2026-12-13T05:12:51Z
+U|Članovi Domovinskog pokreta do danas u 17 sati izjašnjavaju se o mogućem izlasku iz koalicije s HDZ-om, nakon čega Penava treba objaviti zaključak stranačkog vodstva.
+U|U nizu eksplozija u tvornici eksploziva Prva Iskra u Bariču kraj Beograda poginulo je najmanje 11 ljudi, a više od 1.700 ih je zatražilo liječničku pomoć; Srbija je proglasila tri dana žalosti.
+U|Trump tvrdi da je Putin pristao na blagdanska primirja u Ukrajini od 31. prosinca do 2. siječnja i od 6. do 8. siječnja te na razmjenu zarobljenika.
+U|OpenAI je predstavio novi glavni model GPT-6.3 Astra, prvi koji izravno razumije zvuk i video.
+U|Prosvjedi mladih "Vrijeme za promjene" protiv korupcije i za priuštivo stanovanje održani su u više gradova, ali uz slab odaziv: u Zagrebu se okupilo stotinjak ljudi.
 S|Hrvatska
-T|Plenković DP-u: sve su opcije otvorene, pa i izbori
-X|Premijer Andrej Plenković 11. prosinca u Velikoj Gorici javno je prozvao ministra poljoprivrede Davida Vlajčića iz Domovinskog pokreta zbog spora oko spomen-parka Aleksandri Zec na Sljemenu. Tvrdi da ga Vlajčić nije obavijestio o zahtjevu, iako je stigao još prošle godine, te da ga je zamolio da pričeka dok Vlada razmotri cijelu situaciju, a ministar je pitanje sam otvorio u javnosti. Plenković je naveo tri mogućnosti: nastavak sadašnje koalicije, drukčiju koaliciju ili izbore. "Izbori, što se nas tiče, mogu biti sutra. Sve su opcije otvorene, dajmo DP-u još nekoliko dana", rekao je. Predsjednik DP-a Ivan Penava poručio je da stranka stoji iza Vlajčićeve odluke.
-Z|Ovo je najozbiljnija kriza vladajuće koalicije, a premijer prvi put otvoreno spominje prijevremene izbore.
-I|Net.hr, Telegram, Dnevnik.hr, Riportal
-T|Sjednica GSV-a: Vlada ističe rast, sindikati traže veće plaće
-X|Na 290. sjednici Gospodarsko-socijalnog vijeća u Nacionalnoj i sveučilišnoj knjižnici premijer Plenković rekao je da Vlada zajedno s poslodavcima i sindikatima stoji uz radnike i da je socijalni dijalog unaprijeđen. Iznio je procjenu rasta BDP-a od 2,5 posto ove i 2,1 posto iduće godine te predložio da se vijeće bavi i mentalnim zdravljem radnika. Sindikalist Mladen Novosel upozorio je da je kupovna moć i dalje skromna u usporedbi s drugim članicama EU-a i da plaće trebaju biti središnje pitanje. Novosel od iduće godine preuzima predsjedanje GSV-om umjesto Ivana Mišetića.
-I|N1, Novi list, Vlada RH
-T|Zagreb: kupci stanova na Borongaju i povrat zemljišta Crkvi
-X|Kupci stanova u novogradnji na Borongaju doznali su da je Prvostolni kaptol zagrebački zatražio povrat zemljišta na kojem su zgrade izgrađene. Zemljište je Crkvi oduzeto u Jugoslaviji, kada su na njemu podignuti tvornički pogoni; investitori GIP Pionir i Paron kupili su ga od Badela, a gradnja je počela 2024. Zahtjev Kaptola star je oko 28 godina, ali je zabilježba u zemljišne knjige zatražena tek prošle godine. Prema pravilima o povratu imovine i ugovorima sa Svetom Stolicom, za već izgrađeno zemljište predviđena je naknada ili zamjenska nekretnina, a ne povrat u naravi. Investitor odgovornost prebacuje na Crkvu, a odvjetnik Kaptola na investitora.
-Z|Slučaj pokazuje kako dugotrajni postupci povrata imovine mogu pogoditi i kupce koji s njima nemaju veze.
-I|Index.hr, N1, Tportal, Dnevnik.hr
+T|DP danas odlučuje hoće li ostati u Vladi
+X|Predsjednik Domovinskog pokreta Ivan Penava pokrenuo je unutarstranačko elektroničko izjašnjavanje članova o mogućem izlasku iz vladajuće koalicije s HDZ-om; rok za odgovore je nedjelja, 13. prosinca, u 17 sati, a nakon toga Penava bi javnosti trebao priopćiti zaključak Predsjedništva stranke. Spor je izbio oko spomen-parka obitelji Zec na Sljemenu, za koji ministar poljoprivrede David Vlajčić iz DP-a odbija dati suglasnost. Penava je poručio da bi DP "momentalno" napustio koaliciju ako se park odobri mimo Vlajčića, a Vlajčić to naziva "crvenom linijom koju nećemo prijeći". Premijer Plenković prethodno je DP-u dao još nekoliko dana i rekao da su otvorene sve opcije, uključujući izbore.
+Z|Ishod izjašnjavanja mogao bi odlučiti o opstanku sadašnje vladajuće većine ili o prijevremenim izborima.
+I|Glas Slavonije, Index.hr, Dnevno.hr, Hina
+T|Prosvjedi mladih uz slab odaziv
+X|Studentska inicijativa "Vrijeme za promjene" u subotu u 10 sati organizirala je prosvjede u više hrvatskih gradova; prema medijskim izvještajima, na Trgu bana Jelačića u Zagrebu okupilo se stotinjak ljudi, u Osijeku i Splitu po pedesetak, a u Zadru dvadesetak. Okupljeni su tražili priuštivije stanovanje, bolje obrazovanje, reformu zdravstva i socijalne skrbi te obračun s korupcijom, a upozoravali su i na liste čekanja u zdravstvu. Organizacijsku jezgru čini 15 studenata, čiji identitet uglavnom nije javan, a tvrde da nisu povezani ni s jednom strankom. Prosvjed je prvotno bio zakazan za 21. studenoga; organizatori kažu da će nastaviti s aktivnostima bez obzira na odaziv.
+I|N1, Novi list, HRT, Zagreb.info
 T|Ukratko
-X|Zagrebački holding odbacio je kao neosnovanu optužnicu protiv voditelja Čistoće Davora Vića i Holdinga zbog odrona na Jakuševcu te poručio da Vić do daljnjega ostaje na čelu podružnice; oporba traži njegovu ostavku. Državni zavod za statistiku 15. prosinca objavljuje konačne podatke o inflaciji za studeni; prema prvoj procjeni ona je iznosila 4 posto.
-I|N1, Tportal, HRT, Index.hr
+X|Hrvatska je izrazila solidarnost sa Srbijom nakon eksplozija u Bariču; Ministarstvo vanjskih poslova navodi da nema informacija o hrvatskim državljanima među stradalima. U Osijeku i Čepinu završio je dvodnevni sastanak ministara obrane Američko-jadranske povelje (A-5), kojim je ministar Ivan Anušić zaključio hrvatsko predsjedanje inicijativom u 2026.
+I|HRT, Vreme, Croatia Week
 S|Svijet
-T|SAD: Senat izglasao financiranje, zatvaranje vlade izbjegnuto
-X|Američki Senat 11. prosinca, nekoliko sati prije isteka financiranja, izglasao je s 82 glasa za i 14 protiv privremeni zakon kojim se savezna vlada financira do 19. ožujka. Zastupnički dom isti je zakon izglasao u srijedu s 344 glasa za i 74 protiv, pa on ide predsjedniku Trumpu na potpis. Senator Rick Scott povukao je blokadu nakon razgovora s Trumpom i čelnikom većine Johnom Thuneom. Nova borba oko proračuna očekuje se početkom godine, kada demokrati u siječnju preuzimaju većinu u oba doma Kongresa.
-Z|Izbjegnuto je novo zatvaranje američke vlade, ali samo do ožujka i uz promijenjene odnose snaga u Kongresu.
-I|NPR, UPI, Fox News, Government Executive
-T|Kijev: u eksploziji automobila ubijen general
-X|Automobilska bomba u središtu Kijeva 11. prosinca ubila je brigadnog generala Serhija Sirčenka, zamjenika zapovjednika Operativnog zapovjedništva Sjever, i još troje ljudi; jedna osoba je ozlijeđena. Tužiteljstvo je pokrenulo istragu zbog terorizma, a služba sigurnosti SBU napad pripisuje ruskim nastojanjima da destabiliziraju zemlju. Istog dana ruski napadi pogodili su autobuse u Zaporiškoj oblasti; ovisno o izvoru, poginulo je najmanje 20 do 25 ljudi.
-I|Kyiv Independent, PBS/AP, CBC, The Moscow Times
-T|Iran zbog nestašice plina ponovno zatvara urede i škole
-X|Iran je za subotu 12. prosinca najavio drugo zatvaranje državnih ureda, škola i sveučilišta u tjedan dana kako bi smanjio potrošnju plina; prvo je bilo 9. prosinca. Škole u Teheranu i većini pokrajina prelaze na nastavu na daljinu do 21. prosinca. Vlasti zatvaranja povezuju s nestašicom plina i širenjem gripe, a nacionalna plinska tvrtka nestašicu pripisuje oštećenjima četiriju prerađivačkih postrojenja u ratu sa SAD-om i Izraelom. Odluka o zatvaranju studentskih domova izazvala je prosvjede u Teheranu i Tabrizu, pa ju je vlada djelomično povukla.
-I|Reuters (Spokesman-Review), Al Jazeera, Eurasia Review
-T|Japan: rekordnih 66,3 bilijuna jena za obranu
-X|Japanska premijerka Sanae Takaichi objavila je petogodišnji plan obrambene potrošnje od 66,3 bilijuna jena, oko 410 milijardi dolara, što je oko 1,5 puta više od sadašnjeg plana od 43 bilijuna jena i najviše u povijesti. S ostalim sigurnosnim izdacima ukupna potrošnja dosegnula bi 90 bilijuna jena, a cilj je do 2031. izdvajati 3 posto BDP-a. Iznos je kompromis unutar vladajuće koalicije, između zagovornika oko 80 bilijuna i onih koji su zbog javnih financija tražili oko 50 bilijuna. Prema Reutersu, plan je ipak ispod 3,5 posto BDP-a koliko Washington traži od saveznika.
-I|Jiji Press, Reuters, AP
+T|Srbija: eksplozije u tvornici eksploziva, najmanje 11 mrtvih
+X|Niz eksplozija u subotu u ranim jutarnjim satima razorio je tvornicu eksploziva Prva Iskra u Bariču kraj Beograda i obližnje kuće. Poginulo je najmanje 11 ljudi, a prema premijeru Đuri Macutu liječničku pomoć zatražilo je 1.772 ljudi. Generalni direktor tvornice kaže da je prva eksplozija bila u pogonu za sušenje eksploziva i pokrenula lančanu reakciju. Istragu je preuzelo tužiteljstvo za organizirani kriminal; vršitelj dužnosti ministra obrane Bratislav Gašić kaže da se ne isključuje ni sabotaža, ali nije iznio dokaze za to. Srbija je proglasila tri dana žalosti, a nekoliko sati kasnije izbio je i požar u tvornici oklopnih vozila u Kragujevcu. Pomoć su ponudili EU, SAD i zemlje regije, uključujući Hrvatsku.
+Z|Riječ je o jednoj od najtežih industrijskih nesreća u regiji posljednjih godina, s tisućama ozlijeđenih.
+I|AP (PBS, ABC News), CBS News, France 24, SBS, Vreme
+T|Trump: Putin pristao na blagdanska primirja
+X|Američki predsjednik Donald Trump objavio je u petak da je ruski predsjednik Vladimir Putin pristao na primirje u Ukrajini od 31. prosinca do 2. siječnja i ponovno od 6. do 8. siječnja, oko Nove godine i pravoslavnog Božića. Kremlj tvrdi da je prijedlog došao od Putina, a Trump ga je, prema Putinovu savjetniku Juriju Ušakovu, odmah podržao. Trump je rekao i da je dogovorena razmjena zarobljenika. Ukrajinski predsjednik Zelenski kaže da će prijedlog podržati nakon razgovora s Trumpom. Primirje za Božić, 24. do 26. prosinca, i dalje nije dogovoreno, a ranija blagdanska primirja nisu se uvijek poštivala.
+Z|Bilo bi to prvo dogovoreno zatišje nakon dugo vremena, no zasad samo nekoliko dana i bez jamstva da će se poštovati.
+I|Kyiv Independent, Axios, CBS News, ABC News
+T|Francuska: Lecornu preživio nepovjerenje, slijede nova glasanja
+X|Francuski premijer Sébastien Lecornu u petak je preživio dva glasanja o nepovjerenju: prijedlozi ljevice i socijalista dobili su 125 i 172 glasa, daleko manje od 288 potrebnih za rušenje vlade. Odmah potom ponovno je posegnuo za člankom 49.3 Ustava kako bi bez glasanja progurao drugi dio proračuna socijalnog osiguranja, čime se izložio novim prijedlozima za nepovjerenje. Prema Reutersu, opstanak duguje skupim ustupcima krajnje desnom Nacionalnom okupljanju, a Marine Le Pen daljnju potporu uvjetuje zadržavanjem porezne olakšice od 10 posto za umirovljenike.
+I|Reuters, AP, Bloomberg
 T|Ukratko
-X|Kineski predsjednik Xi Jinping doći će na summit skupine G20 koji Trump 14. i 15. prosinca održava u svom golf-odmaralištu Doral kraj Miamija; ruski predsjednik Putin neće sudjelovati, a južnoafričko vodstvo prema dostupnim popisima nije među sudionicima. Glavni povjerenik UN-a za ljudska prava Volker Türk upozorio je da bi napadi dronovima ove godine mogli biti uzrok više od 70 posto civilnih žrtava u Sudanu.
-I|The Hill, Washington Examiner, Havana Times
+X|U ponedjeljak i utorak u Trumpovu odmaralištu Doral kraj Miamija održava se summit skupine G20; dolaze, među ostalima, Xi Jinping, Narendra Modi, Lula da Silva i Mark Carney, Rusiju predstavlja ministar vanjskih poslova Lavrov, a ukrajinski predsjednik Zelenski kaže da nije pozvan. Ukrajinska služba za izvanredne situacije povećala je broj poginulih u ruskom napadu na dva autobusa u Zaporiškoj oblasti na 27.
+I|Fox8/AP, Clash Report, Euronews
 S|Ekonomija i financije
-T|Američka inflacija 3,7 posto, burze u velikom padu
-X|Potrošačke cijene u SAD-u u studenome bile su 3,7 posto više nego godinu ranije, koliko su analitičari i očekivali, ali to je ugasilo nade u skori zaokret monetarne politike. Fed je dan ranije podigao kamate i najavio vjerojatno još dva povećanja iduće godine. Indeks S&P 500 u četvrtak je pao 2,9 posto, Dow Jones 3,1 posto, a Nasdaq 3 posto. U petak je pad prešao na Aziju: tajvanski Taiex izgubio je više od 5 posto, južnokorejski Kospi oko 5 posto, a japanski Nikkei između 3 i 4 posto. Uz kamate, ulagače brinu i sumnje u financiranje AI infrastrukture.
-Z|Viša i dugotrajnija inflacija znači i skuplje zaduživanje, a pad burzi pogađa i mirovinske fondove koji ulažu u svjetske dionice.
-I|AP, NBC News, Business Standard
-T|Nafta pala oko 5 posto, na najnižu razinu od kolovoza
-X|Barel nafte Brent u petak je pojeftinio za oko 4,5 dolara, odnosno više od 5 posto, na oko 85,5 dolara, što je najniža razina od kraja kolovoza; američka WTI pala je na oko 78 dolara. Analitičari pad pripisuju nadi u smirivanje sukoba s Iranom nakon dolaska nove izraelske vlade, a ne promjeni u opskrbi: promet Hormuškim tjesnacem i dalje nije normaliziran. Obje referentne nafte idu prema drugom tjednu pada zaredom, s gubitkom od oko 7 posto u tjedan dana.
-Z|Jeftinija nafta mogla bi se idućih tjedana odraziti i na cijene goriva u Hrvatskoj.
-I|FX Leaders, IBTimes, Trading Economics
-T|Zagrebačka burza: prvi pad nakon tri dana rasta
-X|CROBEX je u petak pao 0,58 posto, na 4.469,77 bodova, nakon tri uzastopna dana rasta, a CROBEX10 je oslabio 0,8 posto, na 2.956,46 bodova. Redovni promet dionicama iznosio je oko 1,5 milijuna eura, manje nego dan ranije. Od 34 dionice kojima se trgovalo, 18 je pojeftinilo, a 8 poskupjelo. Među najlikvidnijima, Končar je pao 1,01 posto, na 1.178 eura, Podravka 1,37 posto, na 144 eura, a Valamar Riviera 1,43 posto, na 8,26 eura.
-I|Hrportfolio, Glas Istre
+T|Wall Street: oporavak čipova, ali loš tjedan
+X|Nakon velikog pada u četvrtak, američke su burze u petak završile mješovito: Nasdaq je porastao 1,09 posto, na 23.587,96 bodova, S&P 500 0,28 posto, na 7.066,17, a Dow Jones pao je 0,31 posto, na 48.993,88 bodova. Rast su predvodili proizvođači čipova; Broadcom je ojačao gotovo 9 posto, a Micron oko 7 posto. Na tjednoj razini S&P 500 izgubio je 3,2 posto, Dow 3,5 posto, a Nasdaq 2,5 posto, uz povećanje kamata Feda i sumnje u financiranje AI infrastrukture. Pad cijene nafte, s američkom WTI oko 77 dolara, podigao je dionice zrakoplovnih kompanija.
+Z|Nakon najgoreg tjedna u dugo vremena tržišta ostaju nervozna, što se osjeti i u vrijednosti mirovinskih i investicijskih fondova.
+I|Eurasia Business News, Investrade, Portfolio Terminal
+T|JANAF-u produljena američka licenca za NIS
+X|Jadranski naftovod dobio je od američkog Ureda za kontrolu strane imovine (OFAC) novo produljenje licence, do 15. siječnja 2027., kojom može nastaviti ugovorne aktivnosti s Naftnom industrijom Srbije unatoč američkim sankcijama. NIS je dosad nekoliko puta dobivao kratkoročna produljenja, a JANAF-ov naftovod glavni je put opskrbe srpske rafinerije u Pančevu sirovom naftom.
+Z|Prijevoz nafte za NIS važan je posao za JANAF, a nesigurnost oko licence ponavlja se svakih nekoliko tjedana.
+I|Hina, N1
 T|Ukratko
-X|Infobip za 2026. očekuje oko 2,77 milijardi dolara prihoda, 20 posto više nego lani, a tvrtka navodi da je ispred plana i po profitabilnosti.
-I|Hrportfolio
+X|Sadašnje cijene goriva vrijede do ponedjeljka, 14. prosinca: Eurosuper 95 stoji 1,55 eura, Eurodizel 1,76 eura, a plavi dizel 1,19 eura po litri. Nafta je ovaj tjedan pojeftinila oko 7 posto, što se može odraziti na idući izračun cijena.
+I|Net.hr, Lika-Express, Trading Economics
 S|Tehnologija i AI
-T|Dionice proizvođača čipova u slobodnom padu
-X|Nvidijina dionica u četvrtak je pala 5,5 posto i od listopada je izgubila gotovo polovinu tržišne vrijednosti. U petak su u Aziji najviše pali proizvođači memorije i čipova: SK hynix oko 7 posto, Samsung Electronics oko 5 posto, a TSMC oko 5 posto, pa je u Seulu nakratko obustavljeno programsko trgovanje. Analitičari kao razloge navode skuplje zaduživanje nakon povećanja kamata i sumnje u to kako će se financirati golemi projekti AI podatkovnih centara.
-Z|Nakon dugog rasta tržište sve opreznije procjenjuje hoće li se ogromna ulaganja u AI isplatiti.
-I|Investing.com, FourWeekMBA, Startup Fortune
-T|HashiCorp ugasio HCP Terraform nakon neovlaštenog pristupa
-X|HashiCorp je 9. prosinca obustavio rad usluge HCP Terraform (nekadašnji Terraform Cloud) nakon što je otkrio neovlašteni pristup tom okruženju. Tvrtka nije rekla jesu li napadači pristupili podacima korisnika, a navodi da samostalno instalirani Vault, Terraform, Packer, Consul i Nomad nisu pogođeni te da nema dokaza o kompromitiranju objavljenih verzija proizvoda. Gašenju je prethodio incident u kojem su napadači preko dva kompromitirana automatizirana računa ukrali pristupne podatke iz razvojne infrastrukture. Istraživači savjetuju zaključavanje verzija Terraform providera i privremeno isključivanje automatskih nadogradnji.
-Z|Terraform je jedan od najraširenijih alata za upravljanje oblačnom infrastrukturom, pa je napad na njegov lanac isporuke rizik za mnoge tvrtke.
-I|HashiCorp, SecurityWeek, Aikido, InfoWorld
-T|Gemini 4 i u tuđim alatima za programiranje
-X|Google je 9. prosinca pokrenuo 30-dnevni pokus u kojem pretplatnici najskupljeg paketa AI Ultra mogu koristiti model Gemini 4 u sedam alata drugih tvrtki za programiranje, među njima OpenCode, Amp, Hermes Agent i Vercelov fx. Korištenje ide na zaseban mjesečni limit koji ne troši postojeće kvote. Pokus traje do 9. siječnja 2027. i odnosi se samo na osobne Gmail račune; Google će o nastavku odlučiti prema rezultatima.
-I|TestingCatalog, Crypto Briefing, AI Weekly
+T|OpenAI predstavio GPT-6.3 Astra
+X|OpenAI je 11. prosinca predstavio novi glavni model GPT-6.3 Astra, dostupan u ChatGPT-u i alatu Codex za korisnike paketa Plus, Pro, Business, Enterprise i Edu te u API-ju. Prvi je OpenAI-jev model koji izravno percipira zvuk i video, a u načinu "Persistent" može na jednom zadatku raditi do jednog dana. Cijene u API-ju iste su kao za GPT-6.2 Astra, 8 dolara za milijun ulaznih i 40 dolara za milijun izlaznih tokena, a pretplatnici dobivaju tri puta veće limite korištenja. Model stiže oko tri tjedna nakon što su korisnici kritizirali prethodnu verziju; OpenAI tvrdi da izlazak nije ubrzan zbog toga.
+Z|Utrka velikih AI modela se ubrzava, a nove verzije stižu u razmacima od nekoliko tjedana.
+I|Fortune, MacRumors, VentureBeat, DataCamp
+T|Kibernetički napad na sustave za nezaposlene u SAD-u
+X|Guverner Marylanda Wes Moore 11. prosinca proglasio je izvanredno stanje nakon kibernetičkog napada na državni sustav za naknade za nezaposlene BEACON, koji je isključen nakon što je dobavljač Sagitec Solutions uočio nepravilnosti. Sustav privremeno ne prima nove zahtjeve, a još se istražuje jesu li ukradeni osobni podaci. Prema izvještajima, napad je dio šire kampanje koja je pogodila sustave u najmanje desetak, a prema nekim izvorima i 17 saveznih država. Maryland je angažirao i pripadnike Nacionalne garde specijalizirane za kibernetičku sigurnost, a surađuje s FBI-jem i saveznim Ministarstvom rada.
+Z|Napad pokazuje koliko su ranjivi javni sustavi o kojima ovise isplate građanima, a slični sustavi postoje i u Hrvatskoj.
+I|CBS Baltimore, WBAL, WYPR, The Daily Record
+T|GitHub: zaraženo proširenje za VS Code odnijelo 4.300 repozitorija
+X|GitHub je objavio detalje svibanjskog upada: zlonamjerna verzija 18.95.0 proširenja Nx Console za Visual Studio Code automatski se instalirala na računalo jednog zaposlenika i ukrala njegov OAuth token za GitHub CLI. Napadači su njime u sat vremena preuzeli 3.566 internih repozitorija, a s kompromitiranim računima robota ukupno oko 4.300; pokrenuli su i neovlaštene GitHub Actions procese u 11 repozitorija i iz njih izvukli pristupne podatke. GitHub kaže da korisnički repozitoriji nisu pogođeni, ali da su izloženi neki ograničeni podaci o korisnicima. Nx savjetuje nadogradnju na verziju 18.100.0 ili noviju i promjenu svih pristupnih podataka na pogođenim računalima.
+Z|Slučaj pokazuje da su automatski ažurirana proširenja za uređivače koda jedan od najopasnijih puteva napada na programere.
+I|Techzine, Cybersecurity News, FOSSwire
 T|Ukratko
-X|Napadači aktivno iskorištavaju kritičnu ranjivost u Fortinetovim alatima FortiManager i FortiAnalyzer, koja omogućuje zaobilaženje autentifikacije u administratorskom sučelju. SpaceX je 11. prosinca iz baze Vandenberg raketom Falcon 9 lansirao misiju NROL-53 sa satelitima za američki Nacionalni ured za izviđanje.
-I|The Hacker News, Space Launch Schedule
-K|Mozgalica: Pred tobom su tri kutije. Na jednoj piše "Jabuke", na drugoj "Kruške", a na trećoj "Jabuke i kruške". Znaš da su SVE tri naljepnice pogrešne. Smiješ izvući samo jedan plod iz samo jedne kutije, bez gledanja unutra. Iz koje ćeš kutije izvući plod da bi sigurno mogao ispravno označiti sve tri? Rješenje u sutrašnjem izdanju.
+X|Microsoft je izdao izvanredno sigurnosno ažuriranje za aktivno iskorištavanu ranjivost u web poslužitelju IIS koja omogućuje udaljeno izvršavanje koda. Napadači i dalje iskorištavaju kritičnu ranjivost u Fortinetovim alatima FortiManager i FortiAnalyzer.
+I|The Hacker News, The Cyber Sec Guru
+K|Rješenje jučerašnje mozgalice: plod treba izvući iz kutije s naljepnicom "Jabuke i kruške". Budući da je i ta naljepnica pogrešna, u kutiji je samo jedna vrsta voća; ako izvučeš jabuku, to je kutija s jabukama. Kutija označena kao "Kruške" tada ne može imati kruške (naljepnica je pogrešna) ni samo jabuke (njih si već pronašao), pa su u njoj jabuke i kruške, a u kutiji "Jabuke" su kruške. Ako izvučeš krušku, zaključuje se isto, samo obrnuto. Zanimljivost: na Veneri je dan dulji od godine. Planet se oko svoje osi okrene jednom u oko 243 zemaljska dana, a oko Sunca obiđe u oko 225 dana. Uz to se vrti unatrag u odnosu na većinu planeta, pa bi na Veneri Sunce izlazilo na zapadu i zalazilo na istoku.

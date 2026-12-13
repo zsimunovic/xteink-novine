@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-13",
+  "kartice": [
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "más / menos [mas / menos]",
+      "odgovor": "plus / minus (kod računanja; más znači i \"više\", menos \"manje\")",
+      "primjer": "Dos más tres son cinco. – Dva plus tri je pet."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "la docena [la dosena]",
+      "odgovor": "tucet, dvanaest komada",
+      "primjer": "Quiero una docena de huevos. – Želim tucet jaja."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "primero / primera",
+      "odgovor": "prvi / prva (redni broj; ispred imenice muškog roda skraćuje se u primer)",
+      "primjer": "Es mi primer día. – To je moj prvi dan."
+    },
+    {
+      "kat": "jezik",
+      "tema": "brojevi 1–20",
+      "prednja": "Kako se na španjolskom kaže \"deset\"?",
+      "odgovor": "diez [djes]",
+      "primjer": "Son las diez. – Deset je sati."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je multimodalni AI model?",
+      "odgovor": "Model koji osim teksta može primati i obrađivati i druge vrste podataka, npr. slike, zvuk ili video, te ih povezivati u jednom odgovoru."
+    },
+    {
+      "kat": "ai",
+      "prednja": "Što je OAuth token?",
+      "odgovor": "Digitalni \"ključ\" koji aplikaciji daje ograničen pristup računu bez davanja lozinke. Tko ga ukrade, može se predstavljati kao korisnik dok token ne istekne ili ne bude opozvan."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Tko su članovi skupine G20?",
+      "odgovor": "19 država s najvećim gospodarstvima, Europska unija i, od 2023., Afrička unija."
+    },
+    {
+      "kat": "znanje",
+      "prednja": "Zašto dio pravoslavnih crkava slavi Božić 7. siječnja?",
+      "odgovor": "Jer se drže julijanskog kalendara, koji za gregorijanskim kasni 13 dana, pa njihov 25. prosinca pada na naš 7. siječnja."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Što se 12. prosinca 2026. dogodilo u Bariču kraj Beograda?",
+      "odgovor": "Niz eksplozija razorio je tvornicu eksploziva Prva Iskra: najmanje 11 mrtvih i više od 1.700 ljudi zatražilo je liječničku pomoć."
+    },
+    {
+      "kat": "vijesti",
+      "prednja": "Za koje je dane Trump najavio blagdanska primirja u Ukrajini?",
+      "odgovor": "Od 31. prosinca 2026. do 2. siječnja 2027. i od 6. do 8. siječnja 2027.; Kremlj kaže da je prijedlog došao od Putina."
+    }
+  ]
+}
