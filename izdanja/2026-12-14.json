@@ -1,0 +1,126 @@
+{
+  "datum": "2026-12-14",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 12. i 13. prosinca 2026.",
+  "vrijeme": "Zagreb danas (DHMZ): od 4 do 10 °C, oblačno i osjetno toplije nego prethodnih jutara. Idućih dana (Foreca, okvirno): uto 2/8 °C, bez oborine; sri 5/8 °C, kiša.",
+  "ukratko": [
+    "Svih 20 članova Predsjedništva Domovinskog pokreta glasalo je za izlazak iz Vlade ako ona podrži spomen-park obitelji Zec na Sljemenu; Penava kaže da DP ne ruši Vladu, a Jandroković da HDZ neće pristati na ucjene.",
+    "Broj poginulih u eksplozijama u tvornici Prva Iskra u Bariču kraj Beograda porastao je na najmanje 14, a ozlijeđenih je više od 1.700.",
+    "Belgijski premijer Bart De Wever podnio je ostavku nakon što nije uspio dogovoriti proračun; vlada ostaje u tehničkom mandatu.",
+    "Danas u Trumpovu odmaralištu Doral kraj Miamija počinje summit G20; Xi Jinping stigao je u nedjelju, a večera Trumpa i Xija predviđena je za utorak.",
+    "Od utorka se, prema neslužbenim izračunima, očekuje pojeftinjenje dizela za oko 9 centi i blago poskupljenje benzina; Vlada odluku donosi danas."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "DP: uvjetni izlazak iz Vlade, Penava kaže da ne ruši Vladu",
+          "tekst": "Svih 20 članova Predsjedništva Domovinskog pokreta u dvodnevnom elektroničkom izjašnjavanju glasalo je za izlazak iz vladajuće koalicije ako Vlada podrži inicijativu Grada Zagreba, Srpskog narodnog vijeća, SDSS-a i Documente za uređenje spomen-parka obitelji Zec kod Adolfovca na Sljemenu; istu su odluku podržali i svi saborski zastupnici DP-a. Predsjednik stranke Ivan Penava u nedjelju je u Dnevniku Nove TV rekao da DP ne ide rušiti Vladu, ali da ne će dopustiti da Milorad Pupovac \"diktira tempo\", te da je Plenković premijer zahvaljujući njegovu potpisu: \"Uvažavajte nas, ako ne možete, morat ćemo se razići.\" Ministar Ante Šušnjar glasao je za uvjetni izlazak, ali je u dopisu Predsjedništvu kritizirao način glasanja, pozivajući se na članak 47. statuta prema kojem je glasanje javno.",
+          "zasto": "DP zasad nije izašao iz koalicije, ali je spor oko spomen-parka postao najozbiljnija kriza vladajuće većine u ovom mandatu.",
+          "izvor": "Dnevnik.hr, Narodno, Net.hr, Jabuka.tv, Glas Slavonije"
+        },
+        {
+          "naslov": "HDZ: nećemo pristati na ucjene",
+          "tekst": "Predsjednik Sabora Gordan Jandroković poručio je u nedjelju da ni Vlada ni HDZ neće pristati ni na kakve ucjene te da se o osjetljivim pitanjima mora razgovarati unutar većine, a ne \"solirati\" u javnosti. Izvori iz HDZ-a za Večernji list tvrde da je stranka spremna raščistiti odnose s DP-om, ali bez ultimatuma, te da DP izaziva sukob kako bi nastavio pregovore s Mostom, koji se navodno intenzivno vode. Premijer Plenković ranije je rekao da DP-u treba dati vremena i naveo tri moguća izlaza iz krize, uključujući povlačenje odluke ministra poljoprivrede ili, ako dogovora ne bude, kraj koalicije.",
+          "izvor": "Dnevnik.hr, Tportal, Večernji list"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Analitičari ističu da ni izlazak DP-a iz koalicije ne bi nužno značio pad Plenkovićeve Vlade. U središtu Zagreba do 7. siječnja vrijedi posebna adventska regulacija prometa: od petka do nedjelje od 17 sati do ponoći dio ulica oko Gajeve, Preradovićeve i Trga kralja Tomislava zatvoren je za promet, a tramvaji između Trga bana Jelačića i Glavnog kolodvora mogu od 18 do 23 sata biti privremeno obustavljeni.",
+          "izvor": "Index.hr, Zadarski list, Kronike VG"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "Barič: broj poginulih porastao na 14",
+          "tekst": "Spasioci su u nedjelju u kućama uz tvornicu eksploziva Prva Iskra u Bariču kraj Beograda pronašli još tijela, pa je broj poginulih porastao na najmanje 14, među njima vatrogasac i policajac. Prema ministru zdravstva, ozlijeđeno je najmanje 1.727 ljudi, uključujući 121 dijete. Seizmološki zavod Srbije eksploziju je zabilježio kao potres magnitude 2,8. Uzrok i dalje nije utvrđen, vlasti ne isključuju sabotažu, a pojačale su osiguranje vojnih objekata. Strahuje se da bi broj žrtava mogao još rasti.",
+          "zasto": "Riječ je o jednoj od najtežih industrijskih nesreća u regiji, a istraga o mogućoj sabotaži ima i sigurnosnu dimenziju.",
+          "izvor": "ABC News, SBS, CBC, The Washington Post"
+        },
+        {
+          "naslov": "Summit G20 u Trumpovu odmaralištu",
+          "tekst": "U Trumpovu golf-odmaralištu Doral kraj Miamija danas i sutra održava se summit skupine G20. Kineski predsjednik Xi Jinping stigao je u nedjelju, a s Trumpom će u utorak navečer imati bilateralnu večeru, četvrti susret ove godine; američki dužnosnik kaže da će se razgovarati o trgovinskom primirju koje istječe početkom siječnja. Na dnevnom redu su gospodarski rast, deregulacija i energija, a očekuje se i rasprava o Ukrajini. Rusiju predstavlja ministar vanjskih poslova Sergej Lavrov. Vijetnam će, prema izvještajima, u sklopu trgovinskog sporazuma koji bi se trebao potpisati na summitu ukinuti carine na sve američke industrijske proizvode.",
+          "izvor": "CBS Miami, The Hill, SCMP, Korea Times"
+        },
+        {
+          "naslov": "Belgija: premijer De Wever podnio ostavku",
+          "tekst": "Belgijski premijer Bart De Wever u subotu je podnio ostavku vlade nakon što pregovori o proračunu nisu uspjeli. Spor se vodi oko toga kako do 2029. smanjiti deficit za 10 milijardi eura; jedna od pet koalicijskih stranaka odbila je podržati plan s kojim su se složile ostale četiri. Kralj je prihvatio ostavku i zatražio da vlada ostane u tehničkom mandatu. Nije jasno hoće li biti novih izbora, a belgijski dužnosnik rekao je Reutersu da ostavka neće utjecati na pregovore o idućem dugoročnom proračunu EU-a.",
+          "zasto": "Ako dođe do novih izbora, sastavljanje nove vlade moglo bi potrajati mjesecima.",
+          "izvor": "AP, Reuters (ABC, Seattle Times)"
+        },
+        {
+          "naslov": "Ukrajina: zračni napadi uoči G20",
+          "tekst": "Rusija je u noći na nedjelju napala Ukrajinu sa 105 dronova, s pogocima u Odesi, Poltavi i više zapadnih i južnih oblasti, a u većini regija na snazi su redukcije struje. Zelenski kaže da je Rusija u tjedan dana lansirala oko 1.740 dronova, gotovo 1.500 bombi i više od 80 projektila te kritizira što je Rusija pozvana na G20. Prema Financial Timesu, petkov razgovor Trumpa i Zelenskog prošao je loše: Trump je dao do znanja da Ukrajina ne treba računati na nove presretače za sustave Patriot.",
+          "izvor": "US News/Reuters, Financial Times, Kyiv Independent"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Papa Lav XIV. najavio je prvih sedam novih kardinala, među njima njujorškog nadbiskupa Ronalda Hicksa te nadbiskupe Pariza i Westminstera; kardinalske šešire dobit će 22. veljače 2027. Novi izraelski ministar vanjskih poslova Yair Lapid u vladi Gadija Eisenkota preuzeo je dužnost, vratio veleposlanika u Madrid i najavio ponovno otvaranje veleposlanstva u Dublinu. Umro je bivši kanadski premijer Paul Martin, u 88. godini. Indija i Kanada zaključile su pregovore o trgovinskom sporazumu tijekom Modijeva posjeta Ottawi.",
+          "izvor": "NPR, America Magazine, Times of Israel, AP"
+        }
+      ]
+    },
+    {
+      "naziv": "Ekonomija i financije",
+      "clanci": [
+        {
+          "naslov": "Gorivo: dizel bi od utorka mogao pojeftiniti 9 centi",
+          "tekst": "Prema neslužbenim izračunima, od utorka, 15. prosinca, Eurosuper 95 mogao bi stajati oko 1,57 eura po litri, dva centa više nego sada, dok bi Eurodizel pojeftinio devet centi, na 1,67 eura, a plavi dizel na 1,10 eura. Konačnu odluku Vlada donosi danas. U Sloveniji od 15. prosinca prestaje privremena nulta stopa ekološke naknade na gorivo, koja se vraća na 30,85 eura po toni, što može podići cijene na slovenskim crpkama.",
+          "zasto": "Pojeftinjenje dizela izravno se osjeti u troškovima prijevoza, a vozači uz slovensku granicu mogli bi izgubiti razlog za tankanje preko granice.",
+          "izvor": "Net.hr, Lika-Express, Buco, Nafta.hr"
+        },
+        {
+          "naslov": "Infobip očekuje 2,77 milijardi dolara prihoda",
+          "tekst": "Hrvatska tehnološka tvrtka Infobip za 2026. očekuje prihod od 2,77 milijardi dolara, oko 20 posto više nego lani, a sličan rast predviđa i za 2027. Izvršni direktor i suosnivač Silvio Kutić rekao je novinarima da su plan za ovu godinu već premašili za 140 milijuna dolara, kao i ciljeve profitabilnosti. Tvrtka ima oko 3.700 zaposlenih u Hrvatskoj i svijetu.",
+          "izvor": "Hrportfolio"
+        },
+        {
+          "naslov": "Bitcoin ispod 50.000 dolara, AI infrastruktura pod pritiskom",
+          "tekst": "Bitcoin se od početka prosinca kreće oko i ispod 50.000 dolara, prvi put od 2024.; analitičari pad povezuju sa strahom od probijanja kriptografije nakon što je američka NSA pozvala na prelazak na postkvantnu kriptografiju, a cijena je gotovo 60 posto niža od rekorda iz listopada 2025. Dionice Della u petak su pale oko 7 posto nakon što je njegov klijent Nscale obustavio gradnju kampusa podatkovnih centara Monarch u Zapadnoj Virginiji, prema izvještajima zbog problema s financiranjem.",
+          "zasto": "Oba su pada znak nervoze ulagača oko AI-ja, od sigurnosti do financiranja golemih podatkovnih centara.",
+          "izvor": "Yahoo Finance, The Motley Fool, FX Leaders, Aitoolly"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Zagrebačka burza odobrila je uvrštenje dionica trgovačkog lanca Tommy na Službeno tržište, a dionica je tog dana porasla gotovo pet posto. Dionica Končara dosegnula je rekordnih 914 eura.",
+          "izvor": "Hrportfolio"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "Anthropic zabranio korištenje Claudea za probijanje kriptografije",
+          "tekst": "Anthropic je promijenio pravila korištenja Claudea: zabranjen je razvoj novih ili poboljšanih metoda za probijanje široko korištene kriptografije i rješavanje matematičkih problema na kojima počiva njezina sigurnost. Dopušteno ostaje dodavanje enkripcije u aplikacije, razvoj kvantnih algoritama koji nisu kriptografski i traženje grešaka u kriptografskom kodu. Prema izvještajima, odluka je uslijedila nakon što su modeli Anthropica i OpenAI-ja pronašli slabosti u internetskoj kriptografiji; tvrtke nisu navele koje su algoritme posrijedi. Anthropic procjenjuje da će zaštitne mjere utjecati na manje od 0,006 posto sesija.",
+          "zasto": "Prvi put AI tvrtka izričito ograničava istraživanje kriptografije, što pokazuje koliko su moćni modeli postali u matematici i sigurnosti.",
+          "izvor": "Claude changelog, The Hacker News, PBS, The Next Web"
+        },
+        {
+          "naslov": "HashiCorp: HCP Terraform i dalje ugašen nakon upada",
+          "tekst": "HashiCorp je 9. prosinca objavio da je otkrio neovlašteni pristup svojoj usluzi HCP Terraform, nakon sumnjivih aktivnosti u sustavima za kontinuiranu integraciju, i obustavio rad usluge, koja je i dalje nedostupna bez najavljenog roka povratka. Pogođen je manji broj korisnika, koji su obaviješteni izravno; samostalno instalirani alati poput Terraforma, Vaulta i Consula nisu pogođeni. Prema izvještajima, ukradeni su i HashiCorpovi ključevi za potpisivanje izdanja te tokeni za Artifactory i Terraform Registry. Stručnjaci savjetuju pripremu za promjenu pristupnih podataka i provjeru dnevnika aktivnosti.",
+          "zasto": "HCP Terraform čuva pristupne podatke za oblačnu infrastrukturu tisuća tvrtki, a o incidentu raspravlja i IT zajednica na Hacker Newsu.",
+          "izvor": "The Hacker News, DevOps.com, Aikido, HashiCorp HCSEC-2026-64"
+        },
+        {
+          "naslov": "Val upada: zrakoplovne tvrtke i oglasnici",
+          "tekst": "Wizz Air javlja da je neovlaštena strana pristupila e-adresama korisnika i hashevima lozinki. Poljska grupa vlasnik LOT-a potvrdila je napad na vanjskog pružatelja usluge koji obrađuje reklamacije putnika, a Jet2 kaže da je napad na platnu tvrtku Apexx pogodio oko 75.000 njegovih korisnika. Oglasnik Gumtree javlja da su kopirani imena, e-adrese, dio brojeva telefona i hashevi lozinki, ali ne i podaci o karticama. Prema neslužbenim izvještajima, napadači su probili i američko Kibernetičko zapovjedništvo.",
+          "zasto": "Tko leti Wizz Airom, trebao bi promijeniti lozinku i paziti na lažne e-poruke koje se predstavljaju kao zrakoplovna tvrtka.",
+          "izvor": "Security Affairs, The Cyber Sec Guru, BleepingComputer"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Google je, prema Forbesu, obustavio suradnju s tvrtkom Mercor, koja označava podatke za treniranje AI-ja i kojoj je Google jedan od najvećih klijenata; nijedna strana to nije potvrdila.",
+          "izvor": "TechCrunch, Forbes"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Pojam dana – tehnička vlada: kad premijer podnese ostavku, vlada obično ne nestaje odmah, nego na zahtjev šefa države ostaje u tzv. tehničkom mandatu dok se ne sastavi nova. Takva vlada obavlja tekuće poslove, plaća račune i predstavlja državu, ali u pravilu ne pokreće velike nove politike ni reforme. Upravo je to sada slučaj u Belgiji, gdje je kralj prihvatio ostavku Barta De Wevera i zatražio da vlada nastavi raditi. Belgija drži i neslužbeni rekord: 2010. i 2011. bila je 541 dan bez redovne vlade."
+  }
+}

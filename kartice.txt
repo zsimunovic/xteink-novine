@@ -1,4 +1,4 @@
-D|2026-12-13
+D|2026-12-14
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -615,3 +615,47 @@ C|2026-12-13-10
 K|vijesti
 P|Za koje je dane Trump najavio blagdanska primirja u Ukrajini?
 O|Od 31. prosinca 2026. do 2. siječnja 2027. i od 6. do 8. siječnja 2027.; Kremlj kaže da je prijedlog došao od Putina.
+C|2026-12-14-01
+K|jezik
+P|el lunes
+O|ponedjeljak (dani u tjednu pišu se malim slovom)
+E|Hoy es lunes. – Danas je ponedjeljak.
+C|2026-12-14-02
+K|jezik
+P|el martes
+O|utorak
+E|El martes trabajo en casa. – U utorak radim od kuće.
+C|2026-12-14-03
+K|jezik
+P|el miércoles [el mjerkoles]
+O|srijeda
+E|Nos vemos el miércoles. – Vidimo se u srijedu.
+C|2026-12-14-04
+K|jezik
+P|Kako se na španjolskom kaže "dvadeset"?
+O|veinte [bejnte]
+E|Tengo veinte euros. – Imam dvadeset eura.
+C|2026-12-14-05
+K|ai
+P|Što je kriptoanaliza?
+O|Grana kriptografije koja proučava kako probiti ili oslabiti šifre, tj. doći do sadržaja ili ključa bez ovlaštenja. Koristi se i za provjeru koliko je neka šifra sigurna.
+C|2026-12-14-06
+K|ai
+P|Što je označavanje podataka (data labeling) u AI-ju?
+O|Ljudi (često stručnjaci) primjerima dodaju oznake ili ocjene, npr. što je na slici ili koji je odgovor bolji, kako bi se na njima trenirali i provjeravali AI modeli.
+C|2026-12-14-07
+K|znanje
+P|Koja su tri službena jezika Belgije?
+O|Nizozemski, francuski i njemački.
+C|2026-12-14-08
+K|znanje
+P|Koliko dugo je Belgija 2010.–2011. bila bez redovne vlade?
+O|541 dan, što se često navodi kao svjetski rekord za demokratsku državu.
+C|2026-12-14-09
+K|vijesti
+P|Zašto je belgijski premijer Bart De Wever podnio ostavku 12. prosinca 2026.?
+O|Koalicija se nije uspjela dogovoriti o proračunu, tj. kako do 2029. smanjiti deficit za 10 milijardi eura; vlada ostaje u tehničkom mandatu.
+C|2026-12-14-10
+K|vijesti
+P|Koliko je novih kardinala Lav XIV. najavio 13. prosinca 2026. i kada ih imenuje?
+O|Sedam, među njima njujorškog nadbiskupa Ronalda Hicksa; kardinalske šešire dobit će 22. veljače 2027.

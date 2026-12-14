@@ -1,0 +1,15 @@
+{
+  "datum": "2026-12-14",
+  "kartice": [
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "el lunes", "odgovor": "ponedjeljak (dani u tjednu pišu se malim slovom)", "primjer": "Hoy es lunes. – Danas je ponedjeljak."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "el martes", "odgovor": "utorak", "primjer": "El martes trabajo en casa. – U utorak radim od kuće."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "el miércoles [el mjerkoles]", "odgovor": "srijeda", "primjer": "Nos vemos el miércoles. – Vidimo se u srijedu."},
+    {"kat": "jezik", "tema": "brojevi 1–20", "prednja": "Kako se na španjolskom kaže \"dvadeset\"?", "odgovor": "veinte [bejnte]", "primjer": "Tengo veinte euros. – Imam dvadeset eura."},
+    {"kat": "ai", "prednja": "Što je kriptoanaliza?", "odgovor": "Grana kriptografije koja proučava kako probiti ili oslabiti šifre, tj. doći do sadržaja ili ključa bez ovlaštenja. Koristi se i za provjeru koliko je neka šifra sigurna."},
+    {"kat": "ai", "prednja": "Što je označavanje podataka (data labeling) u AI-ju?", "odgovor": "Ljudi (često stručnjaci) primjerima dodaju oznake ili ocjene, npr. što je na slici ili koji je odgovor bolji, kako bi se na njima trenirali i provjeravali AI modeli."},
+    {"kat": "znanje", "prednja": "Koja su tri službena jezika Belgije?", "odgovor": "Nizozemski, francuski i njemački."},
+    {"kat": "znanje", "prednja": "Koliko dugo je Belgija 2010.–2011. bila bez redovne vlade?", "odgovor": "541 dan, što se često navodi kao svjetski rekord za demokratsku državu."},
+    {"kat": "vijesti", "prednja": "Zašto je belgijski premijer Bart De Wever podnio ostavku 12. prosinca 2026.?", "odgovor": "Koalicija se nije uspjela dogovoriti o proračunu, tj. kako do 2029. smanjiti deficit za 10 milijardi eura; vlada ostaje u tehničkom mandatu."},
+    {"kat": "vijesti", "prednja": "Koliko je novih kardinala Lav XIV. najavio 13. prosinca 2026. i kada ih imenuje?", "odgovor": "Sedam, među njima njujorškog nadbiskupa Ronalda Hicksa; kardinalske šešire dobit će 22. veljače 2027."}
+  ]
+}
