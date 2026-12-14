@@ -95,9 +95,10 @@ Mijenjaj ovu datoteku ako želiš promijeniti što ulazi u novine.
     prirode ili tehnologije. Počni s "Zanimljivost: ".
   - srijeda i subota: **Mozgalica** – kratka zagonetka ili logički zadatak koji se može riješiti
     u glavi. Počni s "Mozgalica: ". Rješenje se NE daje isti dan.
-  - četvrtak: **Preporuka za čitanje** – jedna knjiga ili duži članak vezan uz neku temu dana,
-    s jednom rečenicom zašto. Počni s "Preporuka za čitanje: ". Preporuči samo djela za koja si
-    siguran da postoje (autor i naslov).
+  - četvrtak: **Na današnji dan** – jedan zanimljiv događaj koji se dogodio na današnji datum
+    u nekoj ranijoj godini, po mogućnosti iz hrvatske povijesti ili povijesti tehnologije i
+    znanosti, u 2–3 rečenice. Počni s "Na današnji dan, <godina>.: ". Samo događaji čiji su
+    datum i godina sigurni; ako nisi siguran, uzmi drugi događaj. Ne ponavljaj prijašnje.
   - **Dan nakon mozgalice** (četvrtak i nedjelja): na početak teksta dodaj "Rješenje jučerašnje
     mozgalice: …" (pročitaj jučerašnje izdanje u `izdanja/`), pa tek onda današnji sadržaj.
   Polje `autor` koristi samo ako navodiš citat.
