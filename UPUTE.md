@@ -67,6 +67,16 @@ Mijenjaj ovu datoteku ako želiš promijeniti što ulazi u novine.
   dolazi veća promjena (snijeg, jaka kiša, jak vjetar ili bura, pad ili porast temperature za
   5 °C ili više, prvi mraz, upozorenje), istakni je. Ako Open-Meteo nije dostupan, uzmi
   podatke s meteo.hr (DHMZ) web pretragom. Cijelo polje `vrijeme` neka ostane do dvije rečenice.
+- **Tjedni prilozi u rubrici "Tehnologija i AI"** (zaseban članak, ispred "Ukratko"):
+  - **utorak – AI savjet tjedna:** naslov "AI savjet tjedna: <tema>". Jedan praktičan savjet
+    za Claude, ChatGPT, Gemini ili AI alate za programiranje (npr. kako napisati bolji
+    zahtjev, korisna nova funkcija, kako provjeriti odgovor). 3–5 rečenica, konkretno, s
+    primjerom. Samo funkcije za koje si siguran da postoje; ako je vezano uz novost iz
+    vijesti, navedi izvor. Ne ponavljaj prijašnje savjete (pogledaj izdanja u `izdanja/`).
+  - **subota – Kako to radi:** naslov "Kako to radi: <tehnologija>". Jednostavno
+    objašnjenje tehnologije iz svakodnevice (npr. 5G, e-ink zaslon, GPS, beskontaktno
+    plaćanje, šifriranje u WhatsAppu), 4–6 rečenica, bez žargona. Samo provjerljive
+    činjenice; ne ponavljaj prijašnje teme.
 - **Danas u Sesvetama:** ako postoji nešto što danas ili sutra mijenja svakodnevicu u
   Sesvetama (zatvorena cesta ili obilazak, izmjena ZET-ove linije za Sesvete, radovi, veći
   događaj, odvoz glomaznog otpada), stavi to kao stavku u `ukratko` koja počinje sa
