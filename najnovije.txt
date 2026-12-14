@@ -2,7 +2,7 @@ D|2026-12-14
 N|Jutarnji pregled
 R|Vijesti od 12. i 13. prosinca 2026.
 V|Zagreb danas (DHMZ): od 4 do 10 °C, oblačno i osjetno toplije nego prethodnih jutara. Idućih dana (Foreca, okvirno): uto 2/8 °C, bez oborine; sri 5/8 °C, kiša.
-G|2026-12-14T05:11:59Z
+G|2026-12-14T12:21:25Z
 U|Svih 20 članova Predsjedništva Domovinskog pokreta glasalo je za izlazak iz Vlade ako ona podrži spomen-park obitelji Zec na Sljemenu; Penava kaže da DP ne ruši Vladu, a Jandroković da HDZ neće pristati na ucjene.
 U|Broj poginulih u eksplozijama u tvornici Prva Iskra u Bariču kraj Beograda porastao je na najmanje 14, a ozlijeđenih je više od 1.700.
 U|Belgijski premijer Bart De Wever podnio je ostavku nakon što nije uspio dogovoriti proračun; vlada ostaje u tehničkom mandatu.

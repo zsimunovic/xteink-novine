@@ -84,23 +84,21 @@ Mijenjaj ovu datoteku ako želiš promijeniti što ulazi u novine.
 
 ## Postupak
 
-1. `python3 -m pip install -q --ignore-installed pillow` (u oblaku je sistemski Pillow
-   pokvaren za python3; obični `pip install` instalira za krivu verziju Pythona).
-2. `python3 skupi_vijesti.py > /tmp/vijesti.txt` – skupi RSS vijesti iz zadnjih ~26 sati
+1. `python3 skupi_vijesti.py > /tmp/vijesti.txt` – skupi RSS vijesti iz zadnjih ~26 sati
    (već filtrira MasterChef, sport i lifestyle) i vremensku prognozu za Zagreb.
    Ako neki izvor ne radi, skripta ga preskoči. Ako ih ne radi većina (npr. greška 403
    "no rule or network setting allows this host"), nadopuni vijesti web pretragom i u
    završnom izvještaju navedi koje domene treba dopustiti u mrežnim postavkama okruženja.
-3. Pročitaj `/tmp/vijesti.txt` i odaberi najvažnije vijesti prema profilu. Spoji istu vijest
+2. Pročitaj `/tmp/vijesti.txt` i odaberi najvažnije vijesti prema profilu. Spoji istu vijest
    iz više izvora u jedan članak. Za svaku rubriku stavi 3–6 članaka ("Zagreb i Sesvete" 2–4); manje važne skupi u
    zadnji članak rubrike s naslovom "Ukratko".
-4. Napiši `izdanja/GGGG-MM-DD.json` (današnji datum, Europe/Zagreb) po uzoru na
+3. Napiši `izdanja/GGGG-MM-DD.json` (današnji datum, Europe/Zagreb) po uzoru na
    postojeća izdanja. Polja:
    - `datum`, `naslov` ("Jutarnji pregled"), `razdoblje` (npr. "Vijesti od 24. studenoga 2026.")
    - `vrijeme` – jedna rečenica o vremenu u Zagrebu
    - `ukratko` – 5 najvažnijih stvari, po jedna rečenica
    - `rubrike` – lista `{naziv, clanci: [{naslov, tekst, zasto?, izvor}]}`
    - `zanimljivost` – `{tekst, autor?}`
-5. `python3 napravi_epub.py izdanja/GGGG-MM-DD.json`
-6. `python3 napravi_katalog.py` (index.html i najnovije.txt za InkApp; OPDS se više ne generira)
-7. Commit ("Izdanje GGGG-MM-DD") i push na `main`.
+4. `python3 napravi_katalog.py` (složi `najnovije.txt` koji InkApp preuzima; EPUB i naslovnice
+   se više ne rade)
+5. Commit ("Izdanje GGGG-MM-DD") i push na `main`.
