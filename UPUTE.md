@@ -17,19 +17,31 @@ Mijenjaj ovu datoteku ako želiš promijeniti što ulazi u novine.
      Burze, kriptovalute i poslovanje tvrtki ne stavljaj (hrvatske IT tvrtke idu u
      "Tehnologija i AI").
   2. **Svijet** – geopolitika, EU, SAD, ratovi, veliki događaji.
-  3. **Zagreb i Sesvete** – kratka rubrika, 2–4 članka, sve vijesti iz Zagreba idu ovdje
-     (ne u "Hrvatska"):
-     - **Sesvete** (čitatelj tamo živi): radovi i zatvorene ceste, promet i ZET-ove linije
-       prema Sesvetama, Vijeće gradske četvrti Sesvete, škole i vrtići, nova gradnja,
-       komunalni problemi, važni događaji. Naslov počinje sa "Sesvete: ".
-     - **Zagreb**: Gradska skupština i gradonačelnik, ZET i promet (izmjene linija, radovi,
-       zatvaranja), komunalne usluge i cijene (voda, odvoz otpada, parking), gradnja, važni
-       događaji i upozorenja (npr. nestanak vode ili struje, poplave).
-     - Praktično prvo: što mijenja svakodnevicu (promet, cijene, radovi) ima prednost pred
-       izjavama i politikom.
-     Ako taj dan nema ništa iz Sesveta, rubrika je samo Zagreb; ako nema ništa važno ni iz
-     Zagreba, stavi 1–2 kratke vijesti ili izostavi rubriku. Sesvete i Zagreb traži i web
-     pretragom ("Sesvete" uz datum, zagreb.hr, zagreb.info, sesvete-danas.hr, ZET obavijesti).
+  3. **Zagreb i Sesvete** – kratka rubrika, 2–4 članka, sve lokalne vijesti idu ovdje
+     (ne u "Hrvatska"). Redoslijed važnosti:
+     1. **Prekid vode ili struje u čitateljevu kvartu** (vidi "Upozorenje za kvart" niže).
+     2. **Cestovni promet** – najvažnije: radovi, zatvorene ceste i obilasci, nove regulacije
+       prometa, veće gužve i nesreće u Sesvetama i na glavnim cestama između Sesveta i
+       ostatka Zagreba. Za ostatak Zagreba samo veća zatvaranja i radovi koji traju danima.
+     3. **ZET samo kad se tiče Sesveta** – izmjene, skraćenja ili obustave linija koje voze
+       u Sesvete ili kroz njih. ZET-ove promjene u drugim dijelovima grada ne stavljaj.
+     4. Ostalo iz Sesveta (Vijeće gradske četvrti, škole, vrtići, gradnja) i iz Zagreba samo
+       ono što je stvarno veliko (npr. odluka Skupštine koja mijenja cijene za sve građane).
+     Naslov počinje sa "Sesvete: " ili "Zagreb: ". Ako nema ništa važno, 1–2 kratke vijesti
+     ili izostavi rubriku. Lokalne vijesti traži i web pretragom ("Sesvete" uz datum,
+     zagreb.info, sesvete-danas.hr, zet.hr obavijesti, HAK stanje na cestama).
+
+     **Upozorenje za kvart (ne smije se promašiti):** svaki dan provjeri najavljene prekide
+     za čitateljev kvart i ulice (navedeni su u tekstu dnevnog zadatka, ne u repozitoriju):
+     - struja: HEP ODS, planirana isključenja za Elektru Zagreb (hep.hr/ods),
+     - voda: Vodoopskrba i odvodnja Zagreb (vio.hr), obavijesti o prekidima isporuke vode.
+     Ako je prekid najavljen za danas ili idućih nekoliko dana i odnosi se na čitateljev kvart
+     ili ulicu, onda: (a) **prva stavka u `ukratko`** počinje sa "UPOZORENJE: " (npr.
+     "UPOZORENJE: Sesvete, ulica X – bez struje u utorak 16. 12. od 8 do 14 sati."),
+     (b) prvi članak rubrike "Zagreb i Sesvete" s naslovom "UPOZORENJE: bez struje/vode …"
+     i točnim datumom, satima i ulicama iz obavijesti. Ako nema najave, ništa ne piši. Ako
+     stranice HEP-a ili ViO-a nisu bile dostupne, to navedi u završnom izvještaju (ne u
+     novinama), da se ne stekne lažni dojam da prekida nema.
   4. **Tehnologija i AI** – posebno:
      - AI alati i modeli (Claude, GPT, Gemini…) i AI regulativa
      - gadgeti
