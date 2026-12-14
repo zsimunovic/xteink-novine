@@ -12,13 +12,24 @@ Mijenjaj ovu datoteku ako želiš promijeniti što ulazi u novine.
   nagađanje ni izmišljanje: piši samo ono što stoji u izvorima.
 - **Rubrike, ovim redom:**
   1. **Hrvatska** – politika, društvo, zdravstvo, važne odluke Vlade i Sabora.
-     **Zagreb:** uvijek uvrsti i 1–2 najvažnije vijesti iz Zagreba (Gradska skupština i
-     gradonačelnik, promet i ZET, komunalne usluge i cijene, gradnja, škole i vrtići, važni
-     događaji u gradu). Svaka je zaseban članak u rubrici "Hrvatska", s naslovom koji počinje
-     sa "Zagreb: ". Ako taj dan nema ništa važno iz Zagreba, preskoči.
+     Novac samo kad izravno pogađa čitatelja (cijene goriva, struje i plina, porezi,
+     plaće i mirovine, kamate na kredite): najviše jedna rečenica u "Ukratko" rubrike.
+     Burze, kriptovalute i poslovanje tvrtki ne stavljaj (hrvatske IT tvrtke idu u
+     "Tehnologija i AI").
   2. **Svijet** – geopolitika, EU, SAD, ratovi, veliki događaji.
-  3. **Ekonomija i financije** – posebno: hrvatske tvrtke i startupi (Rimac, Infobip,
-     Zagrebačka burza…), nekretnine, kamate, mirovine, porezi, trezorci, osobne financije.
+  3. **Zagreb i Sesvete** – kratka rubrika, 2–4 članka, sve vijesti iz Zagreba idu ovdje
+     (ne u "Hrvatska"):
+     - **Sesvete** (čitatelj tamo živi): radovi i zatvorene ceste, promet i ZET-ove linije
+       prema Sesvetama, Vijeće gradske četvrti Sesvete, škole i vrtići, nova gradnja,
+       komunalni problemi, važni događaji. Naslov počinje sa "Sesvete: ".
+     - **Zagreb**: Gradska skupština i gradonačelnik, ZET i promet (izmjene linija, radovi,
+       zatvaranja), komunalne usluge i cijene (voda, odvoz otpada, parking), gradnja, važni
+       događaji i upozorenja (npr. nestanak vode ili struje, poplave).
+     - Praktično prvo: što mijenja svakodnevicu (promet, cijene, radovi) ima prednost pred
+       izjavama i politikom.
+     Ako taj dan nema ništa iz Sesveta, rubrika je samo Zagreb; ako nema ništa važno ni iz
+     Zagreba, stavi 1–2 kratke vijesti ili izostavi rubriku. Sesvete i Zagreb traži i web
+     pretragom ("Sesvete" uz datum, zagreb.hr, zagreb.info, sesvete-danas.hr, ZET obavijesti).
   4. **Tehnologija i AI** – posebno:
      - AI alati i modeli (Claude, GPT, Gemini…) i AI regulativa
      - gadgeti
@@ -81,7 +92,7 @@ Mijenjaj ovu datoteku ako želiš promijeniti što ulazi u novine.
    "no rule or network setting allows this host"), nadopuni vijesti web pretragom i u
    završnom izvještaju navedi koje domene treba dopustiti u mrežnim postavkama okruženja.
 3. Pročitaj `/tmp/vijesti.txt` i odaberi najvažnije vijesti prema profilu. Spoji istu vijest
-   iz više izvora u jedan članak. Za svaku rubriku stavi 3–6 članaka; manje važne skupi u
+   iz više izvora u jedan članak. Za svaku rubriku stavi 3–6 članaka ("Zagreb i Sesvete" 2–4); manje važne skupi u
    zadnji članak rubrike s naslovom "Ukratko".
 4. Napiši `izdanja/GGGG-MM-DD.json` (današnji datum, Europe/Zagreb) po uzoru na
    postojeća izdanja. Polja:
