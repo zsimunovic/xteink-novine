@@ -67,6 +67,17 @@ Mijenjaj ovu datoteku ako želiš promijeniti što ulazi u novine.
   dolazi veća promjena (snijeg, jaka kiša, jak vjetar ili bura, pad ili porast temperature za
   5 °C ili više, prvi mraz, upozorenje), istakni je. Ako Open-Meteo nije dostupan, uzmi
   podatke s meteo.hr (DHMZ) web pretragom. Cijelo polje `vrijeme` neka ostane do dvije rečenice.
+- **Danas u Sesvetama:** ako postoji nešto što danas ili sutra mijenja svakodnevicu u
+  Sesvetama (zatvorena cesta ili obilazak, izmjena ZET-ove linije za Sesvete, radovi, veći
+  događaj, odvoz glomaznog otpada), stavi to kao stavku u `ukratko` koja počinje sa
+  "Danas u Sesvetama: " (jedna rečenica, može nabrojati 2–3 stvari). Ide odmah iza
+  eventualnog "UPOZORENJE: ", prije ostalih stavki. Ako nema ništa, izostavi je (ne piši
+  "nema ničega").
+- **Tjedni sažetak (samo nedjeljom):** zadnja rubrika izdanja zove se "Tjedan ukratko" i ima
+  jedan članak s naslovom "Pet stvari ovog tjedna": 5 najvažnijih priča iz izdanja od
+  ponedjeljka do subote (pročitaj ih u `izdanja/`), svaka u 1–2 rečenice, s ishodom ako je
+  poznat (npr. kako je završila kriza, koliko je konačno žrtava). Polje `izvor`: "Novine,
+  izdanja od <datum> do <datum>". Ne izmišljaj nastavak priče kojeg nema u izvorima.
 - **Za kraj** (polje `zanimljivost`, 3–6 rečenica). Vrsta ovisi o danu u tjednu:
   - ponedjeljak i petak: **Pojam dana** – jedan pojam iz današnjih vijesti objašnjen jednostavno
     (npr. trezorski zapisi, ransomware, inflacija jezgre). Tekst počni s "Pojam dana – <pojam>: ".
@@ -108,7 +119,8 @@ Mijenjaj ovu datoteku ako želiš promijeniti što ulazi u novine.
    postojeća izdanja. Polja:
    - `datum`, `naslov` ("Jutarnji pregled"), `razdoblje` (npr. "Vijesti od 24. studenoga 2026.")
    - `vrijeme` – jedna rečenica o vremenu u Zagrebu
-   - `ukratko` – 5 najvažnijih stvari, po jedna rečenica
+   - `ukratko` – 5 najvažnijih stvari, po jedna rečenica (plus eventualno "UPOZORENJE: " i
+     "Danas u Sesvetama: " na početku)
    - `rubrike` – lista `{naziv, clanci: [{naslov, tekst, zasto?, izvor}]}`
    - `zanimljivost` – `{tekst, autor?}`
 4. `python3 napravi_katalog.py` (složi `najnovije.txt` koji InkApp preuzima; EPUB i naslovnice
