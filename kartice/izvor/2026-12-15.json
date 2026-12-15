@@ -1,0 +1,15 @@
+{
+  "datum": "2026-12-15",
+  "kartice": [
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "el jueves [el hueves]", "odgovor": "četvrtak", "primjer": "El jueves trabajo en casa. – U četvrtak radim od kuće."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "el viernes [el bjernes]", "odgovor": "petak", "primjer": "Hoy es viernes. – Danas je petak."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "el sábado [el sabado]", "odgovor": "subota", "primjer": "El sábado voy al cine. – U subotu idem u kino."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "Kako se na španjolskom kaže \"ponedjeljak\"?", "odgovor": "el lunes", "primjer": "El lunes empiezo a las ocho. – U ponedjeljak počinjem u osam."},
+    {"kat": "ai", "prednja": "Što je kontekstni prozor (context window) jezičnog modela?", "odgovor": "Najveća količina teksta, mjerena u tokenima, koju model može uzeti u obzir odjednom: upit, priložene dokumente, dosadašnji razgovor i vlastiti odgovor."},
+    {"kat": "ai", "prednja": "Što je \"halucinacija\" kod jezičnih modela?", "odgovor": "Kad model samouvjereno navede netočnu ili izmišljenu informaciju (npr. nepostojeći izvor ili citat) koja zvuči uvjerljivo."},
+    {"kat": "znanje", "prednja": "Koje su stalne članice Vijeća sigurnosti UN-a?", "odgovor": "Pet država s pravom veta: SAD, Rusija, Kina, Ujedinjena Kraljevina i Francuska."},
+    {"kat": "znanje", "prednja": "Koja je najveća pustinja na svijetu?", "odgovor": "Antarktika (pustinja je svako područje s vrlo malo oborina). Najveća vruća pustinja je Sahara."},
+    {"kat": "vijesti", "prednja": "Koji je motiv novih euronovčanica koje je ECB odabrao u prosincu 2026.?", "odgovor": "\"Rijeke i ptice\". Nove novčanice trebale bi biti u optjecaju početkom 2030-ih."},
+    {"kat": "vijesti", "prednja": "Koju novu kaznu uvode izmjene Kaznenog zakona o kojima Sabor glasa 15. 12. 2026.?", "odgovor": "Doživotni zatvor. Uvodi se i novo kazneno djelo teškog uništavanja okoliša (ekocid)."}
+  ]
+}

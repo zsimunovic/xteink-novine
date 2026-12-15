@@ -1,4 +1,4 @@
-D|2026-12-14
+D|2026-12-15
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -659,3 +659,47 @@ C|2026-12-14-10
 K|vijesti
 P|Koliko je novih kardinala Lav XIV. najavio 13. prosinca 2026. i kada ih imenuje?
 O|Sedam, među njima njujorškog nadbiskupa Ronalda Hicksa; kardinalske šešire dobit će 22. veljače 2027.
+C|2026-12-15-01
+K|jezik
+P|el jueves [el hueves]
+O|četvrtak
+E|El jueves trabajo en casa. – U četvrtak radim od kuće.
+C|2026-12-15-02
+K|jezik
+P|el viernes [el bjernes]
+O|petak
+E|Hoy es viernes. – Danas je petak.
+C|2026-12-15-03
+K|jezik
+P|el sábado [el sabado]
+O|subota
+E|El sábado voy al cine. – U subotu idem u kino.
+C|2026-12-15-04
+K|jezik
+P|Kako se na španjolskom kaže "ponedjeljak"?
+O|el lunes
+E|El lunes empiezo a las ocho. – U ponedjeljak počinjem u osam.
+C|2026-12-15-05
+K|ai
+P|Što je kontekstni prozor (context window) jezičnog modela?
+O|Najveća količina teksta, mjerena u tokenima, koju model može uzeti u obzir odjednom: upit, priložene dokumente, dosadašnji razgovor i vlastiti odgovor.
+C|2026-12-15-06
+K|ai
+P|Što je "halucinacija" kod jezičnih modela?
+O|Kad model samouvjereno navede netočnu ili izmišljenu informaciju (npr. nepostojeći izvor ili citat) koja zvuči uvjerljivo.
+C|2026-12-15-07
+K|znanje
+P|Koje su stalne članice Vijeća sigurnosti UN-a?
+O|Pet država s pravom veta: SAD, Rusija, Kina, Ujedinjena Kraljevina i Francuska.
+C|2026-12-15-08
+K|znanje
+P|Koja je najveća pustinja na svijetu?
+O|Antarktika (pustinja je svako područje s vrlo malo oborina). Najveća vruća pustinja je Sahara.
+C|2026-12-15-09
+K|vijesti
+P|Koji je motiv novih euronovčanica koje je ECB odabrao u prosincu 2026.?
+O|"Rijeke i ptice". Nove novčanice trebale bi biti u optjecaju početkom 2030-ih.
+C|2026-12-15-10
+K|vijesti
+P|Koju novu kaznu uvode izmjene Kaznenog zakona o kojima Sabor glasa 15. 12. 2026.?
+O|Doživotni zatvor. Uvodi se i novo kazneno djelo teškog uništavanja okoliša (ekocid).
