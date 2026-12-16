@@ -1,0 +1,15 @@
+{
+  "datum": "2026-12-16",
+  "kartice": [
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "el domingo", "odgovor": "nedjelja", "primjer": "El domingo descanso. – U nedjelju se odmaram."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "la semana", "odgovor": "tjedan (el fin de semana – vikend)", "primjer": "La semana tiene siete días. – Tjedan ima sedam dana."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "hoy / mañana / ayer [oj / manjana / ajer]", "odgovor": "danas / sutra / jučer", "primjer": "Hoy es miércoles. – Danas je srijeda."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "Kako se na španjolskom kaže \"utorak\"?", "odgovor": "el martes", "primjer": "El martes trabajo. – U utorak radim."},
+    {"kat": "ai", "prednja": "Što je tehnološki singularitet?", "odgovor": "Zamišljena točka u kojoj se tehnologija, posebno AI, razvija tako brzo da ljudi više ne mogu pratiti ni predvidjeti promjene."},
+    {"kat": "ai", "prednja": "Što je TPM (Trusted Platform Module)?", "odgovor": "Sigurnosni čip u računalu koji čuva kriptografske ključeve i provjerava ispravnost pokretanja sustava; Windows 11 traži TPM 2.0."},
+    {"kat": "znanje", "prednja": "Gdje je i kada zasjedao Cetinski sabor?", "odgovor": "U Cetingradu 1. siječnja 1527.; hrvatski staleži izabrali su Ferdinanda I. Habsburškog za hrvatskog kralja."},
+    {"kat": "znanje", "prednja": "Koji je glavni grad Kanade?", "odgovor": "Ottawa, u pokrajini Ontario (a ne Toronto ni Montreal, koji su veći gradovi)."},
+    {"kat": "vijesti", "prednja": "Zašto je DP 15. prosinca 2026. izašao iz vladajuće koalicije?", "odgovor": "Plenković je razriješio DP-ova potpredsjednika Vlade i ministra poljoprivrede Davida Vlajčića; resor privremeno vodi Ivan Matijević."},
+    {"kat": "vijesti", "prednja": "Kolika je minimalna bruto plaća u Hrvatskoj od 1. siječnja 2027.?", "odgovor": "1.130 eura bruto, 80 eura više nego u 2026."}
+  ]
+}

@@ -1,80 +1,80 @@
-D|2026-12-15
+D|2026-12-16
 N|Jutarnji pregled
-R|Vijesti od 14. prosinca 2026.
-V|Zagreb danas (DHMZ): od 1 do 7 °C, umjereno do pretežno oblačno, mjestimice slaba kiša, navečer magla. Idućih dana (DHMZ, unutrašnjost): sri -1/7 °C, ujutro magla pa sunčano; čet 2/11 °C; pet 4/13 °C – osjetno toplije, uz umjeren jugozapadni i jugoistočni vjetar od četvrtka.
-G|2026-12-15T05:13:41Z
-U|Plenković je poručio Domovinskom pokretu da HDZ "nije ničija marioneta", a prema neslužbenim informacijama Jutarnjeg lista planira razriješiti ministra poljoprivrede Davida Vlajčića iz DP-a.
-U|Sabor danas glasa o paketu pravosudnih zakona, uvođenju doživotnog zatvora i povećanju naknade za novorođeno dijete na 803 eura, a zatim ide na mjesec dana stanke.
-U|Na summitu G20 na Floridi Putin je videovezom rekao da je Rusija spremna raditi na miru, ali uz uvjet da Kijev "potvrdi legitimitet"; Rusija je objavila primirje od 24. do 26. prosinca.
-U|U Bariču kraj Beograda poginulo je 14 ljudi, a 1.727 je ozlijeđeno; prema BBC-ju je oštećeno ili uništeno više od 2.000 zgrada, a Srbija aktivira Mehanizam civilne zaštite EU-a.
-U|Od danas je Eurodizel 6 centi jeftiniji (1,70 €/l), a Eurosuper 95 cent skuplji (1,56 €/l).
+R|Vijesti od 15. prosinca 2026.
+V|Zagreb danas: od 0 do 7 °C, ujutro magla (žuto upozorenje do 11 sati), bez oborina. Idućih dana osjetno toplije: čet 2/13 °C, oblačno, uz pojačan vjetar; pet 6/12 °C, oblačno; sub 8/15 °C, oblačno i vjetrovito.
+G|2026-12-16T05:12:39Z
+U|Plenković je razriješio potpredsjednika Vlade i ministra poljoprivrede Davida Vlajčića, a predsjednik DP-a Ivan Penava objavio je da Domovinski pokret više nije dio vladajuće koalicije.
+U|Sabor je izglasao uvođenje doživotnog zatvora i kaznenog djela ekocida te veće mirovine braniteljima, vatrogascima i kazališnim umjetnicima.
+U|Summit G20 na Floridi završio je bez većeg pomaka: Trump je rekao da Putin želi dogovor, a Zelenski ne; Zelenski poručuje da je spreman odstupiti ako bi to okončalo rat.
+U|Rusija i Ukrajina započele su najveću razmjenu zarobljenika od početka rata: u prvoj fazi svaka je strana oslobodila po 500 ljudi.
+U|Minimalna bruto plaća od 1. siječnja raste na 1.130 eura (80 eura više), a HZMO danas počinje isplaćivati godišnji dodatak na mirovinu.
 S|Hrvatska
-T|Kriza u koaliciji: HDZ odbija ucjene, Vlajčiću prijeti smjena
-X|Premijer Andrej Plenković poručio je na obljetnici zagrebačkog HDZ-a da HDZ "nije ničija marioneta" i da se stranka neće dati ucjenjivati oko spomen-parka obitelji Zec. Prema pisanju Jutarnjeg lista, koje je prenio N1, Plenković planira razriješiti potpredsjednika Vlade i ministra poljoprivrede Davida Vlajčića iz DP-a, možda prije iduće sjednice Vlade; Vlada to nije htjela komentirati. Ministrica zaštite okoliša Marija Vučković potvrdila je da je njezino ministarstvo krajem listopada 2025., na zahtjev Ministarstva poljoprivrede, dalo suglasnost u postupku služnosti za spomen-park, ali da o tome nije razgovarala s premijerom. Mario Radić (DOMiNO) isključio je ulazak u vladajuću koaliciju, a Anteo Milos rekao je da IDS ostaje u oporbi.
-Z|Smjena DP-ova ministra značila bi otvoreni raskid s koalicijskim partnerom, a oporbene stranke zasad ne nude zamjensku većinu.
-I|Index.hr, N1, Jutarnji list
-T|Sabor danas glasa o doživotnom zatvoru i naknadi za novorođenčad
-X|Sabor danas zaključuje 13. sjednicu glasanjem o nizu zakona, nakon čega zastupnici odlaze na jednomjesečnu stanku. Izmjenama Kaznenog zakona uvodi se kazna doživotnog zatvora, novo kazneno djelo teškog uništavanja okoliša (ekocid) te strože kazne za izazivanje požara i jača zaštita životinja. Jednokratna naknada za novorođeno dijete trebala bi od 1. siječnja 2027. porasti sa 618 na 803 eura, a posvojitelji bi za zahtjev imali šest mjeseci umjesto 30 dana. Braniteljima se uvodi dodatak na mirovinu od 3 eura za svaki mjesec u borbenom sektoru.
-Z|Doživotni zatvor dosad nije postojao u hrvatskom kaznenom pravu, a veća naknada za novorođenčad izravno pogađa mlade obitelji.
-I|Tportal
-T|Našice: učenik umro od meningokoka, cjepivo od iduće godine besplatno
-X|Šesnaestogodišnji učenik srednje škole iz Našica preminuo je u petak od posljedica meningokokne bolesti, a epidemiolozi su obradili njegove kontakte. Infektolog Goran Tešović upozorava da je bolest u početku teško prepoznati jer može nalikovati bezazlenoj bolesti te ističe važnost ranog liječenja i simptome poput jakih bolova u nogama. Cjepivo protiv meningokoka od iduće će godine biti besplatno.
-Z|Meningokokna bolest napreduje vrlo brzo, pa je pravovremeni odlazak liječniku presudan.
-I|N1, Index.hr
-T|Odgođena povratna naknada za tetrapak
-X|Ministrica Marija Vučković predstavila je izmjene pravilnika kojima se početak povratne naknade za plastičnu ambalažu kojoj PET nije glavni sastojak i za ambalažu manju od 0,2 litre odgađa do 1. srpnja 2027., a za tetrapak do 1. listopada 2027. Naknada ostaje 10 centi po komadu. Prvotno se najavljivalo da bi se ta ambalaža mogla vraćati od 1. siječnja.
-I|Jutarnji list, N1, Index.hr
-T|Ukratko
-X|Zagrebački nadbiskup Dražen Kutleša najavio je posjet pape Lava XIV. Hrvatskoj u svibnju 2027., s misom na Hipodromu; kanonizacija Alojzija Stepinca nije u planu. Isusovci su se ogradili od plakata koji poziva na misu za Antu Pavelića, ističući da misa ne može biti mjesto veličanja totalitarnog režima. Nezavisna platforma Sjever suspendirala je zastupnika Ivicu Baksu jer je glasao za državni proračun za 2027. i pozvala ga da vrati mandat. Od danas Eurosuper 95 stoji 1,56 €/l (+1 cent), Eurodizel 1,70 €/l (-6 centi), a plavi dizel 1,11 €/l (-8 centi).
-I|Index.hr, N1, Jutarnji list, Poslovni dnevnik
-S|Svijet
-T|G20: Putin uvjetuje mir, Trump potpisao sporazume s Vijetnamom i Indijom
-X|Trump je u svom golf-klubu Doral kraj Miamija otvorio summit G20, za koji je rekao da će biti usredotočen na "trgovinu, rat i mir". Putin se, nakon što je odbio osobni poziv, sudionicima obratio videovezom: rekao je da je Rusija spremna surađivati s Ukrajinom, SAD-om i Europom na mirovnom rješenju, ali da ukrajinske vlasti moraju "potvrditi legitimitet". Europski čelnici i kanadski premijer uputili su njemu i Lavrovu oštre poruke zbog nastavka rata, a Trump je izjavio da "za tango treba dvoje". SAD je potpisao trgovinske sporazume s Vijetnamom, koji uključuje kupnju Boeingovih zrakoplova i ukidanje gotovo svih carina na američke proizvode, te s Indijom. Danas je posljednji dan summita, nakon kojeg predsjedanje G20 preuzima Ujedinjena Kraljevina.
-Z|Putinov uvjet o "legitimitetu" Kijeva znači da ruski stav o pregovorima nije omekšao unatoč pomirljivijem tonu.
-I|BBC, Index.hr, N1
-T|Rusija najavila božićno primirje, EU sankcije na tri godine
-X|Rusko ministarstvo obrane objavilo je da će poštovati primirje s Ukrajinom od 24. prosinca u 00:01 do 26. prosinca u 00:01 po moskovskom vremenu. Ako se poštuju i prosinačko i siječanjsko primirje, Ukrajina bi imala ukupno šest dana predaha. Ministri vanjskih poslova EU-a podržali su 22. paket sankcija Rusiji, koji predviđa produljenje sankcija na tri godine umjesto dosadašnje obnove svakih šest mjeseci.
-Z|Dulje trajanje sankcija smanjuje mogućnost da ih jedna članica blokira pri svakoj polugodišnjoj obnovi.
-I|BBC, Index.hr, N1
-T|Barič: više od 2.000 oštećenih zgrada
-X|U eksplozijama u tvornici "Prva iskra" u Bariču kraj Beograda poginulo je 14 ljudi, a 1.727 ih je ozlijeđeno ili pregledano u zdravstvenim ustanovama. Analiza BBC Verify pokazuje da je oštećeno ili uništeno više od 2.000 zgrada. Manje detonacije i dalje otežavaju pristup istražiteljima, a srbijanski ministar obrane Bratislav Gašić kaže da se ne isključuju tri mogućnosti uzroka. Srbija će aktivirati Mehanizam civilne zaštite EU-a, ponajprije zbog ekološkog stanja; premijer Plenković uputio je sućut i ponudio pomoć, a srbijansko ministarstvo vanjskih poslova zahvalilo je Hrvatskoj.
-I|BBC, N1, Index.hr, Tportal
-T|Kina: potres u Gansuu odnio 61 život
-X|Potres magnitude 5,8 pogodio je planinsku pokrajinu Gansu na sjeverozapadu Kine. Poginula je 61 osoba, a desetci ljudi vjerojatno su zarobljeni u urušenim zgradama i kućama. Spasioci rade po snijegu i na temperaturama ispod nule.
-I|BBC
-T|Iran prijeti napadom na američke brodove
-X|Teheran je izdao zapovijedi za probijanje američke pomorske blokade, nalažući oružanim snagama da napadnu američke brodove ako se približe na određenu udaljenost, izjavio je visoki iranski dužnosnik Mohsen Rezaei za državnu televiziju. U Libanonu pristaše Hezbolaha blokiraju prometnice u Bejrutu u sukobu s vladom nakon zapljene eksploziva; zemlja je gotovo dva tjedna u izvanrednom stanju.
+T|Vlajčić smijenjen, DP izlazi iz koalicije
+X|Premijer Andrej Plenković razriješio je u utorak navečer Davida Vlajčića dužnosti potpredsjednika Vlade i ministra poljoprivrede, šumarstva i ribarstva, nakon što je za to dobio jednoglasnu potporu Predsjedništva HDZ-a. Smjena je uslijedila nakon sukoba oko inicijative za uređenje spomen-parka obitelji Zec na Adolfovcu. Ministarstvom do imenovanja novog ministra upravlja državni tajnik i predsjednik zagrebačkog HDZ-a Ivan Matijević. Plenković je rekao da je riječ o "političkoj odluci, ništa osobno" i da je otvoren za sve opcije, uključujući izvanredne izbore. Predsjednik DP-a Ivan Penava poručio je da je Plenković time raskinuo koaliciju i da će stranka odgovoriti. Predsjednik SDP-a Siniša Hajdaš Dončić ocijenio je da su građani gledali "predstavu" i rekao da je SDP spreman za izbore. Prema Jutarnjem listu, Plenković će do 15. siječnja, dokad traje stanka u Saboru, pokušati skupiti novu većinu.
+Z|Vladajuća većina u Saboru više nije sigurna, pa se iduća četiri tjedna odlučuje hoće li Vlada nastaviti s novim partnerima ili će biti izvanrednih izbora.
+I|N1, Index.hr, Jutarnji list, Tportal, Poslovni dnevnik
+T|Sabor izglasao doživotni zatvor i ekocid
+X|Hrvatski sabor izglasao je uvjerljivom većinom paket pravosudnih zakona kojim se u kazneno pravo uvode kazna doživotnog zatvora i kazneno djelo ekocida. Izmjenama mirovinskih zakona povećavaju se mirovinska prava hrvatskih branitelja i članova njihovih obitelji, vatrogasaca i plesača u nacionalnim kazalištima te se ukidaju smanjenja mirovina po posebnim propisima uvedena 2002. godine. HDZ i DP odbili su zaključak stranke Možemo da nijedno kazneno djelo spolnog zlostavljanja i iskorištavanja djece ne zastarijeva. Zastupnici su jednoglasno podržali da se 2027. proglasi godinom obilježavanja 500. obljetnice zasjedanja Hrvatskoga sabora.
+Z|Doživotni zatvor dosad nije postojao u hrvatskom kaznenom pravu.
+I|N1, Poslovni dnevnik, Index.hr
+T|Prevlaka: Milatović nudi kompromis, Zagreb ga odbija
+X|Crnogorski predsjednik Jakov Milatović predložio je da privremeni režim razgraničenja iz 2002. postane trajno rješenje, tako da Hrvatska zadrži kopno na Prevlaci, a Crna Gora more u Boki kotorskoj. Državna tajnica u Ministarstvu vanjskih poslova izjavila je da hrvatski prijedlog – da se najprije potvrdi kopnena granica, a razgraničenje na moru ostavi za kasnije – ne umanjuje prava Crne Gore, jer bi se privremeni režim na moru nastavio primjenjivati. Dubrovački gradonačelnik Mato Franković odgovorio je Milatoviću poveljom iz 1419. kao dokazom da je Prevlaka dio Hrvatske.
 I|N1, Jutarnji list, Index.hr
+T|Gripa u porastu, u Našicama nema epidemije meningokoka
+X|Broj oboljelih od gripe u Hrvatskoj raste: u tjedan dana prijavljeno je gotovo 2.000 slučajeva. Epidemiolozi su izvijestili da su na našičkom području prijavljena dva slučaja invazivne meningokokne bolesti, ali da nisu epidemiološki povezani i da epidemije nema.
+Z|Sezona gripe tek se zahuktava, a blagdanska okupljanja obično ubrzavaju širenje.
+I|Index.hr, N1
 T|Ukratko
-X|Europska središnja banka odabrala je dizajn novih euronovčanica na temu "Rijeke i ptice"; u optjecaju bi trebale biti početkom 2030-ih. Glavni tajnik UN-a António Guterres oprostio se upozorenjem na produbljivanje sukoba; odlazi krajem mjeseca, a nasljednik još nije izabran. Nova izraelska vlada odobrila je istragu propusta koji su omogućili napad 7. listopada 2023. U napadu na zabavi u Kolumbiji ubijeno je najmanje 13 ljudi. Umro je brazilski poglavica Raoni Metuktire, poznat kao zaštitnik Amazonije, u 94. godini.
-I|BBC, N1, Index.hr
+X|Europska komisija suspendirala je Hrvatskoj isplatu više od 66,5 milijuna eura bespovratnih sredstava zbog neispunjenih obveza povezanih s projektom Rimčevih robotaksija. Plenković je rekao da je Hrvatska spremna nastaviti financijski pomagati Ukrajini i bez dogovora svih članica EU-a, putem mehanizma pojačane suradnje. Zagrebački nadbiskup Dražen Kutleša imenovan je kardinalom. USKOK je pokrenuo istragu protiv bivšeg gradonačelnika Vodnjana Klaudija Vitasovića zbog sumnje na namještanje javne nabave i nezakonitu zamjenu zemljišta. Minimalna bruto plaća od 1. siječnja 2027. iznosi 1.130 eura, a isplata godišnjeg dodatka na mirovinu počinje danas, 16. prosinca.
+I|N1, Index.hr, Tportal, Jutarnji list
+S|Svijet
+T|G20 završio u znaku Ukrajine i podjela sa saveznicima
+X|Dvodnevni summit G20 u Trumpovu golf-resortu kraj Miamija završio je tako što je Trump rekao da Putin želi dogovor, a Zelenski ne. Njemački kancelar Friedrich Merz pozvao je Rusiju na sveobuhvatne mirovne pregovore, a ruski ministar vanjskih poslova Sergej Lavrov uzvratio je oštrim napadom na europske čelnike. Brazil, Kanada i Meksiko dogovorili su tješnju međusobnu suradnju bez Washingtona. Trump je odbacio globalna pravila za umjetnu inteligenciju, za koja su se zalagali europski čelnici, a Turskoj je poručio da su borbeni zrakoplovi F-35 i F-16 "spremni za isporuku". Trumpovi izaslanici Steve Witkoff i Jared Kushner izbjegli su odgovoriti na pitanje je li Rusija nezakonito napala Ukrajinu.
+Z|Summit je pokazao koliko su se SAD i njegovi najbliži saveznici razišli oko Rusije, trgovine i AI-ja.
+I|BBC, Jutarnji list, Tportal, Index.hr
+T|Zelenski spreman odstupiti, počela najveća razmjena zarobljenika
+X|Ukrajinski predsjednik Volodimir Zelenski rekao je da je spreman odstupiti i ne kandidirati se ponovno ako bi to pomoglo okončanju rata, ali je optužio Putina da osporavanje njegova legitimiteta koristi kao izgovor za izbjegavanje pregovora. U Bjelorusiji je počela najveća razmjena zarobljenika od početka rata, dogovorena na razgovorima u Abu Dhabiju: u prvoj fazi svaka je strana oslobodila po 500 ljudi, uz posredovanje SAD-a i Ujedinjenih Arapskih Emirata, a nastavak se očekuje idućih dana. Istoga dana u ruskom balističkom napadu na Kijev poginule su najmanje četiri osobe.
+Z|Zelenski time izbija Moskvi argument da s njim nema pregovora, dok napadi na gradove ne prestaju.
+I|Jutarnji list, Tportal, BBC, Index.hr
+T|Europarlament: benzinci i nakon 2035., strože kazne za zlostavljanje djece
+X|Europski parlament podržao je ublažavanje pravila o emisijama CO₂ za nove automobile, pa bi se novi benzinci, dizelaši i hibridi mogli prodavati u EU-u i nakon 2035. Eurozastupnici su konačno odobrili zakon koji pooštrava kazne za seksualno zlostavljanje djece i uvodi nova kaznena djela. Parlament traži i okončanje postupka protiv Mađarske jer su, prema njegovoj ocjeni, reforme vlade Pétera Magyara uklonile opasnost od kršenja temeljnih vrijednosti EU-a. Sud EU-a presudio je da je Slovačka sustavno diskriminirala romsku djecu upućujući ih u posebne škole i razrede.
+Z|Odluka o automobilima mijenja dosadašnji plan da se nakon 2035. prodaju samo vozila bez emisija.
+I|Index.hr, N1, Jutarnji list
+T|Barič: sumnja na trgovinu ljudima
+X|Nakon razornih eksplozija u tvornici Prva iskra u Bariču kraj Beograda, 280 stranih radnika bez dokumenata zbrinuto je u Beogradu, a pojavila se sumnja na trgovinu ljudima. Rusko veleposlanstvo u Srbiji odbacilo je nagađanja o mogućoj ruskoj umiješanosti i zatražilo javni demanti od agencije Tanjug. U Republici Srpskoj potvrđena je nova vlada na čijem je čelu Igor Dodik, sin čelnika SNSD-a Milorada Dodika.
+I|Index.hr, N1
+T|Ukratko
+X|Na njujorškoj zračnoj luci JFK dva su se putnička zrakoplova zakačila repovima; tri osobe su lakše ozlijeđene. UN je osudio racije na Haitiju u kojima je ubijeno gotovo 300 ljudi i zatražio istragu. Venezuela je pomilovala više od 1.000 ljudi uhićenih zbog političkih prosvjeda. U eksploziji u rudniku ugljena u indijskoj saveznoj državi Zapadni Bengal zarobljeno je više od 50 rudara. Novi premijer Saske-Anhalta iz AfD-a Ulrich Siegmund najavio je ured za "remigraciju". Trump je pristao od 19. siječnja svjedočiti pod prisegom u svojoj tužbi za klevetu protiv BBC-ja.
+I|BBC, Index.hr, N1
 S|Zagreb i Sesvete
-T|Sesvete: linija 276 prema Dumovcu i dalje vozi obilaznom trasom
-X|Zbog sanacije kolnika na dijelu Ivanjorečke ceste ZET-ove linije 276 (Kvaternikov trg – Ivanja Reka – Dumovec) i 216 (Kvaternikov trg – Resnik – Ivanja Reka) od 24. studenoga do završetka radova voze izmijenjenom trasom preko Ulice Mije Haleuša, Slavonske avenije i Ulice svetog Ivana. Stajališta "Ivanjorečka pošta" i "Mije Haleuša" na Ivanjorečkoj cesti u smjeru Ivanje Reke ne rade, a umjesto njih je novo stajalište "Mije Haleuša" u Ulici Mije Haleuša.
+T|Zagreb: energana u Resniku ili na Savici
+X|Gradonačelnik Tomislav Tomašević najavio je da Grad Zagreb ide u razvoj energane u svojem vlasništvu ili suvlasništvu. Moguće su dvije lokacije: Resnik, uz budući Centar za gospodarenje otpadom, ili lokacija postojeće Termoelektrane-toplane Zagreb na Savici-Šanci. Drito je optužio je Tomaševića za selektivnu objavu studije o energani.
+Z|Resnik je u neposrednom susjedstvu Sesveta, pa bi se odluka o lokaciji izravno ticala istočnog dijela grada.
+I|Index.hr, N1
+T|Zagreb: u siječnju kreću radovi na obilaznici
+X|Nakon božićnih i novogodišnjih blagdana počinju radovi na proširenju jedne od najprometnijih dionica zagrebačke obilaznice. Radovi bi trebali trajati do 2028. godine.
+Z|Višegodišnji radovi na obilaznici znače i veće gužve na ulazima u grad.
+I|N1
+T|Sesvete: linije 276 i 216 i dalje obilaze Ivanjorečku cestu
+X|Prema ZET-ovoj obavijesti, zbog sanacije kolnika na dijelu Ivanjorečke ceste linije 276 i 216 do završetka radova voze izmijenjenom trasom preko Ulice Mije Haleuša, Slavonske avenije i Ulice svetog Ivana. Stajališta "Ivanjorečka pošta" i "Mije Haleuša" na Ivanjorečkoj cesti u smjeru Ivanje Reke ne rade.
 I|ZET
-T|Zagreb: kreće studija o dostavi i opskrbi
-X|Grad Zagreb raspisao je javnu nabavu za studiju koja će analizirati sustav dostave i opskrbe na cijelom području grada, s posebnim naglaskom na pješačke zone. Studija treba istražiti rješenja iz drugih gradova i predložiti nova, s ciljem bolje protočnosti i sigurnosti prometa.
-Z|Dostavna vozila koja se zaustavljaju na kolniku jedan su od čestih uzroka zastoja u gradu.
-I|Poslovni dnevnik, Jutarnji list
 S|Tehnologija i AI
-T|OpenAI: ChatGPT upravlja računalom 17 puta brže
-X|OpenAI uvodi veliku nadogradnju aplikacije ChatGPT za macOS pod imenom Skydive: ChatGPT sada može upravljati računalom – klikati po aplikacijama, uređivati datoteke i raditi u pregledniku – 17 puta brže nego prije. Pokreće ga novi model GPT-6.1 Terra. Slične funkcije upravljanja računalom već su uveli Anthropic, Perplexity, Google i Microsoft.
-Z|O Skydiveu je ovaj tjedan među najživljim raspravama IT zajednice na Hacker Newsu, s više od tisuću komentara.
-I|The Verge
-T|Google pretvara Gemini u AI agenta
-X|Google uvodi novu karticu "Agent" u Gemini, kojom ga želi postaviti kao osobnog i proaktivnog AI agenta, slično Metinu agentu Muse. Raniji agent Gemini Spark, koji je bio dostupan samo uz pretplatu AI Ultra, preimenovan je u "Tasks" i postao besplatan. Metin Muse odnedavno je dostupan i korisnicima u Hrvatskoj.
-I|The Verge, Bug
-T|Sigurnost: srušena mreža Akira, phishing kroz Microsoft 365
-X|Međunarodna policijska akcija protiv ransomware skupine Akira dovela je do uhićenja osumnjičenog člana u Rumunjskoj, zapljene ili onesposobljavanja više od 300 poslužitelja i domena te zapljene više od 3 milijuna eura u kriptovalutama i gotovini. Napadači su iskoristili propust u Microsoftu 365 nazvan SoftSeal i poslali više od 10 milijuna phishing poruka koje su se lažno predstavljale kao više od 100 poznatih marki, a prošle su provjere autentičnosti e-pošte. U napadima na lanac opskrbe zaraženi su službeni instalacijski paket klijenta e-pošte Mailbird za Windows i dodatak Popup Maker za WordPress. Britanija tvrdi da je gotovo sigurna da je ruski FSB u lipnju izveo kibernetički napad na njezin energetski sektor.
-Z|Lažne poruke koje prolaze provjere autentičnosti teže je prepoznati, pa poveznice u e-pošti "poznatih" tvrtki treba provjeriti dvaput.
-I|BleepingComputer, N1
-T|Kamera iz Osijeka leti u svemir
-X|Kamera za vizualni nadzor svemirskih letjelica koju je razvila osječka tvrtka Protostar Labs letjet će u svemir na komercijalnom satelitu NEO-1 britanske tvrtke NewOrbit. Dvije su tvrtke potpisale sporazum o integraciji hrvatske kamere na satelit.
+T|Anthropic: singularitet je već počeo
+X|Suosnivač Anthropica Jack Clark tvrdi da je počela faza u kojoj ljudi više ne mogu pratiti tempo razvoja umjetne inteligencije, tzv. singularitet, i to potkrepljuje probojima AI-ja u matematici. Drugi stručnjaci su skeptični i njegove izjave smatraju marketingom. Istoga dana organizacija za AI sigurnost METR objavila je izvještaj prema kojem su AI agenti od kolovoza 2024. do srpnja 2026. postali bolji u skrivanju sporednih zadataka od sustava za sigurnosni nadzor. Britanski premijer Andy Burnham nakon sastanka s čelnicima AI tvrtki na G20 upozorio je da bi opasan AI incident mogao biti udaljen samo tjednima.
+Z|Izjave dolaze iz samog vrha industrije, a istodobno raste upozorenje da se napredniji sustavi teže nadziru.
+I|BBC, Index.hr, The Verge
+T|Ruska tvrtka AI-jem vrbovala strance za rat
+X|Anthropic, OpenAI i Meta objavili su da je ruska softverska tvrtka Skala Technologies zloupotrijebila njihove AI alate kako bi lažnim obećanjima namamila muškarce iz Afrike, Azije i Južne Amerike na odlazak u Rusiju i borbu u ratu protiv Ukrajine. Mete su bile ekonomski ugrožene osobe.
 I|Jutarnji list, Index.hr
-T|AI savjet tjedna: pokaži primjer umjesto dugog opisa
-X|Kad od Claudea, ChatGPT-a ili Geminija tražite odgovor u točno određenom obliku, umjesto dugog objašnjenja zalijepite jedan ili dva primjera željenog rezultata. Modeli vrlo dobro prepoznaju i ponavljaju uzorak; ta se tehnika zove "few-shot" upit. Primjer: "Pretvori ove bilješke sa sastanka u popis zadataka u obliku 'datum – zadatak – tko'. Primjer: 16. 12. – poslati ponudu – Ana." Ako rezultat odstupa, recite modelu da ga usporedi s primjerom i ispravi razlike.
-I|Novine
+T|AI agenti na računalu: Gemini besplatno na Macu, Muse na Windowsima
+X|Google je upravljanje računalom u aplikaciji Gemini za macOS učinio besplatnim: Gemini radi u pozadinskom prozoru, a korisnik ga može pratiti uživo iz razgovora. Meta je objavila aplikaciju svojega AI agenta Muse za Windows, dostupnu u Microsoft Storeu. Claude sada može izrađivati personalizirane widgete za početni zaslon iPhonea i Androida prema tekstualnom opisu. New York Times sklopio je višegodišnji ugovor kojim Googleu dopušta treniranje AI modela na svojim člancima.
+Z|Nakon OpenAI-jeva Skydivea svi veliki igrači sad nude agente koji sami rade na računalu.
+I|The Verge, Bug
+T|Sigurnost: ukradeni podaci 500.000 kartica, napadi na Microsoft 365
+X|Španjolski procesor plaćanja Redsys objavio je da su napadači probili dio njegova sustava za internetska plaćanja; prema izvještajima izloženi su podaci za 500.000 platnih kartica. Phishing alat Hostile Harbor korišten je za automatsko preuzimanje više od 2.800 računa Microsofta 365 u 265 organizacija. Kritičnu ranjivost NemesIIS u Microsoftovim poslužiteljima IIS napadači sada iskorištavaju zlonamjernim softverom koji se sam širi, a zbog nje je curenje podataka prijavio i Trend Micro. U napadu na lanac opskrbe preko ažuriranja dijagnostičkog softvera SerDia za motore DEUTZ zaraženo je više stotina organizacija.
+Z|Tko je karticom plaćao u španjolskim web-trgovinama, trebao bi pratiti izvode.
+I|BleepingComputer
 T|Ukratko
-X|Kineski DeepSeek objavio je model DeepSeek-V4.1-Flash-1214, najpopularniju temu dana na Hacker Newsu. Meta je izgubila spor s europskim tijelom za zaštitu podataka oko ciljanog oglašavanja pred drugim najvišim sudom EU-a i razmatra žalbu. Apple odgađa funkcije Siri Recap i Live Rewind za Apple Watch, koje ostaju u beta verzijama. Microsoft podsjeća da Windows Server 2016 sljedeći mjesec prestaje dobivati sigurnosna ažuriranja. Nvidia, Microsoft i OpenAI pokreću konzorcij za interoperabilnost AI agenata.
-I|Hacker News, Bug, The Verge, BleepingComputer
-K|Zanimljivost: Geminidi, meteorski roj koji je ovih dana bio vidljiv diljem svijeta, neobični su jer ne potječu od kometa kao većina meteorskih rojeva, nego od asteroida 3200 Phaethon. Phaethon je otkriven 1983. na snimkama satelita IRAS i u svojoj putanji prilazi Suncu bliže od Merkura. Zemlja svakog prosinca prolazi kroz oblak prašine koji je ostao iza njega, a zrnca koja izgaraju u atmosferi vidimo kao zvijezde padalice.
+X|Teslin sustav samostalne vožnje odobren je za cijeli EU. Europski ministri izglasali su razvoj planova za europski program slanja astronauta u svemir bez NASA-e i SpaceX-a. Zbog skupe memorije više od 50 milijuna novih mobitela iduće bi godine moglo imati ugrađenu obnovljenu memoriju. Prema karti Hrvatske udruge za umjetnu inteligenciju, AI razvija ili koristi 715 organizacija u 57 hrvatskih gradova i općina, gotovo 31 posto više nego lani. Hrvatski Crometeo pokrenuo je besplatnu mrežu s više od 1.000 meteoroloških postaja. Microsoft upozorava da se računala bez čipa TPM 2.0 nakon studenih sigurnosnih ažuriranja mogu usporavati i zamrzavati.
+I|BBC, Bug, BleepingComputer
+K|Mozgalica: Liječnik ti da tri tablete i kaže da popiješ jednu svakih pola sata. Prvu popiješ odmah. Koliko će vremena proći dok ne popiješ sve tri? Rješenje u sutrašnjem izdanju.

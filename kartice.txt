@@ -1,4 +1,4 @@
-D|2026-12-15
+D|2026-12-16
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -703,3 +703,47 @@ C|2026-12-15-10
 K|vijesti
 P|Koju novu kaznu uvode izmjene Kaznenog zakona o kojima Sabor glasa 15. 12. 2026.?
 O|Doživotni zatvor. Uvodi se i novo kazneno djelo teškog uništavanja okoliša (ekocid).
+C|2026-12-16-01
+K|jezik
+P|el domingo
+O|nedjelja
+E|El domingo descanso. – U nedjelju se odmaram.
+C|2026-12-16-02
+K|jezik
+P|la semana
+O|tjedan (el fin de semana – vikend)
+E|La semana tiene siete días. – Tjedan ima sedam dana.
+C|2026-12-16-03
+K|jezik
+P|hoy / mañana / ayer [oj / manjana / ajer]
+O|danas / sutra / jučer
+E|Hoy es miércoles. – Danas je srijeda.
+C|2026-12-16-04
+K|jezik
+P|Kako se na španjolskom kaže "utorak"?
+O|el martes
+E|El martes trabajo. – U utorak radim.
+C|2026-12-16-05
+K|ai
+P|Što je tehnološki singularitet?
+O|Zamišljena točka u kojoj se tehnologija, posebno AI, razvija tako brzo da ljudi više ne mogu pratiti ni predvidjeti promjene.
+C|2026-12-16-06
+K|ai
+P|Što je TPM (Trusted Platform Module)?
+O|Sigurnosni čip u računalu koji čuva kriptografske ključeve i provjerava ispravnost pokretanja sustava; Windows 11 traži TPM 2.0.
+C|2026-12-16-07
+K|znanje
+P|Gdje je i kada zasjedao Cetinski sabor?
+O|U Cetingradu 1. siječnja 1527.; hrvatski staleži izabrali su Ferdinanda I. Habsburškog za hrvatskog kralja.
+C|2026-12-16-08
+K|znanje
+P|Koji je glavni grad Kanade?
+O|Ottawa, u pokrajini Ontario (a ne Toronto ni Montreal, koji su veći gradovi).
+C|2026-12-16-09
+K|vijesti
+P|Zašto je DP 15. prosinca 2026. izašao iz vladajuće koalicije?
+O|Plenković je razriješio DP-ova potpredsjednika Vlade i ministra poljoprivrede Davida Vlajčića; resor privremeno vodi Ivan Matijević.
+C|2026-12-16-10
+K|vijesti
+P|Kolika je minimalna bruto plaća u Hrvatskoj od 1. siječnja 2027.?
+O|1.130 eura bruto, 80 eura više nego u 2026.
