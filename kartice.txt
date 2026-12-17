@@ -1,4 +1,4 @@
-D|2026-12-16
+D|2026-12-17
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -747,3 +747,47 @@ C|2026-12-16-10
 K|vijesti
 P|Kolika je minimalna bruto plaća u Hrvatskoj od 1. siječnja 2027.?
 O|1.130 eura bruto, 80 eura više nego u 2026.
+C|2026-12-17-01
+K|jezik
+P|el mes
+O|mjesec (dio godine); los meses – mjeseci
+E|Un año tiene doce meses. – Godina ima dvanaest mjeseci.
+C|2026-12-17-02
+K|jezik
+P|enero, febrero, marzo [enero, febrero, marso]
+O|siječanj, veljača, ožujak (mjeseci se pišu malim slovom)
+E|Mi cumpleaños es en marzo. – Rođendan mi je u ožujku.
+C|2026-12-17-03
+K|jezik
+P|abril, mayo, junio [abril, majo, hunjo]
+O|travanj, svibanj, lipanj
+E|En mayo hace buen tiempo. – U svibnju je lijepo vrijeme.
+C|2026-12-17-04
+K|jezik
+P|Kako se na španjolskom kaže "srijeda"?
+O|el miércoles [el mjerkoles]
+E|El miércoles voy al cine. – U srijedu idem u kino.
+C|2026-12-17-05
+K|ai
+P|Što je ranjivost nultog dana (zero-day)?
+O|Sigurnosni propust koji napadači iskorištavaju prije nego što proizvođač za njega izda zakrpu, pa branitelji imaju "nula dana" za pripremu.
+C|2026-12-17-06
+K|ai
+P|Što je vatrozid (firewall)?
+O|Uređaj ili program koji prema pravilima propušta ili blokira mrežni promet između interne mreže i interneta.
+C|2026-12-17-07
+K|znanje
+P|Koji je kemijski simbol za zlato?
+O|Au, od latinske riječi aurum; atomski broj zlata je 79.
+C|2026-12-17-08
+K|znanje
+P|Koja je najmanja država na svijetu?
+O|Vatikan, s površinom od oko 0,44 km², okružen Rimom.
+C|2026-12-17-09
+K|vijesti
+P|Tko je u prosincu 2026. izabran za novog predsjednika ESB-a?
+O|Španjolac Pablo Hernández de Cos.
+C|2026-12-17-10
+K|vijesti
+P|Koliko je ratnih zarobljenika razmijenjeno 15. i 16. prosinca 2026.?
+O|Više od 2.000, u Bjelorusiji – najveća razmjena Rusije i Ukrajine od početka rata.

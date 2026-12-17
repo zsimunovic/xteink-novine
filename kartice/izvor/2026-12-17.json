@@ -1,0 +1,15 @@
+{
+  "datum": "2026-12-17",
+  "kartice": [
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "el mes", "odgovor": "mjesec (dio godine); los meses – mjeseci", "primjer": "Un año tiene doce meses. – Godina ima dvanaest mjeseci."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "enero, febrero, marzo [enero, febrero, marso]", "odgovor": "siječanj, veljača, ožujak (mjeseci se pišu malim slovom)", "primjer": "Mi cumpleaños es en marzo. – Rođendan mi je u ožujku."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "abril, mayo, junio [abril, majo, hunjo]", "odgovor": "travanj, svibanj, lipanj", "primjer": "En mayo hace buen tiempo. – U svibnju je lijepo vrijeme."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "Kako se na španjolskom kaže \"srijeda\"?", "odgovor": "el miércoles [el mjerkoles]", "primjer": "El miércoles voy al cine. – U srijedu idem u kino."},
+    {"kat": "ai", "prednja": "Što je ranjivost nultog dana (zero-day)?", "odgovor": "Sigurnosni propust koji napadači iskorištavaju prije nego što proizvođač za njega izda zakrpu, pa branitelji imaju \"nula dana\" za pripremu."},
+    {"kat": "ai", "prednja": "Što je vatrozid (firewall)?", "odgovor": "Uređaj ili program koji prema pravilima propušta ili blokira mrežni promet između interne mreže i interneta."},
+    {"kat": "znanje", "prednja": "Koji je kemijski simbol za zlato?", "odgovor": "Au, od latinske riječi aurum; atomski broj zlata je 79."},
+    {"kat": "znanje", "prednja": "Koja je najmanja država na svijetu?", "odgovor": "Vatikan, s površinom od oko 0,44 km², okružen Rimom."},
+    {"kat": "vijesti", "prednja": "Tko je u prosincu 2026. izabran za novog predsjednika ESB-a?", "odgovor": "Španjolac Pablo Hernández de Cos."},
+    {"kat": "vijesti", "prednja": "Koliko je ratnih zarobljenika razmijenjeno 15. i 16. prosinca 2026.?", "odgovor": "Više od 2.000, u Bjelorusiji – najveća razmjena Rusije i Ukrajine od početka rata."}
+  ]
+}
