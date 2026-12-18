@@ -1,4 +1,4 @@
-D|2026-12-17
+D|2026-12-18
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -791,3 +791,47 @@ C|2026-12-17-10
 K|vijesti
 P|Koliko je ratnih zarobljenika razmijenjeno 15. i 16. prosinca 2026.?
 O|Više od 2.000, u Bjelorusiji – najveća razmjena Rusije i Ukrajine od početka rata.
+C|2026-12-18-01
+K|jezik
+P|julio, agosto, septiembre [hulio, agosto, septjembre]
+O|srpanj, kolovoz, rujan
+E|En agosto voy a la playa. – U kolovozu idem na plažu.
+C|2026-12-18-02
+K|jezik
+P|octubre, noviembre, diciembre [oktubre, nobjembre, disjembre]
+O|listopad, studeni, prosinac
+E|La Navidad es en diciembre. – Božić je u prosincu.
+C|2026-12-18-03
+K|jezik
+P|¿Qué día es hoy? [ke dia es oj]
+O|Koji je danas dan? (odgovor: Hoy es viernes – Danas je petak)
+E|¿Qué día es hoy? – Hoy es viernes. – Koji je danas dan? – Danas je petak.
+C|2026-12-18-04
+K|jezik
+P|Kako se na španjolskom kaže "četvrtak"?
+O|el jueves [el hueves]
+E|El jueves trabajo en casa. – U četvrtak radim od kuće.
+C|2026-12-18-05
+K|ai
+P|Što je "destilacija" (distillation) AI modela?
+O|Postupak u kojem manji model (učenik) uči oponašati odgovore većeg modela (učitelja), pa je brži i jeftiniji uz sličnu kvalitetu.
+C|2026-12-18-06
+K|ai
+P|Što je curenje podataka (data breach)?
+O|Incident u kojem neovlaštena osoba dođe do povjerljivih podataka, npr. imena, lozinki ili brojeva dokumenata korisnika neke usluge.
+C|2026-12-18-07
+K|znanje
+P|Koji je najdublji poznati dio oceana?
+O|Challengerov ponor u Marijanskoj brazdi u Tihom oceanu, dubok oko 11 km.
+C|2026-12-18-08
+K|znanje
+P|Što je veto i kako ga američki Kongres može nadglasati?
+O|Predsjednikovo odbijanje potpisa zakona; Kongres ga nadglasava dvotrećinskom većinom u oba doma, pa zakon stupa na snagu.
+C|2026-12-18-09
+K|vijesti
+P|Kolikom je kaznom EU u prosincu 2026. kaznio TikTok i zašto?
+O|1,91 milijardu eura, po Aktu o digitalnim uslugama, zbog dizajna koji stvara ovisnost (beskonačno pomicanje, autoplay).
+C|2026-12-18-10
+K|vijesti
+P|Što se 17. prosinca 2026. dogodilo sa zakonom o Epsteinovim spisima?
+O|Kongres je nadglasao Trumpov veto i zakon o objavi dodatnih Epsteinovih dokumenata stupio je na snagu.

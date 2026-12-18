@@ -1,0 +1,15 @@
+{
+  "datum": "2026-12-18",
+  "kartice": [
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "julio, agosto, septiembre [hulio, agosto, septjembre]", "odgovor": "srpanj, kolovoz, rujan", "primjer": "En agosto voy a la playa. – U kolovozu idem na plažu."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "octubre, noviembre, diciembre [oktubre, nobjembre, disjembre]", "odgovor": "listopad, studeni, prosinac", "primjer": "La Navidad es en diciembre. – Božić je u prosincu."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "¿Qué día es hoy? [ke dia es oj]", "odgovor": "Koji je danas dan? (odgovor: Hoy es viernes – Danas je petak)", "primjer": "¿Qué día es hoy? – Hoy es viernes. – Koji je danas dan? – Danas je petak."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "Kako se na španjolskom kaže \"četvrtak\"?", "odgovor": "el jueves [el hueves]", "primjer": "El jueves trabajo en casa. – U četvrtak radim od kuće."},
+    {"kat": "ai", "prednja": "Što je \"destilacija\" (distillation) AI modela?", "odgovor": "Postupak u kojem manji model (učenik) uči oponašati odgovore većeg modela (učitelja), pa je brži i jeftiniji uz sličnu kvalitetu."},
+    {"kat": "ai", "prednja": "Što je curenje podataka (data breach)?", "odgovor": "Incident u kojem neovlaštena osoba dođe do povjerljivih podataka, npr. imena, lozinki ili brojeva dokumenata korisnika neke usluge."},
+    {"kat": "znanje", "prednja": "Koji je najdublji poznati dio oceana?", "odgovor": "Challengerov ponor u Marijanskoj brazdi u Tihom oceanu, dubok oko 11 km."},
+    {"kat": "znanje", "prednja": "Što je veto i kako ga američki Kongres može nadglasati?", "odgovor": "Predsjednikovo odbijanje potpisa zakona; Kongres ga nadglasava dvotrećinskom većinom u oba doma, pa zakon stupa na snagu."},
+    {"kat": "vijesti", "prednja": "Kolikom je kaznom EU u prosincu 2026. kaznio TikTok i zašto?", "odgovor": "1,91 milijardu eura, po Aktu o digitalnim uslugama, zbog dizajna koji stvara ovisnost (beskonačno pomicanje, autoplay)."},
+    {"kat": "vijesti", "prednja": "Što se 17. prosinca 2026. dogodilo sa zakonom o Epsteinovim spisima?", "odgovor": "Kongres je nadglasao Trumpov veto i zakon o objavi dodatnih Epsteinovih dokumenata stupio je na snagu."}
+  ]
+}
