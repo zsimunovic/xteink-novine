@@ -1,75 +1,79 @@
-D|2026-12-18
+D|2026-12-19
 N|Jutarnji pregled
-R|Vijesti od 17. prosinca 2026.
-V|Zagreb danas: od 9 do 14 °C, oblačno, bez oborina. Idućih dana i dalje toplo, ali dolazi kiša: sub 9/15 °C, pokoji pljusak; ned 8/17 °C, pljuskovi i vjetrovito (udari do 45 km/h); pon 9/11 °C, obilna kiša (oko 22 mm).
-G|2026-12-18T05:11:11Z
-U|Plenković tvrdi da su raspad koalicije s DP-om "orkestrirali ljudi izvana" i da ministri Šušnjar i Šipić ostaju u Vladi; HDZ pregovara o novoj većini, a SDP i Možemo! traže saborsko istražno povjerenstvo.
-U|Američki Kongres nadglasao je Trumpov veto pa je zakon o objavi Epsteinovih spisa stupio na snagu.
-U|Europska komisija kaznila je TikTok rekordnih 1,91 milijardu eura zbog dizajna koji stvara ovisnost.
-U|U Vukovaru, na Priljevu, pronađena je nova sekundarna masovna grobnica iz Domovinskog rata.
-U|Europska središnja banka treći je put ove godine podigla kamatne stope, što poskupljuje kredite s promjenjivom kamatom.
+R|Vijesti od 18. prosinca 2026.
+V|Zagreb danas: pretežno oblačno uz povremenu kišu, i dalje znatno toplije od prosjeka za prosinac. Idućih dana (DHMZ, za kopno): ned 9/15 °C, kiša i umjeren južni vjetar; pon 5/14 °C, kiša, mjestimice obilna – počinje zahlađenje; uto manje oborina i daljnji pad temperature.
+G|2026-12-19T05:12:55Z
+U|HDZ slaže novu većinu bez Penave: ministar Ivan Šipić vraća se u Sabor, a on i Ante Šušnjar danas u podne govore u Banskim dvorima.
+U|Zelenski je Trumpu predložio produljenje blagdanskog primirja i nove pregovore s Rusijom u Abu Dhabiju; Rusija tvrdi da je Ukrajina napala most na Krim.
+U|Luigi Mangione osuđen je na više od 35 godina zatvora zbog ubojstva direktora UnitedHealthcarea Briana Thompsona.
+U|Njemački Bundesrat osnovao je radnu skupinu koja će ispitati može li se zabraniti krajnje desni AfD.
+U|Nacionalni CERT (NCSC-HR) upozorava da su tijekom 2026. potvrđeni napadi agentskim AI-jem na ključne sektore u Hrvatskoj.
 S|Hrvatska
-T|Plenković: Šušnjar i Šipić ostaju, HDZ slaže novu većinu
-X|Premijer Andrej Plenković izjavio je nakon sjednice Vlade da ministri Ante Šušnjar i Ivan Šipić ostaju u Vladi te da su raspad koalicije s Domovinskim pokretom, prema njegovim riječima, orkestrirali ljudi izvan DP-a. Glavni tajnik DP-a Mladen Barać optužio ga je za pokušaj "žetonizacije" DP-ovih zastupnika i ustvrdio da je stranka "spriječila puč", a Stipo Mlinarić Ćipe poručio je da su operaciju počeli SDSS i Možemo, a Plenković ju je dovršio. Zastupnica Dubravka Lipovac Pehar, za koju se nagađalo da bi mogla prijeći Plenkoviću, objavila je da ostaje u Klubu zastupnika DP-a, a nezavisni zastupnik Predrag Mišić dao je naslutiti da ostaje uz Penavu. Potpredsjednik Vlade Branko Bačić za N1 je govorio o pregovorima o novoj većini, a predsjednik SDSS-a Milorad Pupovac nije konkretno odgovorio hoće li njegova stranka podržati Vladu, ali je rekao da neće raditi ništa što bi štetilo hrvatskoj ili srpskoj politici u Hrvatskoj. Sandra Benčić (Možemo!) rekla je da su pregovori o koaliciji sa SDP-om u završnoj fazi.
-Z|O tome hoće li HDZ skupiti dovoljno ruku u Saboru ovisi opstanak Vlade i mogućnost prijevremenih izbora.
-I|N1, Index.hr, Jutarnji list, Tportal
-T|Oporba traži istražno povjerenstvo, odvjetnik Suda EU-a protiv Turudićeve ovlasti
-X|SDP i Možemo! pozvali su na osnivanje saborskog istražnog povjerenstva koje bi utvrdilo postoje li nedopušteni politički utjecaji na kaznene progone, a predlažu i ukidanje nagodbi za korupcijska kaznena djela. Istoga dana nezavisni odvjetnik Suda EU-a iznio je mišljenje da glavni državni odvjetnik ne može imati posljednju riječ u sukobu nadležnosti između hrvatskih tužiteljstava i Ureda europskog javnog tužitelja (EPPO), jer se ne može smatrati neovisnim sudom. Plenković je rekao da to ne smatra porazom Vlade te da sličan sustav postoji u još 14 članica EU-a.
-Z|Ako Sud EU-a prihvati mišljenje, mijenja se tko odlučuje o tome vodi li veće korupcijske slučajeve EPPO ili domaće tužiteljstvo.
-I|N1, Poslovni dnevnik
-T|Nova masovna grobnica u Vukovaru
-X|Na području Priljeva u Vukovaru pronađena je nova masovna grobnica iz Domovinskog rata. Ministar hrvatskih branitelja Tomo Medved potvrdio je da je riječ o sekundarnoj grobnici, u koju su posmrtni ostaci premješteni kako bi se prikrio zločin. Broj žrtava zasad nije utvrđen.
+T|Propao Penavin ultimatum, Šipić se vraća u Sabor
+X|Rok koji je Domovinski pokret postavio HDZ-u istekao je, a Penavin ultimatum, kako piše Index, je propao. Ministar demografije i useljeništva Ivan Šipić napušta Vladu i vraća se u Sabor, gdje će podržavati novu HDZ-ovu većinu; ministar Ante Šušnjar ostaje uz Plenkovića, a s njim, prema Poslovnom dnevniku, vjerojatno i DP-ovi zastupnici Josip Dabro i Ivica Mesić. Šušnjar i Šipić danas u podne održavaju konferenciju za medije u Banskim dvorima. Šef Kluba zastupnika DP-a Ivica Kukavica, neslužbeno doznaje Jutarnji, ostaje uz Penavu, a DP danas ima konferenciju u Splitu. Državni tajnik iz DP-a Dario Tišov odlazi iz Vlade, a Penava je, osim s mjesta potpredsjednika Sabora, odstupio i s čela Vladina povjerenstva za žrtve zločina nakon Drugog svjetskog rata. Ministar Ivan Anušić poručio je da će s većinom "sve biti u redu", a nezavisni zastupnik Dubravko Bilić rekao je da mu je važna politička stabilnost.
+Z|Nakon raskida s DP-om Vlada ovisi o tome hoće li skupiti dovoljno pojedinačnih zastupnika; današnje konferencije trebale bi pokazati brojke.
+I|Index.hr, N1, Jutarnji list, Poslovni dnevnik, Tportal
+T|Kapetan Dragan na predstavljanju knjige o Srbima u Hrvatskoj
+X|Na predstavljanju knjige "100 znamenitih Srba" u Hrvatskoj, održanom u Beogradu uz sudjelovanje Milorada Pupovca, pojavio se Dragan Vasiljković, kapetan Dragan, kojeg je hrvatski sud pravomoćno osudio za ratne zločine. Pupovac i predsjednik Srpskog narodnog vijeća Boris Milošević oštro su to osudili i nazvali političkom provokacijom. Damir Vanđelić prozvao je zbog toga premijera Plenkovića, a povjesničar Ivo Goldstein rekao je da je povezivati SNV i njega s Vasiljkovićem "apsolutna svinjarija".
+Z|Slučaj je izbio upravo dok HDZ traži potporu SDSS-a za novu većinu, pa ga oporba koristi protiv Vlade.
 I|N1, Index.hr
-T|Pukotine na Pelješkom mostu i poništen natječaj za otpad u Gospiću
-X|Šef Hrvatskih cesta za pukotine na Pelješkom mostu okrivio je kineskog izvođača; sanacija vrijedna više milijuna eura počet će iduće godine i bit će izvedena u sklopu jamstva. Fond za zaštitu okoliša i energetsku učinkovitost poništio je natječaj za uklanjanje oko 33.000 tona zakopanog otpada u Gospiću jer je ponuda bila 30 posto skuplja od planiranih 45 milijuna eura, pa otpad zasad ostaje. Hrvatske autoceste odabrale su izvođače za dvije poddionice autoceste A1 do Dubrovnika, među njima Rudine – Slano, s rokom od 42 mjeseca.
-I|Index.hr, Jutarnji list, N1, Poslovni dnevnik
+T|HNB ponovno kupuje zlato, Crna Gora traži EU zbog Prevlake
+X|Hrvatska narodna banka kupila je 513 kilograma zlata, koje čuva u Londonu, i planira nove nabave radi jačanja deviznih rezervi; HNB je 2001. prodao cjelokupnu zalihu zlata naslijeđenu od bivše Jugoslavije. Crnogorski predsjednik Jakov Milatović u pismu Antoniju Costi i Ursuli von der Leyen zatražio je posredovanje EU-a u graničnom sporu s Hrvatskom i predložio trajno rješenje za Prevlaku, ocijenivši da spor prijeti njihovu pristupanju EU-u.
+I|Index.hr, N1
+T|Liječnici zgroženi stanjem na Klinici za tumore
+X|Hrvatska udruga bolničkih liječnika (HUBOL) upozorila je na kadrovsko urušavanje onkologije na Klinici za tumore KBC-a Sestre milosrdnice i pitala koliko još onkologa mora otići. U Osijeku su predstavljeni detalji novog KBC-a vrijednog više od 800 milijuna eura, najzahtjevnijeg projekta na istoku Hrvatske.
+I|N1, Poslovni dnevnik
 T|Ukratko
-X|Europska središnja banka podigla je kamatne stope treći put ove godine, zbog inflacije i energetskog šoka, što znači skuplje rate kredita s promjenjivom kamatom. Ravnatelj HRT-a najavio je da će televizija 2027. zbog financijskih teškoća odustati od nekih velikih projekata i zabavnih formata. Predsjednik Milanović uručio je visoka državna odlikovanja Radimiru Čačiću i posmrtno Stanku Kovaču. Vlada će za 1,67 milijuna eura otkupiti Fortenovin suvlasnički udio od 10,96 posto u kompleksu Vjesnik. Crna Gora odlučila je da za prijevod oko 200.000 stranica propisa EU-a neće koristiti hrvatske prijevode. HAVC je odobrio 1,2 milijuna eura za film Vinka Brešana o životu Miše Kovača.
-I|N1, Index.hr, Jutarnji list
+X|Od utorka se očekuju niže cijene svih goriva, najviše eurodizela. Ministrica Marija Vučković najavila je produljenje roka za sanaciju 33.000 tona zakopanog otpada u Gospiću, među kojim ima i azbesta. Inspekcija je kršenje zabrane pušenja utvrdila u 44,3 posto pregledanih lokala, a najgore je u Splitu. Porezna uprava pojasnila je da humanitarni sajmovi u školama u pravilu ne moraju izdavati fiskalne račune. U Osijeku je izgrađeno prvo postrojenje u EU-u za izdvajanje izotopa kisika za proizvodnju vode za dijagnostiku raka (projekt Coolwater, 5,7 milijuna eura). Prema anketi koju prenosi Poslovni dnevnik, gotovo polovina građana podržava gradnju nuklearne elektrane u Hrvatskoj.
+I|N1, Index.hr, Jutarnji list, Poslovni dnevnik
 S|Svijet
-T|Kongres nadglasao Trumpa: zakon o Epsteinovim spisima na snazi
-X|Zastupnički dom i Senat američkog Kongresa nadglasali su veto predsjednika Donalda Trumpa, pa je stupio na snagu zakon o objavi dodatnih dokumenata o slučaju Jeffreyja Epsteina. Trump je veto uložio dvadesetak minuta prije nego što je zakon trebao stupiti na snagu, tvrdeći da ugrožava privatnost žrtava; najavio je nove vete, iako mu Ustav to ne dopušta. Istoga dana ministar trgovine Howard Lutnick tri je sata odgovarao senatorima obiju stranaka o krijumčarenju Nvidijinih čipova u Kinu i odbacio krivnju, a dio senatora doveo je u pitanje njegovu sposobnost za tu dužnost.
-Z|Rijedak je slučaj da Trumpovi republikanci glasaju protiv njega, a BBC to vidi kao najavu težih odnosa s novim Kongresom od siječnja.
-I|BBC, N1, Index.hr, The Verge
-T|Ukrajina: primirje i na Crnom moru, Zelenski oštro o Trumpu
-X|Kremlj je potvrdio da će privremena primirja tijekom božićnih i novogodišnjih blagdana obuhvatiti i Crno more. Zelenski je Trumpovu izjavu sa summita G20 u Miamiju da Ukrajina ne želi mir nazvao besmislicom i rekao da Trump time staje na rusku stranu. Glavni tajnik NATO-a Mark Rutte rekao je da su saveznici blizu ovogodišnjeg cilja od 70 milijardi eura vojne pomoći Ukrajini. Bjeloruski predsjednik Aleksandar Lukašenko izjavio je da će osobno narediti lansiranje rakete Orešnik ako NATO napadne Bjelorusiju ili Rusiju.
-I|Jutarnji list, BBC, Index.hr
-T|Bliski istok: Iran pogodio osam tankera, nemiri u Izraelu
-X|Iran je u jednom danu pogodio rekordnih osam tankera, kao odgovor na američku naftnu blokadu. Na tankeru kod obale Džibutija izbio je požar i sedam osoba se vodi kao nestalo; Indija tvrdi da je brod napadnut. U Izraelu desničarski prosvjednici protiv vlade novog premijera Gadija Eisenkota blokiraju ceste, a policija koristi šok-bombe. Izrael i Njemačka potpisali su sporazum o raketama vrijedan pet milijardi dolara, a Odbor za mir i Egipat dogovorili su obuku nove civilne policije za Gazu u Egiptu.
-Z|Napadi na tankere mogu dodatno podići cijene nafte i goriva.
-I|Index.hr, BBC, N1
-T|Balkan: Vučić opet na čelu SNS-a, neredi u Prištini
-X|Aleksandar Vučić jednoglasno je izabran za predsjednika Srpske napredne stranke nakon izbornog poraza i poručio da će se boriti "iz zatvora, iz groba, bilo odakle". Predsjednica Europske komisije Ursula von der Leyen najavila je 60 milijuna eura pomoći EU-a za obnovu Bariča nakon eksplozija u tvornici "Prva iskra", gdje je počeo očevid. U kosovskom parlamentu došlo je do tučnjave, a prosvjed u Prištini zbog zadržavanja bivšeg premijera Ramusha Haradinaja prerastao je u nerede i napad na policijsku postaju.
-I|N1, Jutarnji list, Index.hr
+T|Zelenski traži dulje primirje, Putin povećava vojsku
+X|Ukrajinski predsjednik Volodimir Zelenski predložio je Trumpu produljenje blagdanskog primirja i rekao da bi se idući krug pregovora s Rusijom mogao održati u Abu Dhabiju nakon blagdana. Rusko ministarstvo prometa tvrdi da je Ukrajina napala most prema Krimu i da je promet vlakova privremeno obustavljen; razmjer štete nije poznat. Krim i dijelovi Hersona i Zaporižja pod ruskom kontrolom ostali su bez struje zbog incidenta izvan tih područja. Putin je dekretom peti put ove godine povećao propisanu brojnost vojske i naložio pripremu infrastrukture za nove jedinice uz granice NATO-a. EU je u novom paketu sankcija ciljao i rusku inačicu Starlinka, a pod sankcije ide više od 160 pojedinaca i subjekata.
+Z|Pregovori i primirje vode se istodobno s jačanjem ruske vojske uz granice NATO-a, uključujući istočnu Europu.
+I|N1, Index.hr, BBC, Jutarnji list, Bug
+T|Mangione osuđen na više od 35 godina
+X|Luigi Mangione (28), koji je 2024. na Manhattanu ubio Briana Thompsona, direktora zdravstvenog osiguravatelja UnitedHealthcare, osuđen je na 425 mjeseci, odnosno više od 35 godina zatvora. Prije izricanja kazne Thompsonova obitelj dala je emotivno svjedočanstvo, a Mangione se detaljno ispričao. Trump je istodobno zaprijetio povlačenjem američke vojske iz Južne Koreje zbog troškova obrane, a pravni stručnjaci upozoravaju da bi najavljena pravna borba administracije mogla odgoditi objavu Epsteinovih spisa unatoč novom zakonu.
+I|BBC, Jutarnji list, Tportal, Index.hr
+T|Njemačka ispituje zabranu AfD-a, Francuska dobila proračun
+X|Njemački Bundesrat velikom je većinom odobrio osnivanje radne skupine koja će ispitati ustavne temelje za zabranu ili ukidanje financiranja krajnje desne Alternative za Njemačku; potporu je dalo 12 od 16 saveznih država. Francuska vlada osigurala je usvajanje proračuna za 2027., posljednjeg u Macronovu mandatu, uoči predsjedničkih izbora. Turski ministar obrane Yasar Guler rekao je da se Turska želi riješiti ruskih sustava S-400 kako bi mogla kupiti američke borbene avione F-35.
+I|BBC, N1, Jutarnji list, Tportal
+T|UN se povlači iz Libanona, Japan jača obranu
+X|Vijeće sigurnosti UN-a izglasalo je postupno povlačenje mirovnih snaga iz Libanona tijekom 2027., uz mogućnost da misija i nakon kraja mandata obavlja neke zadaće. Humanitarne organizacije kažu da ni nova izraelska vlada, tjedan dana nakon promjene, nije ublažila ograničenja dostave pomoći u Gazu. Japan je odobrio veliko povećanje obrambene potrošnje i u novoj strategiji Kinu nazvao "najvećim strateškim izazovom", a Peking ga je optužio da ugrožava mir u regiji.
+I|BBC, Index.hr, N1
 T|Ukratko
-X|Britanski premijer Andy Burnham najavio je da će do 2030. Dom lordova zamijeniti izabranim Senatom. Sara Duterte smijenjena je s mjesta potpredsjednice Filipina i dobila zabranu bavljenja politikom. U klizištu u peruanskim Andama poginulo je najmanje 13 ljudi. Nigerija je bez struje nakon dva raspada elektroenergetske mreže u dva dana. Policija je ušla u sjedište španjolske stranke Vox u istrazi prijevare s novcem EU-a. Prve isplate iz UN-ova fonda za klimatske gubitke i štete dobit će Armenija, Obala Bjelokosti, Jamajka, Somalija i Vanuatu. Sicilija će mladima od 18 do 25 godina plaćati 500 eura mjesečno da ne isele.
+X|Broj poginulih u eksplozijama u tvornici u Bariču kraj Beograda porastao je na 16, a iz ruševina je spašeno 48 ljudi; Rusija odbacuje svaku povezanost s nesrećom. U Čileu je sedmero ljudi, među njima vatrogasci i šumarski radnici, osuđeno na 20 do 38 godina zatvora zbog podmetanja požara u kojima je 2024. poginulo 138 ljudi. Američki vojnik proglašen je krivim za prijevaru u slučaju oklade od 400.000 dolara na svrgavanje Madura. Fidži je produljio stanje katastrofe zbog suše koju pojačava El Niño. Danska pregovara s talibanima o prisilnim deportacijama Afganistanaca.
 I|N1, BBC, Index.hr
 S|Zagreb i Sesvete
-T|Zagreb: inspekcija o crnoj mrlji na Savi, Holding odgovara
-X|Nakon velike crne mrlje u Savi inspekcija je utvrdila da zagrebački Centralni uređaj za pročišćavanje otpadnih voda ispušta povišene razine dušika i fosfora, što zahtijeva hitnu nadogradnju. Zagrebački holding odgovorio je analizom Instituta za vode Josip Juraj Strossmayer prema kojoj su vrijednosti pročišćene vode sukladne drugom stupnju pročišćavanja.
-Z|Pročistač obrađuje otpadne vode cijelog grada, a nadogradnja je velik i skup gradski projekt.
-I|Index.hr, N1, Jutarnji list
+T|Zagreb: kamere i AI na kamionima Čistoće
+X|Grad Zagreb raspisao je nabavu vrijednu 200.000 eura za sustav koji će pomoću kamera i umjetne inteligencije na šest kamiona Čistoće automatski bilježiti komunalne nepravilnosti: ilegalno odložen otpad, rupe na cestama i oštećene prometne znakove. Riječ je o jednogodišnjem pilot-projektu.
+Z|Ako uspije, prijave rupa i divljih odlagališta mogle bi stizati brže, bez čekanja da ih građani prijave.
+I|Tportal
 T|Zagreb: Ukratko
-X|Gradonačelnik Tomislav Tomašević predstavio je strategiju za osobe s invaliditetom i veća izdvajanja za njih, a udruge su mu pobrojale prepreke koje i dalje postoje. Prema Indexu, automobili zauzimaju najmanje 80 posto uličnog prostora u centru Zagreba, a Grad ne zna točan broj parkirnih mjesta. Sklonište za napuštene domaće životinje u Košutama, jedino takvo u Hrvatskoj, pred zatvaranjem je zbog dugova.
-I|N1, Tportal, Index.hr
+X|Grad je raspisao natječaj od 155.000 eura za premještanje i semaforizaciju pješačkog prijelaza na Savskoj cesti kod Veslačke ulice, preko tramvajske pruge. ZET nabavlja hidraulički stroj od 650.000 eura za savijanje tramvajskih tračnica. Galerija Gradec, zatvorena od 2003., ide u obnovu vrijednu 4,4 milijuna eura. Pročelnik za promet Andro Pavuna izjavio je da je automobil luksuz, što je izazvalo oštre reakcije.
+I|Jutarnji list, Index.hr
 S|Tehnologija i AI
-T|TikToku rekordna kazna EU-a od 1,91 milijardu eura
-X|Europska komisija kaznila je TikTok s 1,91 milijardom eura zbog kršenja Akta o digitalnim uslugama (DSA), jer nije riješio kako njegov dizajn koji stvara ovisnost utječe na dobrobit korisnika. Komisija mu je naložila da onemogući beskonačno pomicanje i zadanu automatsku reprodukciju videa te smanji broj obavijesti. "Ne možemo prihvatiti da platforme stavljaju profit ispred dobrobiti korisnika", rekla je potpredsjednica Komisije Henna Virkkunen. TikTok se ne slaže s odlukom i najavio je žalbu.
-Z|Ako odluka opstane, TikTok će se u EU-u ponašati drukčije nego drugdje, a ista pravila mogla bi se primijeniti i na druge mreže.
-I|N1, BBC, BleepingComputer, Bug
-T|"Kaotična faza kibernetičke sigurnosti": novi val napada i zakrpa
-X|BBC piše o eksploziji hakerskih napada u posljednja dva mjeseca, u kojima napadači koriste AI alat koji im znatno olakšava posao. Redis je otkrio da su napadači ušli u njegovu razvojnu infrastrukturu i došli do sigurnosnih kopija baze podataka kupaca, a Booking.com upozorava na curenje podataka s osobnih dokumenata kod vanjskog pružatelja usluge provjere identiteta. Napadači iskorištavaju ranjivost najviše ozbiljnosti u SAP NetWeaveru i propust "IIS2Bleed" u Windowsima, a PHP je zakrpao dva kritična propusta koja omogućuju preuzimanje Apache poslužitelja. Microsoft upozorava da će neki korisnici morati ponovno instalirati Windows ako im ne uspije prosinačko sigurnosno ažuriranje. Kripto krađe ove su godine premašile rekordnih 9 milijardi dolara, od čega je 6,3 milijarde iz pljačke burze Binance.
-Z|Ako ste koristili Booking.com, budite oprezni s porukama koje traže podatke; o mogućem valu napada za Božić raspravlja i IT zajednica na Hacker Newsu.
-I|BBC, BleepingComputer
-T|AI: Anthropicova biološka otkrića i novi Mistralovi modeli
-X|Anthropic je objavio stotine mogućih bioloških otkrića koja je predložila njegova umjetna inteligencija i znanstvenicima nudi do 100 milijuna dolara potpore da ih istraže; objava je jedna od najkomentiranijih tema na Hacker Newsu. Francuski Mistral AI objavio je manje modele Mistral 5 Flash i Nano s kontekstnim prozorom od milijun tokena. Anthropic, OpenAI i Meta razotkrili su rusku operaciju koja je uz pomoć njihovih chatbotova vrbovala strance lažnim oglasima za posao, a zapravo ih slala na bojište u Ukrajini. Korisnici društvenih mreža šire snimke kako OpenAI-jev novi model GPT-6.3 Astra pogađa PIN-ove i rekonstruira usitnjene dokumente, što otvara pitanja privatnosti.
-Z|AI modeli sve više zalaze u znanost, ali i u zlouporabe, pa raste pritisak za pravila.
-I|BBC, Tportal, The Verge, Hacker News
-T|Google traži prijavu za više od tri stranice rezultata
-X|Google sada prikazuje samo oko 30 rezultata pretraživanja (tri stranice) korisnicima koji nisu prijavljeni; za daljnje rezultate traži se prijava Googleovim računom. Promjena otežava anonimno pretraživanje i rad alata koji prate položaj stranica u tražilici.
-Z|Najkorištenija tražilica na svijetu korisnike sve više gura u prijavu, a time i u praćenje.
-I|Index.hr, Bug
+T|NCSC-HR: AI agenti napadaju kritične ciljeve u Hrvatskoj
+X|Nacionalni CERT za kibernetičku sigurnost (NCSC-HR) objavio je da su tijekom 2026. potvrđeni napadi agentskom umjetnom inteligencijom na sektore visoke kritičnosti u Hrvatskoj i preporučio hitnu provedbu ažuriranih sigurnosnih mjera. U svijetu se niže novi incidenti: u Poljskoj su kibernetički napadi pogodili energetske tvrtke Orlen i Tauron i poremetili prodaju na benzinskim postajama, laboratorij Quest Diagnostics potvrdio je curenje zdravstvenih podataka 2,45 milijuna pacijenata, a Deloitteu su ukradeni podaci o plaćama gotovo 390.000 zaposlenika. Napadači iskorištavaju propuste u SonicWallovu SMA1000 i Barracudinu ESG-u, a FreshBooks je zbog prijetnje više od 24 sata držao platformu ugašenom. U Europskom parlamentu upozoreno je na špijunski softver koji se širi digitalnim oglasima i ne zahtijeva nijedan klik.
+Z|Napadi s pomoću AI-ja više nisu samo strani problem; tvrtke i ustanove u Hrvatskoj trebale bi odmah instalirati zakrpe.
+I|Bug, BleepingComputer, Tportal
+T|1Password: proboj počeo lažnim razgovorom za posao
+X|1Password je objavio da su napadači u studenom do podataka korisnika došli tako što su lažnim razgovorom za posao zarazili privatno računalo jednog njegova programera. Istraživači su uz to otkrili ranjivost u pregledničkom proširenju 1Passworda koja je u zadanoj postavci mogla bilo kojoj web-stranici otkriti adrese e-pošte, imena i podatke o karticama dok je trezor otključan.
+Z|Upravitelj lozinki i dalje je dobra ideja, ali vrijedi ga zaključavati kad ga ne koristite i ažurirati proširenje.
+I|BleepingComputer
+T|Daljinski "prekidač" za čipove i Huaweijev napad na Nvidiju
+X|Američki ministar trgovine Howard Lutnick najavio je da će proizvođači čipova morati ugrađivati prekidač za gašenje na daljinu, koji bi čip koji završi na krivom mjestu pretvorio u "ciglu"; pravilo bi trebalo stići u idućih mjesec dana. Nvidia već više od godinu dana tvrdi da takvih prekidača u njezinim čipovima nema i da ih neće biti. Huawei, prema trima izvorima Reutersa, u 2027. namjerava udvostručiti isporuke AI čipova na više od dva milijuna komada.
+Z|Borba oko izvoza AI čipova u Kinu određuje tko će imati računalnu snagu za nove modele.
+I|Bug, Tportal
+T|AI: ChatGPT upravlja Windowsima, Meta štedi na tokenima
+X|OpenAI je glasovno upravljanje računalom Skydive, nakon macOS-a, objavio i u ChatGPT-ovoj aplikaciji za Windows te ga privremeno otvorio i jeftinijim pretplatama. Meta od siječnja 2027. uvodi mjesečne proračune AI tokena za zaposlenike kako bi obuzdala goleme troškove. Najveća AI tema na Hacker Newsu je Googleov novi model Gemini Helium, predstavljen na Googleovu blogu. Američki FTC i Ministarstvo pravosuđa poručili su da i takozvani obrnuti acquihire, kad tvrtka preuzme ljude i tehnologiju startupa bez kupnje cijele tvrtke, mora proći provjeru tržišnog natjecanja. Meta je u Britaniji izgubila spor protiv Ofcoma o kaznama prema Zakonu o sigurnosti na internetu.
+I|The Verge, Bug, BBC, Hacker News
+T|Kraj Nevere: Rimac ne radi nasljednika
+X|Rimac Automobili završio je proizvodnju električnih hiperautomobila Nevera i Nevera R, a svi su primjerci isporučeni kupcima. Prema Indexu, od najavljenih 190 proizveden je 71 primjerak. Tvrtka trenutačno ne razvija nasljednika, a brend ostaje unutar Rimac Grupe; Mate Rimac napisao je da je odluka da ne nastavi s automobilima pod vlastitim brendom bila vrijedna toga.
+I|N1, Index.hr, Bug, Poslovni dnevnik
+T|Kako to radi: upravitelj lozinki
+X|Upravitelj lozinki (npr. 1Password, Bitwarden ili ugrađeni upravitelj u pregledniku) sve vaše lozinke čuva u šifriranom "trezoru". Trezor se otključava jednom glavnom lozinkom, iz koje se posebnim, namjerno sporim postupkom izračunava ključ za dešifriranje, pa je pogađanje lozinke napadaču vrlo skupo. Kod većine takvih usluga šifriranje se odvija na vašem uređaju, pa tvrtka na svojim poslužiteljima čuva samo šifrirane podatke i ne zna vašu glavnu lozinku. Proširenje u pregledniku prepoznaje adresu stranice i lozinku upisuje samo na pravu adresu, što pomaže protiv lažnih stranica. Slaba točka je trenutak kad je trezor otključan, jer su tada podaci dešifrirani u memoriji uređaja.
+I|Novine
 T|Ukratko
-X|Piratska online knjižnica Anna's Archive ugašena je nakon policijske akcije, no većina podataka sačuvana je u sigurnosnim kopijama. Wikipediji treba tri puta više novca nego lani zbog skupljeg hardvera i automatskog prikupljanja podataka za AI. Američka tvrtka Radiant pokrenula je lančanu reakciju u mikroreaktoru Kaleidos veličine kontejnera; isporuke kupcima planira 2028. Analiza firmvera pokazala je da neki LG-ovi televizori prepoznaju testne uzorke portala RTINGS i prilagođavaju sliku. Njemački BSI preuzeo je kontrolu nad Android malwareom Keenadu i njime zaraženim korisnicima prikazuje upozorenja. NASA cilja 19. siječnja za lansiranje Boeingova Starlinera bez posade prema ISS-u. Hrvatske škole u drugom polugodištu mogu dobiti besplatne radionice po materijalima NASA-ina Laboratorija za mlazni pogon (JPL), a za poticaje za električna vozila osigurano je dodatnih 10 milijuna eura.
-I|Bug, BleepingComputer, Space.com
-K|Pojam dana – Akt o digitalnim uslugama (DSA): europska uredba koja određuje obveze internetskih platformi prema korisnicima, od uklanjanja nezakonitog sadržaja do transparentnosti algoritama i oglasa. Najstroža pravila vrijede za vrlo velike platforme i tražilice, one s više od 45 milijuna korisnika u EU-u, poput TikToka, Instagrama i Googlea. One moraju procjenjivati rizike koje stvaraju, među ostalim za mentalno zdravlje i maloljetnike, i te rizike smanjivati. Za kršenje Europska komisija može izreći kaznu do 6 posto ukupnog godišnjeg svjetskog prometa tvrtke. Upravo je na temelju DSA-a jučer izrečena rekordna kazna TikToku.
+X|SpaceX 20. prosinca lansira Starship na 16. let, uz pokušaj dvostrukog slijetanja. Svemirski teleskop James Webb opazio je galaksiju gotovo bez teških elemenata, što astronome vodi bliže prvim zvijezdama svemira. Astronomi su otkrili neobičan radiosignal iz zvjezdanog sustava udaljenog 11,5 svjetlosnih godina, možda od skrivenog planeta. Google je odustao od ukidanja Gmailove funkcije "Send as" za vanjske adrese. Nove verzije baze podataka CockroachDB bit će zatvorenog koda. Na Hacker Newsu se raspravlja o odluci njemačkog Bundestaga o obveznom čuvanju IP adresa kod internetskih operatera.
+I|Space.com, N1, Bug, Hacker News
+K|Mozgalica: Pred tobom je osam kuglica koje izgledaju potpuno jednako, ali jedna je malo teža od ostalih. Imaš vagu s dvije zdjelice (bez utega), koja pokazuje samo koja je strana teža. U koliko najmanje vaganja sigurno možeš pronaći težu kuglicu, i kako? Rješenje u sutrašnjem izdanju.

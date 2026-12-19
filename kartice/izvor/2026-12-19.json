@@ -1,0 +1,15 @@
+{
+  "datum": "2026-12-19",
+  "kartice": [
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "la estación [la estasjon]", "odgovor": "godišnje doba (i: postaja, kolodvor); las estaciones – godišnja doba", "primjer": "Un año tiene cuatro estaciones. – Godina ima četiri godišnja doba."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "la primavera / el verano [la primabera / el berano]", "odgovor": "proljeće / ljeto", "primjer": "En verano hace calor. – Ljeti je vruće."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "el otoño / el invierno [el otonjo / el imbjerno]", "odgovor": "jesen / zima", "primjer": "En invierno hace frío. – Zimi je hladno."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "Kako se na španjolskom kaže \"petak\"?", "odgovor": "el viernes [el bjernes]", "primjer": "El viernes salgo con amigos. – U petak izlazim s prijateljima."},
+    {"kat": "ai", "prednja": "Što je napad bočnim kanalom (side-channel attack)?", "odgovor": "Napad koji podatke ne krade izravno, nego ih zaključuje iz sporednih tragova: vremena izvođenja, potrošnje struje, zvuka ili ponašanja programa."},
+    {"kat": "ai", "prednja": "Što je socijalni inženjering u kibernetičkoj sigurnosti?", "odgovor": "Prevara kojom napadač navede čovjeka da sam oda podatke ili pokrene zlonamjerni program, npr. lažnim e-mailom ili lažnim razgovorom za posao."},
+    {"kat": "znanje", "prednja": "Što je Bundesrat?", "odgovor": "Savezno vijeće, gornji dom njemačkog parlamenta, u kojem su predstavljene vlade 16 njemačkih saveznih zemalja."},
+    {"kat": "znanje", "prednja": "Gdje se nalazi poluotok Prevlaka?", "odgovor": "Na krajnjem jugu Hrvatske, na ulazu u Bokokotorski zaljev, na granici s Crnom Gorom."},
+    {"kat": "vijesti", "prednja": "Koliko je zlata HNB kupio u prosincu 2026. i kad je prodao staru zalihu?", "odgovor": "513 kilograma, koje čuva u Londonu; cjelokupnu zalihu naslijeđenu od Jugoslavije prodao je 2001."},
+    {"kat": "vijesti", "prednja": "Koliko je Rimac Nevera proizvedeno do kraja proizvodnje u prosincu 2026.?", "odgovor": "Prema Indexu 71 primjerak od najavljenih 190; nasljednik nije u planu, a brend ostaje unutar Rimac Grupe."}
+  ]
+}

@@ -1,4 +1,4 @@
-D|2026-12-18
+D|2026-12-19
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -835,3 +835,47 @@ C|2026-12-18-10
 K|vijesti
 P|Što se 17. prosinca 2026. dogodilo sa zakonom o Epsteinovim spisima?
 O|Kongres je nadglasao Trumpov veto i zakon o objavi dodatnih Epsteinovih dokumenata stupio je na snagu.
+C|2026-12-19-01
+K|jezik
+P|la estación [la estasjon]
+O|godišnje doba (i: postaja, kolodvor); las estaciones – godišnja doba
+E|Un año tiene cuatro estaciones. – Godina ima četiri godišnja doba.
+C|2026-12-19-02
+K|jezik
+P|la primavera / el verano [la primabera / el berano]
+O|proljeće / ljeto
+E|En verano hace calor. – Ljeti je vruće.
+C|2026-12-19-03
+K|jezik
+P|el otoño / el invierno [el otonjo / el imbjerno]
+O|jesen / zima
+E|En invierno hace frío. – Zimi je hladno.
+C|2026-12-19-04
+K|jezik
+P|Kako se na španjolskom kaže "petak"?
+O|el viernes [el bjernes]
+E|El viernes salgo con amigos. – U petak izlazim s prijateljima.
+C|2026-12-19-05
+K|ai
+P|Što je napad bočnim kanalom (side-channel attack)?
+O|Napad koji podatke ne krade izravno, nego ih zaključuje iz sporednih tragova: vremena izvođenja, potrošnje struje, zvuka ili ponašanja programa.
+C|2026-12-19-06
+K|ai
+P|Što je socijalni inženjering u kibernetičkoj sigurnosti?
+O|Prevara kojom napadač navede čovjeka da sam oda podatke ili pokrene zlonamjerni program, npr. lažnim e-mailom ili lažnim razgovorom za posao.
+C|2026-12-19-07
+K|znanje
+P|Što je Bundesrat?
+O|Savezno vijeće, gornji dom njemačkog parlamenta, u kojem su predstavljene vlade 16 njemačkih saveznih zemalja.
+C|2026-12-19-08
+K|znanje
+P|Gdje se nalazi poluotok Prevlaka?
+O|Na krajnjem jugu Hrvatske, na ulazu u Bokokotorski zaljev, na granici s Crnom Gorom.
+C|2026-12-19-09
+K|vijesti
+P|Koliko je zlata HNB kupio u prosincu 2026. i kad je prodao staru zalihu?
+O|513 kilograma, koje čuva u Londonu; cjelokupnu zalihu naslijeđenu od Jugoslavije prodao je 2001.
+C|2026-12-19-10
+K|vijesti
+P|Koliko je Rimac Nevera proizvedeno do kraja proizvodnje u prosincu 2026.?
+O|Prema Indexu 71 primjerak od najavljenih 190; nasljednik nije u planu, a brend ostaje unutar Rimac Grupe.
