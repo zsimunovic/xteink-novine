@@ -1,0 +1,140 @@
+{
+  "datum": "2026-12-20",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 19. prosinca 2026.",
+  "vrijeme": "Zagreb danas: oblačno i neuobičajeno toplo, 9–17 °C, uz udare vjetra do 35 km/h i kišu navečer; DHMZ je izdao upozorenja na obilnu kišu i olujne udare vjetra za dio Hrvatske, ponajviše za Jadran. Idućih dana: pon 8/12 °C, kiša, mjestimice obilnija; uto 4/10 °C, pljuskovi; sri 3/8 °C, magla – osjetno zahlađenje, najviša temperatura pada za oko 8 °C u odnosu na danas.",
+  "ukratko": [
+    "Ministar Ivan Šipić podnio je ostavku i vraća se u Sabor, a ministar Ante Šušnjar ostaje u Vladi; Domovinski pokret najavio je izbacivanje dvojice ministara i četvero državnih tajnika koji su ostali uz Plenkovića.",
+    "Američke obavještajne službe procjenjuju da ruska vojna služba GRU stoji iza eksplozija u tvornici Prva Iskra u Srbiji, u kojima je poginulo najmanje 16 ljudi.",
+    "Rumunjski predsjednik Nicușor Dan optužio je Rusiju za napade dronovima na tri trgovačka broda u rumunjskim vodama Crnog mora ili blizu njih.",
+    "Tisuće Netanyahuovih pristaša prosvjedovale su u Tel Avivu protiv nove vlade premijera Gadija Eisenkota; ozlijeđeno je više policajaca.",
+    "SpaceX danas navečer lansira Starship na 16. probni let i prvi put pokušava vratiti i uhvatiti oba stupnja rakete."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "Šipić odlazi u Sabor, Šušnjar ostaje, DP izbacuje \"otpadnike\"",
+          "tekst": "Nakon što je u ponoć istekao ultimatum predsjednika Domovinskog pokreta Ivana Penave, ministar demografije i useljeništva Ivan Šipić objavio je u Banskim dvorima da podnosi ostavku i vraća se u Sabor, gdje će podržavati Vladu Andreja Plenkovića; time saborsko mjesto gubi njegova dosadašnja zamjena Predrag Mišić. Ministar gospodarstva Ante Šušnjar odstupio je sa svih dužnosti u DP-u, ali ostaje na čelu ministarstva. DP je najavio izbacivanje dvojice ministara i četvero državnih tajnika, tvrdi da je \"spriječio Plenkovićev puč\" i optužuje bivše kolege za foteljaštvo. Zastupnik Josip Dabro zatražio je izlazak iz Kluba zastupnika DP-a, a šef Kluba Ivica Kukavica ostaje u stranci. Zastupnica Vesna Vučemilović ostaje dio većine i kaže da su sve opcije otvorene, pa i prijevremeni izbori, dok čelnica Centra Marijana Puljak tvrdi da Hrvatska nema stabilnu većinu. Savjetnica premijera Sara Lustig oštro je reagirala na Penavinu izjavu o \"Jasenovcu 2\", nazvavši je instrumentalizacijom Holokausta.",
+          "zasto": "Vlada sada ovisi o nekoliko pojedinačnih zastupnika, pa svaki od njih ima veliku pregovaračku moć u Saboru.",
+          "izvor": "N1, Index.hr, Poslovni dnevnik"
+        },
+        {
+          "naslov": "Zastara za spolno zlostavljanje djece i dalje nije ukinuta",
+          "tekst": "Saborska zastupnica HDZ-a Boška Ban, izabrana na listi SDP-a, objasnila je za N1 da je glasala protiv prijedloga Možemo! o ukidanju zastare za sva kaznena djela spolnog zlostavljanja djece jer ga smatra preširokim i protivnim načelu razmjernosti. N1 podsjeća da su Plenkovićeve vlade u posljednjih gotovo 11 godina više puta mijenjale Kazneni zakon radi bolje zaštite djece, ali da zastara za sva takva djela još nije ukinuta.",
+          "izvor": "N1, Index.hr"
+        },
+        {
+          "naslov": "Bolnice moraju prijavljivati ishode liječenja skupim lijekovima",
+          "tekst": "Bolnice su lani 30,4 milijuna eura dale za skupe lijekove koji nisu na listama HZZO-a i koje financiraju same. Od 1. siječnja bit će obvezne dostavljati podatke o ishodima liječenja tim lijekovima.",
+          "zasto": "Podaci bi trebali pokazati isplati li se skupa terapija i koji lijekovi trebaju ući na liste.",
+          "izvor": "N1"
+        },
+        {
+          "naslov": "Dron na Jarunu: Mađarska godinama tajila propuste",
+          "tekst": "Gotovo pet godina nakon što se vojna bespilotna letjelica srušila na zagrebački Jarun, otkriveno je da su mađarske oružane snage provele internu istragu o propustima svoje protuzračne obrane. Istraga je rezultirala kaznenom prijavom protiv dvojice časnika, no nijedan nije završio pred sudom.",
+          "izvor": "Index.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Idućeg tjedna očekuje se novo pojeftinjenje goriva, drugo zaredom, a od 2027. oko 104.000 dragovoljaca dobivat će dodatni godišnji dodatak na mirovinu od 108 eura. Most između Gunje i Brčkog zatvoren je za sav promet zbog oštećenja, a putnici se upućuju na druge granične prijelaze. Jako jugo prekinulo je dio pomorskog prometa na Jadranu, a danas se očekuju olujni udari do 93 km/h. HSS je potpisao deklaraciju o suradnji s četiri stranke čiji su članovi ranije bili u HSS-u, s ciljem okupljanja uoči izbora 2028. Policija je na području Splita, Kaštela i Hvara od osmero maloljetnika oduzela 3.452 petarde, a jedan je maloljetnik ozlijeđen. U Zagrebu je nakon duge bolesti umro dugogodišnji novinar i urednik HRT-a Marijan Nejašmić.",
+          "izvor": "N1, Index.hr, Poslovni dnevnik, Jutarnji list"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "SAD: Rusija stoji iza eksplozija u srpskoj tvornici",
+          "tekst": "Američke obavještajne službe procijenile su da ruska vojna obavještajna služba GRU stoji iza eksplozija u tvornici eksploziva Prva Iskra u Bariču kraj Beograda, u kojima je poginulo najmanje 16 ljudi, potvrdili su američki dužnosnici za The New York Times. Srbija kaže da ne isključuje nijedan uzrok i u istragu će uključiti međunarodne stručnjake. RTS je prekinuo izravan prijenos konferencije beogradskog gradonačelnika Aleksandra Šapića nakon što je odbio odgovarati na pitanja o Bariču i novinarima počeo čitati kodeks novinara.",
+          "zasto": "Ako se procjena potvrdi, bila bi to jedna od najtežih ruskih sabotaža u Europi, i to u zemlji koja je tradicionalno bliska Moskvi.",
+          "izvor": "Jutarnji list, Index.hr, N1, BBC"
+        },
+        {
+          "naslov": "Rumunjska optužuje Rusiju za napade na brodove",
+          "tekst": "Rumunjski predsjednik Nicușor Dan izjavio je da Rusija \"bez ikakve sumnje\" stoji iza petkovih napada dronovima na tri trgovačka broda u rumunjskim vodama Crnog mora ili u njihovoj blizini. Prema analizi neovisnih medija Mediazona i Meduza, do prosinca je identificirano više od 300.000 poginulih ruskih vojnika, a stvarni broj, s nestalima, procjenjuje se na 720.000. U noćnim ruskim napadima na Čerkašku i Zaporišku oblast poginule su dvije osobe, a Ukrajina je identificirala osumnjičenika za napad autobombom u Kijevu u kojem je ubijen visoki general. U požaru u vojnoj bolnici u Volgogradu poginulo je sedam ruskih vojnika.",
+          "zasto": "Napadi u vodama članice NATO-a dodatno podižu napetost između Rusije i saveznika Ukrajine, unatoč najavljenom božićnom primirju.",
+          "izvor": "N1, BBC, Index.hr, Jutarnji list"
+        },
+        {
+          "naslov": "Izrael: nasilni prosvjed protiv nove vlade",
+          "tekst": "Tisuće ljudi prosvjedovale su u Tel Avivu protiv nove izraelske vlade premijera Gadija Eisenkota, nakon poziva bivšeg premijera Benjamina Netanyahua; prema BBC-ju, prosvjed je postao nasilan i ozlijeđeno je više policajaca. Prosvjednici traže pad vlade zbog njezina oslanjanja na arapske zastupnike. Eisenkot je poručio da se vojska \"još dugo\" neće povući iz Gaze, dok obilne kiše pogoršavaju uvjete za oko dva milijuna raseljenih Palestinaca. Američki State Department obavijestio je Kongres o prodaji oružja vrijednoj 7,8 milijardi dolara četirima saveznicima, većinom Izraelu, što su demokrati oštro kritizirali.",
+          "izvor": "BBC, Index.hr, N1, Poslovni dnevnik"
+        },
+        {
+          "naslov": "Trump prijeti Kubi, Havana: \"pakao na zemlji\"",
+          "tekst": "Donald Trump izjavio je da će neki režimi pasti i da će se \"dogoditi nešto vrlo dramatično\", ali nije htio reći priprema li Washington napad na Kubu. Kubanski predsjednik Miguel Díaz-Canel odgovorio je da bi napadača dočekao \"pakao na zemlji\", ali i dalje nudi dijalog unatoč američkoj naftnoj blokadi. Američka vojska ponovno je napala brod kod obale Južne Amerike za koji sumnja da prevozi drogu; tri preživjele osobe bit će predane kolumbijskim vlastima.",
+          "izvor": "N1, Index.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "U Francuskoj je unatoč zabrani i 70.000 raspoređenih policajaca održano više prosvjeda protiv visokih troškova života, a uhićeno je oko 370 ljudi. Nakon potresa magnitude 7,2 japanske vlasti upozoravaju na mogući još jači potres, magnitude 8 ili više, na sjeveru zemlje unutar tjedan dana. Na 10. godišnjicu napada na božićni sajam berlinska je policija uhitila 23-godišnjeg osumnjičenog islamista koji je unatoč zabrani obilazio sajmove. U brodolomu kod Lampeduse poginulo je 19 migranata, među njima devetero djece. Njemačka država preuzela je 50 posto udjela u obrambenom koncernu KNDS, proizvođaču tenka Leopard. Prva dama Melania Trump nazvala je lažima tvrdnje kongresnika Thomasa Massieja o Epsteinovim spisima.",
+          "izvor": "Index.hr, N1, BBC, Jutarnji list"
+        }
+      ]
+    },
+    {
+      "naziv": "Zagreb i Sesvete",
+      "clanci": [
+        {
+          "naslov": "Zagreb: Ukratko",
+          "tekst": "U zagrebačkoj policiji godišnje završi oko tisuću pronađenih novčanika, koje donesu građani ili pronađu policajci na području 20 policijskih postaja; izgubljene stvari vrijedi potražiti ondje. Posljednja subota prije Božića privukla je velike gužve u središte grada, a hoteli u centru zbog Adventa bilježe popunjenost i do 94 posto.",
+          "izvor": "N1, Index.hr, Tportal"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "Godina AI-ja: veliki prihodi i sve jači otpor",
+          "tekst": "Prema podacima koje prenosi Bug, Anthropic ima četiri puta manje korisnika od OpenAI-a, ali gotovo polovica svjetskih prihoda od velikih jezičnih modela pripada tvorcu Claudea, koji po korisniku mjesečno uprihodi sedam puta više. Istodobno raste otpor: NPR prenosi tvrdnje bivših zaposlenika da su OpenAI i Anthropic pobjedu u utrci stavljali ispred sigurnosti, a američki aktivist završio je u bolnici nakon 25 dana štrajka glađu protiv razvoja AI-ja. Kineski ministar vanjskih poslova Wang Yi pozvao je na stroži nadzor umjetne inteligencije i međunarodnu suradnju. The Verge u godišnjem pregledu 2026. opisuje kao godinu u kojoj je AI prešao s chatbotova na agente, a otpor javnosti se pojačao.",
+          "zasto": "Na Hacker Newsu su ovaj vikend najčitanije rasprave kritične prema Anthropicu, uključujući prigovore korisnika da Claude odbija zadatke povezane s biologijom; IT zajednica intenzivno raspravlja o granicama sigurnosnih ograničenja.",
+          "izvor": "Bug, NPR, Index.hr, The Verge, Hacker News"
+        },
+        {
+          "naslov": "Lažni \"popravci\" na GitHubu šire zloćudni softver",
+          "tekst": "Napadači na GitHubu odgovaraju na prijave grešaka lažnim rješenjima koja korisnike navode da pokrenu PowerShell naredbu koja instalira zloćudni softver. Takvi komentari pojavili su se u repozitorijima alata OpenAI Codex i Anthropic Claude Code, ali i u desecima drugih projekata. Japanski Konami objavio je da su hakeri pristupili sustavima njegove internetske trgovine Konami Style s podacima o do 2,24 milijuna računa, unatrag do 2003. Prema pisanju The Registera, 1Password će prestati koristiti Linux na službenim uređajima nakon što je proboj počeo lažnim razgovorom za posao.",
+          "zasto": "Nikad ne pokrećite naredbe iz komentara nepoznatih osoba, čak ni kad izgledaju kao rješenje vašeg problema.",
+          "izvor": "BleepingComputer, The Register"
+        },
+        {
+          "naslov": "Google predstavio Gemini Helium, Hrvatska zaostaje u korištenju AI-ja",
+          "tekst": "Google je predstavio model Gemini Helium, koji troši manje tokena od prethodnika, postiže bolje rezultate na brojnim testovima i postaje zadani model Googleova novog AI agenta. Prema Eurostatu, umjetnu inteligenciju ove je godine koristilo 23,9 posto hrvatskih poduzeća s najmanje deset zaposlenih, 8,7 postotnih bodova više nego lani, ali 8,6 bodova ispod prosjeka EU-a; u četiri članice udio je već prešao 50 posto. OpenAI je do 1. siječnja svim korisnicima ChatGPT-a vratio glas Djeda Božićnjaka.",
+          "izvor": "Bug, Tportal, N1"
+        },
+        {
+          "naslov": "HAKOM o gašenju bakrene mreže",
+          "tekst": "HAKOM je donio smjernice za ocjenu najava gašenja bakrene telefonske mreže, radi zaštite korisnika i tržišnog natjecanja. Jedinstveni datum isključenja stare infrastrukture u Hrvatskoj nije određen. U Sloveniji je spor vodeće komercijalne televizije i nacionalnog telekoma oko premotavanja reklama pri naknadnom gledanju stigao na sud.",
+          "zasto": "Korisnici starih fiksnih priključaka trebali bi unaprijed dobiti jasne obavijesti i zamjensku uslugu.",
+          "izvor": "Bug"
+        },
+        {
+          "naslov": "Starship danas pokušava vratiti cijelu raketu",
+          "tekst": "SpaceX danas, prema Bugu oko 22 sata po našem vremenu, lansira Starship na 16. probni let. Prvi stupanj Super Heavy trebao bi se nakon šest i pol minuta vratiti u \"kliješta\" lansirnog tornja, a brod u ponedjeljak navečer; bio bi to prvi povrat obaju stupnjeva. SpaceX je u Starship uložio više od 15 milijardi dolara. Raketa Falcon 9 u subotu je u orbitu odnijela 24 Amazonova internetska satelita.",
+          "izvor": "Bug, Space.com"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "GitLab.com sada podržava SSH ključeve otporne na kvantna računala. Samsung bi, prema neslužbenim informacijama, cijelu seriju Galaxy S27 mogao ostaviti bez nove LPDDR6 memorije i UFS 5.0 pohrane. Hrvatsko proširenje za preglednik Tabocalypse obračunava se s navikom gomilanja otvorenih kartica. Startup Marathon Fusion prikupio je 25 milijuna dolara za fuzijske uređaje koji bi proizvodili aktinij-225 za liječenje raka. Ugradnja solarnih panela u EU-u ove je godine zastala na blizu 70 gigavata, objavio je SolarPower Europe.",
+          "izvor": "Hacker News, Bug, N1, Tportal"
+        }
+      ]
+    },
+    {
+      "naziv": "Tjedan ukratko",
+      "clanci": [
+        {
+          "naslov": "Pet stvari ovog tjedna",
+          "tekst": "1. Raspala se vladajuća koalicija: nakon spora oko spomen-parka obitelji Zec Plenković je smijenio Davida Vlajčića, a Domovinski pokret izašao je iz koalicije. Do subote je Ivan Šipić podnio ostavku i vratio se u Sabor, Ante Šušnjar ostao je ministar, a HDZ slaže novu većinu oslanjajući se na pojedinačne zastupnike. 2. Eksplozije u tvornici Prva Iskra u Bariču kraj Beograda odnijele su najmanje 16 života, a ozlijeđeno je više od 1.700 ljudi; američke službe za njih terete rusku GRU, a Srbija traži međunarodnu pomoć u istrazi. 3. Summit G20 na Floridi završio je bez proboja za Ukrajinu, ali Rusija i Ukrajina razmijenile su više od 2.000 zarobljenika, najviše od početka rata; dogovoreno je božićno primirje od 24. do 26. prosinca, a Zelenski predlaže njegovo produljenje. 4. Američki Kongres nadglasao je Trumpov veto, pa je zakon o objavi Epsteinovih spisa stupio na snagu; stručnjaci upozoravaju da bi pravna borba administracije mogla odgoditi objavu. 5. Val kibernetičkih napada uz pomoć umjetne inteligencije pogodio je i američko Ministarstvo pravosuđa, a hrvatski nacionalni CERT potvrdio je da je i u Hrvatskoj bilo takvih napada na ključne sektore.",
+          "izvor": "Novine, izdanja od 14. do 19. prosinca 2026."
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Rješenje jučerašnje mozgalice: dovoljna su dva vaganja. Podijeli kuglice u skupine od tri, tri i dvije, pa izvaži dvije trojke. Ako je vaga u ravnoteži, teža je kuglica među preostalom dvjema i drugim vaganjem odmah vidiš koja. Ako je jedna trojka teža, iz nje izvaži jednu kuglicu protiv druge: teža je ona koja prevagne, a ako su jednake, teža je treća. Zanimljivost: sutra je zimski solsticij, najkraći dan u godini, a Zemlja je Suncu najbliže tek početkom siječnja. Zima, dakle, nema veze s udaljenošću od Sunca, nego s nagibom Zemljine osi od oko 23,4°: zimi je sjeverna polutka okrenuta od Sunca, pa sunčeve zrake padaju koso i dan je kratak. Na južnoj polutci upravo je tada vrhunac ljeta."
+  }
+}

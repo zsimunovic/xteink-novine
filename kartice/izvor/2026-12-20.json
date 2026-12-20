@@ -1,0 +1,15 @@
+{
+  "datum": "2026-12-20",
+  "kartice": [
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "el fin de semana", "odgovor": "vikend (doslovno: kraj tjedna)", "primjer": "¿Qué haces el fin de semana? – Što radiš za vikend?"},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "el año [el anjo]", "odgovor": "godina; el año que viene – iduća godina", "primjer": "El año tiene doce meses. – Godina ima dvanaest mjeseci."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "la Navidad [la nabidad]", "odgovor": "Božić; ¡Feliz Navidad! – Sretan Božić!", "primjer": "La Navidad es en diciembre. – Božić je u prosincu."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "Kako se na španjolskom kaže \"subota\"?", "odgovor": "el sábado [el sabado]", "primjer": "El sábado no trabajo. – U subotu ne radim."},
+    {"kat": "ai", "prednja": "Što je ubacivanje uputa (prompt injection)?", "odgovor": "Napad u kojem se u tekst koji AI model čita (web-stranicu, e-mail, dokument) podmetnu skrivene upute kako bi model učinio nešto što korisnik nije tražio."},
+    {"kat": "ai", "prednja": "Što je SSH ključ?", "odgovor": "Par kriptografskih ključeva (privatni i javni) za sigurnu prijavu na udaljeno računalo ili poslužitelj, npr. GitLab, bez upisivanja lozinke."},
+    {"kat": "znanje", "prednja": "Što je zimski solsticij?", "odgovor": "Trenutak kad je sjeverna polutka najviše okrenuta od Sunca: najkraći dan i najdulja noć u godini; pada 21. ili 22. prosinca."},
+    {"kat": "znanje", "prednja": "Što je GRU?", "odgovor": "Ruska vojna obavještajna služba, dio Glavnog stožera ruskih oružanih snaga; povezuje se sa sabotažama i kibernetičkim napadima u inozemstvu."},
+    {"kat": "vijesti", "prednja": "Koliko je hrvatskih poduzeća koristilo AI u 2026. prema Eurostatu?", "odgovor": "23,9 % poduzeća s barem deset zaposlenih: 8,7 postotnih bodova više nego lani, ali 8,6 bodova ispod prosjeka EU-a."},
+    {"kat": "vijesti", "prednja": "Što je ministar Ivan Šipić učinio 19. prosinca 2026.?", "odgovor": "Podnio je ostavku na mjesto ministra demografije i vratio se u Sabor da podržava Plenkovićevu Vladu, protivno odluci Domovinskog pokreta."}
+  ]
+}

@@ -1,4 +1,4 @@
-D|2026-12-19
+D|2026-12-20
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -879,3 +879,47 @@ C|2026-12-19-10
 K|vijesti
 P|Koliko je Rimac Nevera proizvedeno do kraja proizvodnje u prosincu 2026.?
 O|Prema Indexu 71 primjerak od najavljenih 190; nasljednik nije u planu, a brend ostaje unutar Rimac Grupe.
+C|2026-12-20-01
+K|jezik
+P|el fin de semana
+O|vikend (doslovno: kraj tjedna)
+E|¿Qué haces el fin de semana? – Što radiš za vikend?
+C|2026-12-20-02
+K|jezik
+P|el año [el anjo]
+O|godina; el año que viene – iduća godina
+E|El año tiene doce meses. – Godina ima dvanaest mjeseci.
+C|2026-12-20-03
+K|jezik
+P|la Navidad [la nabidad]
+O|Božić; ¡Feliz Navidad! – Sretan Božić!
+E|La Navidad es en diciembre. – Božić je u prosincu.
+C|2026-12-20-04
+K|jezik
+P|Kako se na španjolskom kaže "subota"?
+O|el sábado [el sabado]
+E|El sábado no trabajo. – U subotu ne radim.
+C|2026-12-20-05
+K|ai
+P|Što je ubacivanje uputa (prompt injection)?
+O|Napad u kojem se u tekst koji AI model čita (web-stranicu, e-mail, dokument) podmetnu skrivene upute kako bi model učinio nešto što korisnik nije tražio.
+C|2026-12-20-06
+K|ai
+P|Što je SSH ključ?
+O|Par kriptografskih ključeva (privatni i javni) za sigurnu prijavu na udaljeno računalo ili poslužitelj, npr. GitLab, bez upisivanja lozinke.
+C|2026-12-20-07
+K|znanje
+P|Što je zimski solsticij?
+O|Trenutak kad je sjeverna polutka najviše okrenuta od Sunca: najkraći dan i najdulja noć u godini; pada 21. ili 22. prosinca.
+C|2026-12-20-08
+K|znanje
+P|Što je GRU?
+O|Ruska vojna obavještajna služba, dio Glavnog stožera ruskih oružanih snaga; povezuje se sa sabotažama i kibernetičkim napadima u inozemstvu.
+C|2026-12-20-09
+K|vijesti
+P|Koliko je hrvatskih poduzeća koristilo AI u 2026. prema Eurostatu?
+O|23,9 % poduzeća s barem deset zaposlenih: 8,7 postotnih bodova više nego lani, ali 8,6 bodova ispod prosjeka EU-a.
+C|2026-12-20-10
+K|vijesti
+P|Što je ministar Ivan Šipić učinio 19. prosinca 2026.?
+O|Podnio je ostavku na mjesto ministra demografije i vratio se u Sabor da podržava Plenkovićevu Vladu, protivno odluci Domovinskog pokreta.
