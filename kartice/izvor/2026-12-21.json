@@ -1,0 +1,15 @@
+{
+  "datum": "2026-12-21",
+  "kartice": [
+    {"kat": "jezik", "tema": "obitelj", "prednja": "la familia [la familja]", "odgovor": "obitelj", "primjer": "Mi familia es pequeña. – Moja obitelj je mala."},
+    {"kat": "jezik", "tema": "obitelj", "prednja": "el padre / la madre", "odgovor": "otac / majka; los padres – roditelji", "primjer": "Mi madre se llama Ana. – Moja majka se zove Ana."},
+    {"kat": "jezik", "tema": "obitelj", "prednja": "el hermano / la hermana [el ermano / la ermana]", "odgovor": "brat / sestra (h se ne izgovara)", "primjer": "Tengo una hermana. – Imam sestru."},
+    {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "Kako se na španjolskom kaže \"zima\"?", "odgovor": "el invierno [el imbjerno]", "primjer": "En invierno hace frío. – Zimi je hladno."},
+    {"kat": "ai", "prednja": "Što je usklađivanje (alignment) AI modela?", "odgovor": "Područje istraživanja i postupci kojima se nastoji postići da AI sustav slijedi namjere i vrijednosti ljudi, a ne neželjene ili vlastite ciljeve."},
+    {"kat": "ai", "prednja": "Što je jedinstvena prijava (single sign-on, SSO)?", "odgovor": "Sustav u kojem se korisnik prijavi jednom i time dobije pristup više aplikacija; primjeri su Keycloak ili prijava Google računom."},
+    {"kat": "znanje", "prednja": "Gdje je sjedište Eurojusta i čime se bavi?", "odgovor": "U Haagu; agencija EU-a koja pomaže državama u suradnji pri istragama i progonu teškog prekograničnog kriminala."},
+    {"kat": "znanje", "prednja": "Koja dva mora razdvaja Kerčki tjesnac, preko kojeg vodi Krimski most?", "odgovor": "Crno more i Azovsko more; most povezuje Krim s ruskim Tamanskim poluotokom."},
+    {"kat": "vijesti", "prednja": "Što su SDP i Možemo! potpisali 20. prosinca 2026.?", "odgovor": "Predizborni koalicijski sporazum o zajedničkom nastupu na idućim parlamentarnim izborima."},
+    {"kat": "vijesti", "prednja": "Kakvo je ograničenje Anthropic najavio za sljedeći Claude Opus (prosinac 2026.)?", "odgovor": "Model neće pomagati u istraživanju pretreniranja jezičnih modela (podaci, arhitekture, skaliranje), uz izuzeće za interno istraživanje."}
+  ]
+}
