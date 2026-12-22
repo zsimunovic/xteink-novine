@@ -1,0 +1,63 @@
+{
+ "datum": "2026-12-22",
+ "kartice": [
+  {
+   "kat": "jezik",
+   "tema": "obitelj",
+   "prednja": "el hijo / la hija [el iho / la iha]",
+   "odgovor": "sin / kći; los hijos – djeca (sinovi i kćeri)",
+   "primjer": "Tengo dos hijos. – Imam dvoje djece."
+  },
+  {
+   "kat": "jezik",
+   "tema": "obitelj",
+   "prednja": "el abuelo / la abuela [el abuelo / la abuela]",
+   "odgovor": "djed / baka; los abuelos – djed i baka",
+   "primjer": "Mis abuelos viven en Zagreb. – Moji djed i baka žive u Zagrebu."
+  },
+  {
+   "kat": "jezik",
+   "tema": "obitelj",
+   "prednja": "el esposo / la esposa",
+   "odgovor": "suprug / supruga (muž / žena)",
+   "primjer": "Esta es mi esposa, Marta. – Ovo je moja supruga Marta."
+  },
+  {
+   "kat": "jezik",
+   "tema": "obitelj",
+   "prednja": "Kako se na španjolskom kaže \"otac\"?",
+   "odgovor": "el padre",
+   "primjer": "Mi padre es alto. – Moj otac je visok."
+  },
+  {
+   "kat": "ai",
+   "prednja": "Što je klasifikator (classifier) kod AI sustava?",
+   "odgovor": "Model koji ulaz razvrstava u kategorije; AI tvrtke njime prepoznaju zahtjeve iz zabranjenih ili rizičnih područja i blokiraju ih ili preusmjere."
+  },
+  {
+   "kat": "ai",
+   "prednja": "Što je phishing?",
+   "odgovor": "Prevara lažnim porukama ili stranicama koje oponašaju banku, tvrtku ili servis kako bi žrtva sama upisala lozinku, kod ili podatke o kartici."
+  },
+  {
+   "kat": "znanje",
+   "prednja": "Što je Međunarodni sud pravde i gdje mu je sjedište?",
+   "odgovor": "Glavno sudsko tijelo UN-a koje rješava sporove među državama; sjedište mu je u Palači mira u Haagu."
+  },
+  {
+   "kat": "znanje",
+   "prednja": "Kojem je glasovitom vladaru Aristotel bio učitelj?",
+   "odgovor": "Aleksandru Velikom, makedonskom kralju, kojeg je podučavao kao dječaka u Miezi u Makedoniji."
+  },
+  {
+   "kat": "vijesti",
+   "prednja": "Na koju je ocjenu japanska agencija R&I podigla rejting Hrvatske (prosinac 2026.)?",
+   "odgovor": "S A- na A, uz stabilne izglede."
+  },
+  {
+   "kat": "vijesti",
+   "prednja": "Kako je Zastupnički dom SAD-a glasao o zakonima o izvozu AI čipova (21. 12. 2026.)?",
+   "odgovor": "331 za, nitko protiv; paket od tri zakona poslan je Trumpu nakon skandala u Nvidiji."
+  }
+ ]
+}

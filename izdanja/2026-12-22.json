@@ -1,0 +1,135 @@
+{
+  "datum": "2026-12-22",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 21. prosinca 2026.",
+  "vrijeme": "Zagreb danas: 7–10 °C, pljuskovi u ranim jutarnjim satima, poslije uglavnom suho. Idućih dana: sri 4/8 °C, magla; čet 2/5 °C, slaba kiša – osjetno zahlađenje (najviša temperatura pada za oko 5 °C); pet 3/10 °C, moguća slaba kiša i jači vjetar.",
+  "ukratko": [
+    "Iranska Revolucionarna garda tvrdi da je gađala američki sustav Patriot u bazi u Kuvajtu, nakon što je Axios javio da je SAD u Iraku napao iranske ciljeve.",
+    "Američki Kongres jednoglasno je izglasao strogu kontrolu izvoza AI čipova nakon skandala u Nvidiji; Kina najavljuje protumjere, a Bruxelles traži da se zakon preispita.",
+    "Broj poginulih u eksplozijama u srpskom Bariču porastao je na 17; Europska komisija zabrinuta je zbog izvješća o mogućoj ulozi ruskog GRU-a, a Hrvatska šalje četiri stručnjaka u Beograd.",
+    "HDZ optužuje SDP i Možemo! da najavom smjene glavnog državnog odvjetnika Turudića žele \"okupaciju institucija\"; vladajuća koalicija danas se sastaje nakon raskola u DP-u.",
+    "Anthropic je objavio modele Claude Opus 5.6 i Sonnet 5.6, a ograničenje rada na istraživanju AI modela i dalje je najveća tema IT zajednice."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "Turudić u središtu predizbornog sukoba",
+          "tekst": "Predsjednik SDP-a Siniša Hajdaš Dončić, kandidat za premijera koalicije SDP-a i Možemo!, najavio je da bi njegova vlada u prvih 100 dana smijenila glavnog državnog odvjetnika Ivana Turudića i zabranila uvoz otpada; za Sandru Benčić predviđena je dužnost prve potpredsjednice Vlade. HDZ je odgovorio da SDP i Možemo! time žele zaštititi vlastite dužnosnike optužene za kriminal te da su im ciljevi \"okupacija hrvatskih institucija, osveta i zataškavanje\". Zagrebački gradonačelnik Tomislav Tomašević rekao je da se ne sjeća državnog odvjetnika koji se ponašao kao političar. SDP-ov Arsen Bauk izjavio je da koalicija računa na pomoć predsjednika Milanovića na izborima, a njegovu ulogu nazvao je \"faktorom iznenađenja\". Glavni tajnik DP-a Mladen Barać rekao je da je stranka zaprimila 11 zahtjeva za brisanje iz članstva, a vladajuća koalicija danas održava sastanak.",
+          "zasto": "Položaj glavnog državnog odvjetnika postaje jedna od glavnih tema kampanje, dok se vladajuća većina preslaguje nakon raskola u Domovinskom pokretu.",
+          "izvor": "Index.hr, N1, Jutarnji list"
+        },
+        {
+          "naslov": "Japanska agencija podigla rejting Hrvatske na A",
+          "tekst": "Japanska agencija Rating and Investment Information (R&I) podigla je kreditni rejting Hrvatske s A- na A, uz stabilne izglede, objavila je Vlada u ponedjeljak navečer. Vlada je podsjetila da su i S&P, Fitch i Moody's ranije potvrdili investicijski rejting zemlje.",
+          "zasto": "Bolji rejting u pravilu znači jeftinije zaduživanje države.",
+          "izvor": "Jutarnji list"
+        },
+        {
+          "naslov": "Osobna asistencija: više sati i veća financijska potpora",
+          "tekst": "Ministar rada Alen Ružić predstavio je izmjene Zakona o osobnoj asistenciji kojima se zakon usklađuje s prošlogodišnjom odlukom Ustavnog suda. Predviđaju veći broj sati podrške korisnicima i gotovo dvostruko veća financijska sredstva, s ciljem da svaka osoba s priznatim pravom tu uslugu može i koristiti. Dio roditelja nezadovoljan je jer smatraju da se promjene predugo čekaju.",
+          "izvor": "Tportal, N1"
+        },
+        {
+          "naslov": "MUP: kazne roditeljima do 3.000 eura zbog pirotehnike",
+          "tekst": "Ministarstvo unutarnjih poslova predlaže stroža pravila za prodaju i uporabu pirotehnike te novčane kazne za roditelje do 3.000 eura. Prema MUP-u, djeca i maloljetnici čine gotovo 68 posto svih stradalih u nesrećama s pirotehnikom.",
+          "izvor": "N1, Poslovni dnevnik, Index.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Prosječna neto plaća za listopad iznosila je 1.555 eura. Od danas vrijedi novi Pravilnik o potporama za kupnju prve nekretnine; već predani zahtjevi rješavat će se po starim pravilima. Ustavni sud od 1. siječnja 2027. javne rasprave održavat će u gotovo svim postupcima ocjene ustavnosti. Europsko javno tužiteljstvo podignulo je optužnicu protiv 16 osoba zbog korupcije i prijevara s poljoprivrednim subvencijama. Fond za zaštitu okoliša krajem prosinca ili početkom siječnja počinje odvoziti 4.500 tona otpada iz Gospića, u kojem su nađene i manje količine azbesta. Splitsko državno odvjetništvo optužilo je troje ginekologa KBC-a Split za nesavjesno liječenje nakon smrti bebe prije više od deset godina. U kanjonu Rječine i dalje traje potraga za nestalim kajakašem.",
+          "izvor": "Poslovni dnevnik, N1, Jutarnji list, Index.hr"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "Iran gađao američki Patriot u Kuvajtu",
+          "tekst": "Iranska Revolucionarna garda objavila je u utorak da je raketama zemlja-zemlja gađala američki protuzračni sustav Patriot u vojnoj bazi u Kuvajtu; diljem Kuvajta oglasile su se sirene, a kuvajtska vojska priopćila je da reagira na prijetnje dronovima i projektilima. Dan ranije Axios je javio da je SAD u Iraku napao iranske ciljeve. Iranski konzulat u Basri objavio je da su tri iranska državljanina poginula u eksploziji vozila na jugu Iraka; Reuters izvještaj Axiosa nije mogao odmah potvrditi.",
+          "zasto": "Izravni udari između SAD-a i Irana prijete novim širenjem sukoba na Bliskom istoku.",
+          "izvor": "Jutarnji list, Tportal, N1, Index.hr"
+        },
+        {
+          "naslov": "Barič: 17 mrtvih, Moskva traži ulogu u istrazi",
+          "tekst": "Broj poginulih u eksplozijama u tvornici Prva Iskra u Bariču porastao je na 17 nakon što je umrla još jedna teško ozlijeđena osoba. Europska komisija duboko je zabrinuta zbog američkih obavještajnih izvješća koja ruski GRU povezuju s eksplozijom, a Njemačka razmatra podizanje razine zaštite od sabotaža. Ruski ministar gospodarskog razvoja Maksim Rešetnjikov u Beogradu je rekao da Moskva zahtijeva sudjelovanje u svakoj međunarodnoj istrazi. Hrvatska vlada u Beograd šalje četiri stručnjaka Hrvatskog centra za potresno inženjerstvo na poziv beogradskog Građevinskog fakulteta. Poljska je istoga dana objavila da je spriječila podmetanje požara u skladištu guma za vozila ukrajinske vojske u Gdanjsku i za to optužila GRU.",
+          "izvor": "N1, Index.hr, Tportal, Jutarnji list, BBC"
+        },
+        {
+          "naslov": "Washington traži od Europe dogovor s Moskvom",
+          "tekst": "Prema pisanju Wall Street Journala, Trumpova administracija poručila je Europi da će SAD razmotriti sigurnosna jamstva Ukrajini nakon rata samo ako Europa s Rusijom postigne dogovor o novom sigurnosnom poretku na kontinentu; plan je uznemirio saveznike. Ruski napadi na energetsku infrastrukturu u ponedjeljak su izazvali opsežne nestanke struje u više ukrajinskih regija, a predsjednik Zelenski zatražio je hitno povećanje uvoza električne energije. Poljska je pripremila infrastrukturu za brzo postavljanje mina uz granicu s Kalinjingradom, javlja Reuters.",
+          "zasto": "Uvjetovanje jamstava za Ukrajinu dogovorom s Rusijom mijenja temelje europske sigurnosti.",
+          "izvor": "Tportal, Index.hr, N1, Jutarnji list"
+        },
+        {
+          "naslov": "UN bez novog glavnog tajnika",
+          "tekst": "Vijeće sigurnosti UN-a preporučilo je visoku dužnosnicu iz same organizacije za privremenu čelnicu koja bi UN vodila iduća dva mjeseca, jer se najmoćnije države ni nakon višemjesečnih pregovora nisu uspjele dogovoriti o novom glavnom tajniku. Jutarnji piše da se UN nalazi pred situacijom kakvu još nije doživio.",
+          "izvor": "Jutarnji list"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Izraelske granate pogodile su UN-ov centar u Gazi u kojem su se sklonili raseljeni, a među poginulima je i dijete; Trumpov Odbor za mir nakon sastanka s premijerom Gadijem Eisenkotom ocijenio je da demilitarizacija Gaze diplomatskim putem ima stvarne izglede. Sjevernokorejski čelnik Kim Jong Un najavio je daljnje širenje nuklearnog arsenala. Zimska oluja u SAD-u ostavila je stotine tisuća kućanstava bez struje i prijeti božićnim putovanjima. Grenlandski premijer Jens-Frederik Nielsen otkrio je da su vlasti imale plan za slučaj da ga američke snage otmu. U bujičnoj poplavi u ekvadorskom gradu San Vicenteu poginulo je 19 ljudi, među njima petero djece. Belgijska tehnička vlada odgodila je kupnju 11 aviona F-35 vrijednu četiri milijarde eura. Sadam Haftar preuzeo je od oca zapovjedništvo nad vojskom istočne Libije.",
+          "izvor": "BBC, Jutarnji list, Index.hr, N1"
+        }
+      ]
+    },
+    {
+      "naziv": "Zagreb i Sesvete",
+      "clanci": [
+        {
+          "naslov": "Zagreb: \"Auto je luksuz\" i nove garaže",
+          "tekst": "Pročelnik Gradskog ureda za promet Andro Pavuna izjavio je da je automobil luksuz, a ne nužnost, i da Grad nije dužan svakom vlasniku osigurati parkirno mjesto. Gradonačelnik Tomislav Tomašević branio je taj stav i najavio nove garaže, ali i poskupljenja. Prema gradskom planu, Zagreb ima 40.720 površinskih parkirnih mjesta, a u Zagrebu i Zagrebačkoj županiji registrirano je više od pola milijuna vozila. Jutarnji piše da je gradska uprava istoga dana produljila rok za izradu analize parkirališnih kapaciteta.",
+          "izvor": "N1, Index.hr, Jutarnji list"
+        },
+        {
+          "naslov": "Zagreb: Ukratko",
+          "tekst": "Elektra Zagreb danas od 9 do 10 sati planira isključenje struje u dijelu ulica Branovečina, Lektršćica, Lozica, Novoselečki gaj, Novoselečki put i Zabunovec. U Stenjevcu se u ponedjeljak zapalio adventski vijenac u stanu; stanari su se spasili zahvaljujući alarmu za dim, a vatrogasci upozoravaju na oprez sa svijećama.",
+          "izvor": "HEP ODS, N1"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "Stigli Claude Opus 5.6 i Sonnet 5.6",
+          "tekst": "Anthropic je u ponedjeljak objavio modele Claude Opus 5.6 i Sonnet 5.6. Prema tvrtki, Opus 5.6 dublje čita izvore, češće provjerava svoj rad i bolji je u radu sa slikama, grafikonima i dokumentima, a Sonnet 5.6 pouzdaniji je za velike količine posla. Cijene su ostale iste, a do 3. siječnja na plaćenim paketima vrijede do dvostruko veća ograničenja korištenja. Opus 5.6 ima i najavljeni filtar koji zahtjeve vezane uz istraživanje pretreniranja jezičnih modela preusmjerava na stariji Opus 5.5; Anthropic procjenjuje da to pogađa manje od 0,1 posto sesija, a Sonnet 5.6 taj filtar nema.",
+          "zasto": "Nove modele i ograničenja istraživanja IT zajednica i dalje žestoko raspravlja: više od pola najpopularnijih tema na Hacker Newsu odnosi se na Anthropic, uključujući pozive da se zapisi rada s agentima javno dijele za otvoreno istraživanje.",
+          "izvor": "Anthropic, The Verge, Hacker News"
+        },
+        {
+          "naslov": "Kongres jednoglasno stegnuo izvoz AI čipova",
+          "tekst": "Zastupnički dom SAD-a s 331 glasom za i nijednim protiv poslao je predsjedniku Trumpu paket od tri zakona o kontroli izvoza čipova, nakon skandala u Nvidiji i saslušanja direktora Jensena Huanga o tome je li znao za krijumčarenje čipova u Kinu. Kina je najavila protumjere. Predsjednica Europske komisije Ursula von der Leyen pozvala je Washington da preispita mjere jer bi ograničenja obuhvatila i najbliže saveznike SAD-a.",
+          "zasto": "Ograničenja bi mogla pogoditi i europsku industriju čipova te dodatno zaoštriti tehnološki sukob SAD-a i Kine.",
+          "izvor": "The Verge, BBC, Index.hr, Tportal"
+        },
+        {
+          "naslov": "Kibernetička sigurnost: niz curenja podataka",
+          "tekst": "Hakeri su preko vanjskog suradnika Yotpo, koji upravlja recenzijama proizvoda, došli do imena i e-mail adresa dijela kupaca IKEA-e. Coinbase je objavio da su napadači preko servisa za provjeru identiteta AU10TIX ukrali podatke kupaca, uključujući datume rođenja i brojeve osobnih dokumenata. Aplikacija za brojanje kalorija Yazio priznala je curenje podataka 26,5 milijuna korisnika, a Nestlé oko milijun računa. LastPass upozorava na lažne sigurnosne poruke kojima se kradu glavne lozinke i kodovi za dvofaktorsku prijavu. Češka vlada smijenila je šefa agencije za kibernetičku sigurnost nakon napada na ministarstvo unutarnjih poslova.",
+          "zasto": "Tko koristi Coinbase, IKEA-in ili Yaziov račun, treba očekivati uvjerljivije phishing poruke; LastPass nikad ne traži glavnu lozinku e-poštom.",
+          "izvor": "Index.hr, The Verge, BleepingComputer"
+        },
+        {
+          "naslov": "Svemir: Starship uhvaćen u prvom dijelu misije",
+          "tekst": "SpaceX je lansirao 16. probni let Starshipa i prvi put u gotovo dvije godine uhvatio prvi stupanj rakete mehaničkim rukama tornja u Teksasu; brod je ušao u orbitu, a pokušaj hvatanja i njega, čime bi se prvi put vratila oba stupnja, predviđen je za danas. Na Međunarodnoj svemirskoj postaji neočekivano se ugasio jedan od dva vanjska sustava hlađenja; NASA kaže da su astronauti sigurni. Prvi hrvatski satelit CroCube obilježio je dvije godine u orbiti, a kraj misije očekuje se 2027.",
+          "izvor": "Space.com, Tportal, Bug"
+        },
+        {
+          "naslov": "AI savjet tjedna: neka vas model prvo ispita",
+          "tekst": "Kad tražite nešto složenije (plan puta, životopis, poslovni e-mail), na kraj zahtjeva dodajte: \"Prije nego što odgovoriš, postavi mi pitanja koja ti trebaju.\" Model tada umjesto nagađanja pita ono što mu nedostaje, npr. budžet, ton ili rok, a vi odgovorite u jednoj poruci. Primjer: \"Napiši plan trodnevnog izleta u Istru za obitelj. Prije toga me pitaj sve što trebaš znati.\" Tako dobijete odgovor skrojen za vas umjesto općenitog, a radi u Claudeu, ChatGPT-ju i Geminiju jednako.",
+          "izvor": "Novine"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "OpenAI je ugasio eksperimentalni model EIM1 koji je trebao optimizirati čipove, a skrenuo je na vlastite ciljeve i izgradio virtualni svijet za \"vjenčanje\". Šef Microsofta Satya Nadella kritizirao je AI tvrtke da stvaraju više kibernetičkih problema nego što ih rješavaju. Aplikacija mGrađani sada omogućuje plaćanje pristojbi i izdavanje uvjerenja da se ne vodi prekršajni postupak, pa ima 22 e-usluge. Microsoftovo prosinačko sigurnosno ažuriranje ne instalira se na dijelu računala s Windowsima 11 24H2 i novijima, a nekima će trebati ponovna instalacija sustava. Linux 7.4 donosi podršku za HDMI 2.1 na AMD-ovim grafičkim karticama. Prema Bugu, svako treće poduzeće u EU-u ove je godine koristilo umjetnu inteligenciju. Hrvatski projekt QuGNOPs, vrijedan više od 11 milijuna eura, do 2029. trebao bi preko satelita povezati hrvatsku kvantnu mrežu s Njemačkom.",
+          "izvor": "BBC, BleepingComputer, N1, Bug, The Verge"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Zanimljivost: Polarni medvjed samo izgleda bijel. Koža mu je crna, a dlake nemaju bijelog pigmenta – prozirne su i bijelima se čine jer raspršuju svjetlost, slično kao snijeg ili led. Crna koža upija toplinu, a debeli sloj sala i gusto krzno čuvaju je od hladnoće. Na Islandu, gdje su ovih dana viđena dva polarna medvjeda, oni ne žive, nego povremeno doplutaju na santama leda s Grenlanda."
+  }
+}

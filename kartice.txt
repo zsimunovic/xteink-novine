@@ -1,4 +1,4 @@
-D|2026-12-21
+D|2026-12-22
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -967,3 +967,47 @@ C|2026-12-21-10
 K|vijesti
 P|Kakvo je ograničenje Anthropic najavio za sljedeći Claude Opus (prosinac 2026.)?
 O|Model neće pomagati u istraživanju pretreniranja jezičnih modela (podaci, arhitekture, skaliranje), uz izuzeće za interno istraživanje.
+C|2026-12-22-01
+K|jezik
+P|el hijo / la hija [el iho / la iha]
+O|sin / kći; los hijos – djeca (sinovi i kćeri)
+E|Tengo dos hijos. – Imam dvoje djece.
+C|2026-12-22-02
+K|jezik
+P|el abuelo / la abuela [el abuelo / la abuela]
+O|djed / baka; los abuelos – djed i baka
+E|Mis abuelos viven en Zagreb. – Moji djed i baka žive u Zagrebu.
+C|2026-12-22-03
+K|jezik
+P|el esposo / la esposa
+O|suprug / supruga (muž / žena)
+E|Esta es mi esposa, Marta. – Ovo je moja supruga Marta.
+C|2026-12-22-04
+K|jezik
+P|Kako se na španjolskom kaže "otac"?
+O|el padre
+E|Mi padre es alto. – Moj otac je visok.
+C|2026-12-22-05
+K|ai
+P|Što je klasifikator (classifier) kod AI sustava?
+O|Model koji ulaz razvrstava u kategorije; AI tvrtke njime prepoznaju zahtjeve iz zabranjenih ili rizičnih područja i blokiraju ih ili preusmjere.
+C|2026-12-22-06
+K|ai
+P|Što je phishing?
+O|Prevara lažnim porukama ili stranicama koje oponašaju banku, tvrtku ili servis kako bi žrtva sama upisala lozinku, kod ili podatke o kartici.
+C|2026-12-22-07
+K|znanje
+P|Što je Međunarodni sud pravde i gdje mu je sjedište?
+O|Glavno sudsko tijelo UN-a koje rješava sporove među državama; sjedište mu je u Palači mira u Haagu.
+C|2026-12-22-08
+K|znanje
+P|Kojem je glasovitom vladaru Aristotel bio učitelj?
+O|Aleksandru Velikom, makedonskom kralju, kojeg je podučavao kao dječaka u Miezi u Makedoniji.
+C|2026-12-22-09
+K|vijesti
+P|Na koju je ocjenu japanska agencija R&I podigla rejting Hrvatske (prosinac 2026.)?
+O|S A- na A, uz stabilne izglede.
+C|2026-12-22-10
+K|vijesti
+P|Kako je Zastupnički dom SAD-a glasao o zakonima o izvozu AI čipova (21. 12. 2026.)?
+O|331 za, nitko protiv; paket od tri zakona poslan je Trumpu nakon skandala u Nvidiji.
