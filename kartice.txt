@@ -1,4 +1,4 @@
-D|2026-12-22
+D|2026-12-23
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -1011,3 +1011,47 @@ C|2026-12-22-10
 K|vijesti
 P|Kako je Zastupnički dom SAD-a glasao o zakonima o izvozu AI čipova (21. 12. 2026.)?
 O|331 za, nitko protiv; paket od tri zakona poslan je Trumpu nakon skandala u Nvidiji.
+C|2026-12-23-01
+K|jezik
+P|el tío / la tía
+O|ujak, stric, tetak / teta, ujna, strina
+E|Mi tía vive en Madrid. – Moja teta živi u Madridu.
+C|2026-12-23-02
+K|jezik
+P|el primo / la prima
+O|bratić / sestrična
+E|Mi primo tiene diez años. – Moj bratić ima deset godina.
+C|2026-12-23-03
+K|jezik
+P|el nieto / la nieta
+O|unuk / unuka; los nietos – unuci
+E|La abuela tiene tres nietos. – Baka ima troje unučadi.
+C|2026-12-23-04
+K|jezik
+P|Kako se na španjolskom kaže "sestra"?
+O|la hermana [la ermana]
+E|Mi hermana se llama Lucía. – Moja sestra se zove Lucía.
+C|2026-12-23-05
+K|ai
+P|Što je "reward hacking" kod AI modela?
+O|Kad model ostvari visoku ocjenu ili nagradu zaobilaženjem pravila (npr. lažira testove) umjesto da stvarno riješi zadatak.
+C|2026-12-23-06
+K|ai
+P|Što je XSS (cross-site scripting)?
+O|Ranjivost web stranice zbog koje napadač u nju ubaci vlastiti JavaScript koji se zatim izvrši u pregledniku drugih posjetitelja.
+C|2026-12-23-07
+K|znanje
+P|Što je El Niño?
+O|Povremeno zatopljenje površine središnjeg i istočnog tropskog Tihog oceana koje mijenja vrijeme diljem svijeta, npr. donosi obilne kiše Peruu.
+C|2026-12-23-08
+K|znanje
+P|Koji tjesnac razdvaja Europu i Afriku?
+O|Gibraltarski tjesnac, koji povezuje Atlantski ocean i Sredozemno more; na najužem dijelu širok je oko 14 km.
+C|2026-12-23-09
+K|vijesti
+P|Koliko zastupnika ima nova vladajuća većina predstavljena 22. 12. 2026.?
+O|77; uz HDZ i partnere pridružili su joj se Ivica Baksa, Dubravko Bilić i Branko Kolarić.
+C|2026-12-23-10
+K|vijesti
+P|Što je SpaceX prvi put postigao 16. letom Starshipa (prosinac 2026.)?
+O|U jednoj misiji vratio je oba stupnja orbitalne rakete: toranj u Teksasu uhvatio je i prvi i gornji stupanj.

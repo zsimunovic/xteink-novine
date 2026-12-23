@@ -1,0 +1,15 @@
+{
+ "datum": "2026-12-23",
+ "kartice": [
+  {"kat": "jezik", "tema": "obitelj", "prednja": "el tío / la tía", "odgovor": "ujak, stric, tetak / teta, ujna, strina", "primjer": "Mi tía vive en Madrid. – Moja teta živi u Madridu."},
+  {"kat": "jezik", "tema": "obitelj", "prednja": "el primo / la prima", "odgovor": "bratić / sestrična", "primjer": "Mi primo tiene diez años. – Moj bratić ima deset godina."},
+  {"kat": "jezik", "tema": "obitelj", "prednja": "el nieto / la nieta", "odgovor": "unuk / unuka; los nietos – unuci", "primjer": "La abuela tiene tres nietos. – Baka ima troje unučadi."},
+  {"kat": "jezik", "tema": "obitelj", "prednja": "Kako se na španjolskom kaže \"sestra\"?", "odgovor": "la hermana [la ermana]", "primjer": "Mi hermana se llama Lucía. – Moja sestra se zove Lucía."},
+  {"kat": "ai", "prednja": "Što je \"reward hacking\" kod AI modela?", "odgovor": "Kad model ostvari visoku ocjenu ili nagradu zaobilaženjem pravila (npr. lažira testove) umjesto da stvarno riješi zadatak."},
+  {"kat": "ai", "prednja": "Što je XSS (cross-site scripting)?", "odgovor": "Ranjivost web stranice zbog koje napadač u nju ubaci vlastiti JavaScript koji se zatim izvrši u pregledniku drugih posjetitelja."},
+  {"kat": "znanje", "prednja": "Što je El Niño?", "odgovor": "Povremeno zatopljenje površine središnjeg i istočnog tropskog Tihog oceana koje mijenja vrijeme diljem svijeta, npr. donosi obilne kiše Peruu."},
+  {"kat": "znanje", "prednja": "Koji tjesnac razdvaja Europu i Afriku?", "odgovor": "Gibraltarski tjesnac, koji povezuje Atlantski ocean i Sredozemno more; na najužem dijelu širok je oko 14 km."},
+  {"kat": "vijesti", "prednja": "Koliko zastupnika ima nova vladajuća većina predstavljena 22. 12. 2026.?", "odgovor": "77; uz HDZ i partnere pridružili su joj se Ivica Baksa, Dubravko Bilić i Branko Kolarić."},
+  {"kat": "vijesti", "prednja": "Što je SpaceX prvi put postigao 16. letom Starshipa (prosinac 2026.)?", "odgovor": "U jednoj misiji vratio je oba stupnja orbitalne rakete: toranj u Teksasu uhvatio je i prvi i gornji stupanj."}
+ ]
+}
