@@ -1,0 +1,15 @@
+{
+ "datum": "2026-12-25",
+ "kartice": [
+  {"kat": "jezik", "tema": "obitelj", "prednja": "el sobrino / la sobrina", "odgovor": "nećak / nećakinja; los sobrinos – nećaci", "primjer": "Mi sobrina tiene cinco años. – Moja nećakinja ima pet godina."},
+  {"kat": "jezik", "tema": "obitelj", "prednja": "¿Tienes hermanos? [tjenes ermanos]", "odgovor": "Imaš li braće i sestara? (odgovor: Sí, tengo un hermano. – Da, imam brata.)", "primjer": "¿Tienes hermanos? No, soy hijo único. – Imaš li braće? Ne, jedinac sam."},
+  {"kat": "jezik", "tema": "obitelj", "prednja": "el niño / la niña [el ninjo / la ninja]", "odgovor": "dječak / djevojčica; los niños – djeca", "primjer": "Los niños juegan en el parque. – Djeca se igraju u parku."},
+  {"kat": "jezik", "tema": "obitelj", "prednja": "Kako se na španjolskom kaže \"baka\"?", "odgovor": "la abuela (djed – el abuelo)", "primjer": "Mi abuela hace pan. – Moja baka peče kruh."},
+  {"kat": "ai", "prednja": "Što su stražnja vrata (backdoor) u softveru?", "odgovor": "Skriveni način zaobilaženja zaštite koji napadaču ili autoru omogućuje pristup sustavu ili veće ovlasti bez znanja korisnika."},
+  {"kat": "ai", "prednja": "Što je embedding (ugrađivanje) kod AI modela?", "odgovor": "Prikaz teksta, slike ili zvuka kao niza brojeva (vektora) tako da sadržaji sličnog značenja imaju bliske vektore; koristi se za pretraživanje po značenju."},
+  {"kat": "znanje", "prednja": "Kada je lansiran svemirski teleskop James Webb?", "odgovor": "25. prosinca 2021., raketom Ariane 5 iz Francuske Gvajane; zajednički je projekt NASA-e, ESA-e i Kanadske svemirske agencije."},
+  {"kat": "znanje", "prednja": "Što je bilo Božićno primirje 1914.?", "odgovor": "Neslužbeni prekid borbi na Zapadnom bojištu u Prvom svjetskom ratu kad su se britanski i njemački vojnici oko Božića susretali na ničijoj zemlji."},
+  {"kat": "vijesti", "prednja": "Što je Finska srušila u svom zračnom prostoru u prosincu 2026.?", "odgovor": "Letjelicu za koju predsjednik Stubb kaže da je najvjerojatnije bila ruska krstareća raketa; NATO i EU osudili su \"neodgovornu provokaciju\"."},
+  {"kat": "vijesti", "prednja": "Što predviđa nuklearni akcijski plan koji je Vlada usvojila u prosincu 2026.?", "odgovor": "Analize tehnologije i financiranja nuklearnih elektrana u 2027.; o lokacijama će se odlučivati nakon posebnog zakona."}
+ ]
+}

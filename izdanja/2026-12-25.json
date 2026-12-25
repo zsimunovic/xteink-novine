@@ -1,0 +1,130 @@
+{
+  "datum": "2026-12-25",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 24. i 25. prosinca 2026.",
+  "vrijeme": "Zagreb danas: 1–9 °C, promjenjivo oblačno uz sunčana razdoblja, kiša malo vjerojatna, navečer umjeren sjeveroistočnjak. Idućih dana: sub 1/7 °C, navečer moguća magla; ned 0/7 °C, niska naoblaka i magla; pon -1/7 °C, jutarnja magla i moguć mraz.",
+  "ukratko": [
+    "Prvo dvodnevno božićno primirje između Rusije i Ukrajine uglavnom se poštuje, javlja američko zapovjedništvo za Europu; Zelenski i Europa traže produljenje, a Kremlj se tome opire.",
+    "Finski predsjednik Alexander Stubb izjavio je da je objekt koji je finsko zrakoplovstvo srušilo u svom zračnom prostoru najvjerojatnije bila ruska krstareća raketa; NATO i EU osudili su \"neodgovornu provokaciju\".",
+    "Vlada je usvojila Akcijski plan za razvoj nuklearne energije: u 2027. slijede analize tehnologije i financiranja, a lokacije čekaju poseban zakon.",
+    "Trump neće staviti veto na zakon kojim se ograničava izvoz naprednih AI čipova u Kinu, a Peking prijeti protumjerama i upozorava na globalni gospodarski kaos.",
+    "Googleovi istraživači otkrili su stražnja vrata podmetnuta prije godinu dana u Debianove pakete alata Anacron, koja pogađaju i Ubuntu i Kali Linux."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "Vlada usvojila plan za nuklearnu energiju",
+          "tekst": "Vlada je usvojila Akcijski plan za razvoj nuklearne energije. Prema planu, tijekom 2027. izradit će se analize tehnologije i načina financiranja nuklearnih elektrana, dok će se o mogućim lokacijama odlučivati tek nakon donošenja posebnog zakona.",
+          "zasto": "To je prvi konkretan korak prema mogućoj gradnji nuklearke u Hrvatskoj, no odluka o tome je još godinama daleko.",
+          "izvor": "Poslovni dnevnik"
+        },
+        {
+          "naslov": "Božićne poruke i prepucavanje oko Milanovićeve čestitke",
+          "tekst": "Zagrebački nadbiskup Dražen Kutleša u božićnoj je homiliji u zagrebačkoj katedrali poručio da oni kojima je povjerena briga za opće dobro snose veliku odgovornost, istaknuvši demografsku obnovu kao jedno od najvažnijih pitanja nacionalne budućnosti. Na Badnjak je rekao da je potrebna Hrvatska u kojoj se pošten čovjek neće osjećati naivnim. Misi su nazočili premijer Andrej Plenković, predsjednik Sabora Gordan Jandroković i niz ministara; čestitku predsjednika Republike odbili su komentirati, a ministar vanjskih poslova Gordan Grlić Radman rekao je: \"Možda on ima problema, ali Hrvatska nema.\" Pozornost je privukao i pravomoćno osuđeni poduzetnik Tomislav Horvatinčić, koji je s HDZ-ovcima primio pričest.",
+          "izvor": "Index.hr, N1, Jutarnji list"
+        },
+        {
+          "naslov": "Ptičja gripa: Srbija povlači hrvatsku puretinu",
+          "tekst": "Zbog pojave ptičje gripe u Hrvatskoj Srbija je naredila hitno povlačenje dijela svježeg purećeg mesa iz klaonice Vindon iz Slavonskog Broda i upozorila građane da ga ne jedu. U Hrvatskoj je Spar iz predostrožnosti opozvao proizvod SPAR Dalmatinska panceta (100 g) zbog moguće prisutnosti bakterije Listeria monocytogenes, objavio je Državni inspektorat.",
+          "zasto": "Tko ima opozvanu pancetu, neka je ne jede i vrati u trgovinu.",
+          "izvor": "Tportal, Index.hr, N1"
+        },
+        {
+          "naslov": "Geoportal: osobni podaci vidljivi svima",
+          "tekst": "Na Geoportalu Državne geodetske uprave, središnjem mjestu za pregled prostornih podataka, javno su vidljivi podaci poput OIB-a, adrese i nekretnina pojedinih građana, upozorava N1, koji je o tome zatražio mišljenje Agencije za zaštitu osobnih podataka (AZOP).",
+          "izvor": "N1"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Od Nove godine cestarina za tunel Karavanke za vozila do 3,5 tone raste s 9 na 9,30 eura. Udruga Malo čudo iz Slavonskog Broda i na Božić je mirno stajala na Markovu trgu upozoravajući na neriješeno pitanje bolovanja i zamjenske skrbi za roditelje njegovatelje, a ministru Ružiću zamjera neispunjena obećanja. Rekreativni ribolovci na moru po novim će pravilima morati prijavljivati svaki ulov. Uz novi sustav elektroničke naplate cestarine kazne do 10.000 eura prijete i subjektima zaduženima za naplatu, a ne samo vozačima. Uhićen je načelnik Općine Novo Virje Mirko Remetović, koji je, prema policiji, pijan s 20-godišnjakom napao i lakše ozlijedio prometnog policajca. Policija traga za počiniteljem koji je na Badnjak postavio cigle i beton na pruge u Ratkovici. Na Badnjak je u 63. godini preminuo vinar Davor Zdjelarević, \"Mister Graševina\", jedan od pionira hrvatskog privatnog vinarstva.",
+          "izvor": "Poslovni dnevnik, Tportal, N1, Jutarnji list, Index.hr"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "Božićno primirje se drži, Kremlj ne želi produljenje",
+          "tekst": "Dvodnevno božićno primirje između Rusije i Ukrajine, prvo od tri dogovorena kratka prekida vatre u iduća dva tjedna, uglavnom se poštuje, priopćilo je američko zapovjedništvo za Europu (EUCOM). Prestali su dalekometni napadi, ali obje strane optužuju jedna drugu za udare dronovima i topništvom. Zelenski je rekao da primirje spašava živote i predložio da traje barem od Božića kroz sljedeća dva tjedna; Europa od Moskve traži produljenje do 8. siječnja, no Kremlj se tome opire. Rusija je u petak objavila da je ponovno otvorila za automobile Krimski most oštećen u ukrajinskim napadima, a Putin je potpisao dekret o novačenju 286.000 ljudi u 2027., 25.000 više nego ove godine. Primirje bi trebalo trajati do kraja 26. prosinca.",
+          "zasto": "Za sada je riječ tek o kratkim predasima; o produljenju ovisi hoće li blagdani donijeti stvarno smirivanje rata.",
+          "izvor": "N1, BBC, Index.hr, Poslovni dnevnik, Jutarnji list"
+        },
+        {
+          "naslov": "Finska: srušili smo rusku krstareću raketu",
+          "tekst": "Bespilotna letjelica koju je finsko ratno zrakoplovstvo srušilo u svom zračnom prostoru u srijedu najvjerojatnije je bila ruska krstareća raketa lansirana iz zrakoplova, izjavio je u petak finski predsjednik Alexander Stubb, koji je o tome razgovarao s glavnim tajnikom NATO-a Markom Rutteom. Finski premijer sazvao je izvanrednu konferenciju za novinare. Rutte i šefica europske diplomacije Kaja Kallas odvojeno su osudili \"neodgovornu provokaciju\" Rusije.",
+          "zasto": "Riječ je o ozbiljnom incidentu na granici NATO-a, o kojem se raspravlja i u IT zajednici na Hacker Newsu.",
+          "izvor": "Jutarnji list, N1, Index.hr"
+        },
+        {
+          "naslov": "Srbija bira predsjednika, Trump sumnja u ruski trag u Bariču",
+          "tekst": "U Srbiji je na snazi predizborna šutnja uoči predsjedničkih izbora u nedjelju, 27. prosinca, na kojima se od tri kandidata očekuje pobjeda akademika Radomira Saičića, izabranika studentskog pokreta; kampanje zbog tragedije u Bariču gotovo nije bilo, a SNS je pozvao na bojkot. Američki predsjednik Donald Trump doveo je u pitanje odgovornost Rusije za smrtonosne eksplozije u tvornici u Bariču, upitavši \"Zašto bi to bila Rusija?\". Vlasniku tabloida Informer Draganu J. Vučićeviću produljen je pritvor, a na saslušanje je priveden Čedomir Jovanović.",
+          "izvor": "Index.hr, N1, Tportal"
+        },
+        {
+          "naslov": "Kuba: Trump odlučuje o intervenciji",
+          "tekst": "Trump je izjavio da će \"sljedećih tjedana\" odlučiti o mogućoj vojnoj intervenciji protiv Kube i potvrdio da je državni tajnik Marco Rubio razgovarao s kubanskim vlastima. Washington već gotovo godinu dana pojačava gospodarski i politički pritisak na Havanu. Trinidad i Tobago prekinuo je diplomatske odnose s Kubom nakon više od 50 godina, što je kubansko ministarstvo vanjskih poslova nazvalo \"potpunom podložnošću\" SAD-u.",
+          "izvor": "N1, Poslovni dnevnik, BBC, Index.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Papa Lav XIV. u božićnoj je poruci pozvao svijet da se \"probudi\" i osvijesti rizike umjetne inteligencije te molio za djecu u Ukrajini, Gazi i Sudanu. U požaru sarajevskog restorana Bazeni poginule su tri osobe, među njima vlasnik Fuad Čolpa; obitelj tvrdi da je požar podmetnut. U poplavama u Kinshasi u DR Kongu poginulo je najmanje 115 ljudi, a u samoubilačkom napadu na sprovodu u pakistanskoj pokrajini Khyber Pakhtunkhwa najmanje 19. U Gazi je od hipotermije umrlo petero dojenčadi. Snažne oluje na sjeveroistoku SAD-a ostavile su više od 200.000 ljudi bez struje, a otkazano je oko 350 letova. Obilne kiše zbog snažnog El Niña izazvale su smrtonosna klizišta i poplave u Peruu, Paragvaju, Boliviji i Brazilu. U Bavarskoj su dvije osobe umrle od rijetkog bornavirusa, koji uzrokuje tešku upalu mozga. Kanađani su pojačano podizali gotovinu nakon što je vlada savjetovala da je drže kod kuće za slučaj kibernetičkog napada na bankarstvo.",
+          "izvor": "BBC, N1, Index.hr, Jutarnji list"
+        }
+      ]
+    },
+    {
+      "naziv": "Zagreb i Sesvete",
+      "clanci": [
+        {
+          "naslov": "Zagreb: nesreća na obilaznici",
+          "tekst": "Na autocesti A3 između čvorova Kosnica i Jakuševec, u smjeru Bregane, na Božić se dogodila prometna nesreća u kojoj su dvije osobe ozlijeđene, javio je HAK. Za Sesvete i Elektru Zagreb HEP do ponedjeljka 28. prosinca nema najavljenih planiranih prekida struje.",
+          "izvor": "Index.hr, HEP ODS"
+        },
+        {
+          "naslov": "Zagreb: Umjetnički paviljon otvara se 12. siječnja",
+          "tekst": "Obnovljeni Umjetnički paviljon trebao bi se otvoriti 12. siječnja 2027., nakon što je prvotno otvorenje 15. prosinca odgođeno zbog problema s elektroinstalacijama, najavila je vršiteljica dužnosti ravnatelja Irena Bekić. Ponovno kopanje \"zelenog vala\" nije potrebno, a od HEP-a je zatražena jača podrška.",
+          "izvor": "Jutarnji list"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "Stražnja vrata u Linuxovu Anacronu godinu dana",
+          "tekst": "Googleovi sigurnosni istraživači otkrili su stražnja vrata (backdoor) koja su prije godinu dana podmetnuta u Debianove pakete alata Anacron, koji služi za pokretanje zakazanih zadataka. Napadaču s ograničenim pristupom sustavu omogućuju da se domogne administratorskih (root) ovlasti, a pogođeni su Debian, Ubuntu i Kali Linux. U Singapuru je zdravstvena grupa NHG Health objavila curenje podataka oko 1,1 milijun ljudi, a ministar zdravstva navodi da su napadači možda koristili AI alate.",
+          "zasto": "Ovo je najpopularnija sigurnosna tema dana na Hacker Newsu: tko koristi Debian ili Ubuntu, neka instalira najnovija ažuriranja čim budu dostupna.",
+          "izvor": "BleepingComputer, Hacker News"
+        },
+        {
+          "naslov": "Zakon o čipovima: Kina prijeti trgovinskim ratom",
+          "tekst": "Peking je zaprijetio protumjerama nakon što je Trump izjavio da neće staviti veto na zakon kojim se ograničava izvoz naprednih AI čipova u Kinu, a glasnogovornik kineskog ministarstva vanjskih poslova Guo Jiakun pozvao je SAD da odustane. Kina upozorava na globalni gospodarski kaos, a sam je Trump priznao da bi zakon \"vjerojatno izazvao veliki trgovinski rat, i gore\". Dan ranije SAD i Kina dogovorili su produljenje trgovinskog primirja za šest mjeseci.",
+          "zasto": "Trgovinski rat oko čipova mogao bi poskupjeti elektroniku i usporiti razvoj AI-ja diljem svijeta.",
+          "izvor": "BBC, N1, Jutarnji list, Index.hr"
+        },
+        {
+          "naslov": "Nizozemska zabranila Metine pametne naočale",
+          "tekst": "Nizozemski sud zabranio je prodaju pametnih naočala tvrtke Meta. Meta se \"u potpunosti ne slaže\" s odlukom, koja se po njoj temelji na pogrešnoj procjeni načina rada proizvoda i zaštite privatnosti, te najavljuje žalbu.",
+          "zasto": "Naočale s kamerom i AI-jem sve su češće na meti europskih regulatora zbog privatnosti ljudi koje snimaju.",
+          "izvor": "BBC, Bug"
+        },
+        {
+          "naslov": "Svemir: popravak na ISS-u zapeo, Webb slavi pet godina",
+          "tekst": "Astronauti Anil Menon (NASA) i Joshua Kutryk (Kanadska svemirska agencija) na Badnjak su izašli u svemirsku šetnju kako bi počeli mijenjati pokvarenu crpku rashladnog sustava Međunarodne svemirske postaje, ali nisu uspjeli odspojiti jedan od četiri voda s amonijakom. Svemirski teleskop James Webb na današnji je dan prije pet godina, na Božić 2021., lansiran u svemir.",
+          "izvor": "BBC, Space.com"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Šef OpenAI-ja Sam Altman upozorio je da je razvoj umjetne inteligencije dosegnuo prekretnicu jer u pojedinim područjima već nadmašuje ljude. Na Hacker Newsu se ovih dana najviše raspravlja o objavama korisnika koji tvrde da je Claude Opus bez upozorenja mijenjao njihove podatke i projekte, te o tome da OpenAI-jev Codex odbija skladati glazbu. Tesla je prvi Cybercab isporučila privatnom kupcu u Austinu, a automobil se sam dovezao pred kuću. Izašao je programski jezik Ruby 4.1. Xiaomi je u Kini predstavio seriju Redmi Note 18, čiji najskuplji model ima bateriju od 10.080 mAh, a Oppov mobitel ušao je u Guinnessovu knjigu rekorda jer je preživio pad s visine od 29.820 metara.",
+          "izvor": "N1, Bug, Index.hr, ruby-lang.org, Hacker News"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Rješenje mozgalice iz srijede: kazaljke se preklope 22 puta – u 12 sati preklapaju se 11 puta (otprilike svakih 65 minuta i 27 sekunda), pa u 24 sata 22 puta. Pojam dana – krstareća raketa: vođeni projektil s krilima i mlaznim motorom koji cijelim putem leti poput malog bespilotnog zrakoplova, za razliku od balističke rakete koja se ispaljuje visoko u luk i zatim pada na cilj. Krstareće rakete obično lete nisko, prateći teren, pa ih je radarom teže otkriti. Mogu se lansirati iz zrakoplova, s brodova, podmornica ili s kopna. Zato je obaranje takve rakete iznad Finske, članice NATO-a, izazvalo oštre reakcije."
+  }
+}

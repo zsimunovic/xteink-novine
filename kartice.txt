@@ -1,4 +1,4 @@
-D|2026-12-23
+D|2026-12-25
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -1055,3 +1055,47 @@ C|2026-12-23-10
 K|vijesti
 P|Što je SpaceX prvi put postigao 16. letom Starshipa (prosinac 2026.)?
 O|U jednoj misiji vratio je oba stupnja orbitalne rakete: toranj u Teksasu uhvatio je i prvi i gornji stupanj.
+C|2026-12-25-01
+K|jezik
+P|el sobrino / la sobrina
+O|nećak / nećakinja; los sobrinos – nećaci
+E|Mi sobrina tiene cinco años. – Moja nećakinja ima pet godina.
+C|2026-12-25-02
+K|jezik
+P|¿Tienes hermanos? [tjenes ermanos]
+O|Imaš li braće i sestara? (odgovor: Sí, tengo un hermano. – Da, imam brata.)
+E|¿Tienes hermanos? No, soy hijo único. – Imaš li braće? Ne, jedinac sam.
+C|2026-12-25-03
+K|jezik
+P|el niño / la niña [el ninjo / la ninja]
+O|dječak / djevojčica; los niños – djeca
+E|Los niños juegan en el parque. – Djeca se igraju u parku.
+C|2026-12-25-04
+K|jezik
+P|Kako se na španjolskom kaže "baka"?
+O|la abuela (djed – el abuelo)
+E|Mi abuela hace pan. – Moja baka peče kruh.
+C|2026-12-25-05
+K|ai
+P|Što su stražnja vrata (backdoor) u softveru?
+O|Skriveni način zaobilaženja zaštite koji napadaču ili autoru omogućuje pristup sustavu ili veće ovlasti bez znanja korisnika.
+C|2026-12-25-06
+K|ai
+P|Što je embedding (ugrađivanje) kod AI modela?
+O|Prikaz teksta, slike ili zvuka kao niza brojeva (vektora) tako da sadržaji sličnog značenja imaju bliske vektore; koristi se za pretraživanje po značenju.
+C|2026-12-25-07
+K|znanje
+P|Kada je lansiran svemirski teleskop James Webb?
+O|25. prosinca 2021., raketom Ariane 5 iz Francuske Gvajane; zajednički je projekt NASA-e, ESA-e i Kanadske svemirske agencije.
+C|2026-12-25-08
+K|znanje
+P|Što je bilo Božićno primirje 1914.?
+O|Neslužbeni prekid borbi na Zapadnom bojištu u Prvom svjetskom ratu kad su se britanski i njemački vojnici oko Božića susretali na ničijoj zemlji.
+C|2026-12-25-09
+K|vijesti
+P|Što je Finska srušila u svom zračnom prostoru u prosincu 2026.?
+O|Letjelicu za koju predsjednik Stubb kaže da je najvjerojatnije bila ruska krstareća raketa; NATO i EU osudili su "neodgovornu provokaciju".
+C|2026-12-25-10
+K|vijesti
+P|Što predviđa nuklearni akcijski plan koji je Vlada usvojila u prosincu 2026.?
+O|Analize tehnologije i financiranja nuklearnih elektrana u 2027.; o lokacijama će se odlučivati nakon posebnog zakona.
