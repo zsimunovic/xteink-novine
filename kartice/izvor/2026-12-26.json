@@ -1,0 +1,15 @@
+{
+ "datum": "2026-12-26",
+ "kartice": [
+  {"kat": "jezik", "tema": "obitelj", "prednja": "el novio / la novia [el nobio / la nobia]", "odgovor": "dečko / djevojka (u vezi); također zaručnik / zaručnica ili mladoženja / mladenka", "primjer": "Mi novia es de Madrid. – Moja djevojka je iz Madrida."},
+  {"kat": "jezik", "tema": "obitelj", "prednja": "mayor / menor", "odgovor": "stariji / mlađi (o dobi); el hermano mayor – stariji brat", "primjer": "Mi hermana menor tiene diez años. – Moja mlađa sestra ima deset godina."},
+  {"kat": "jezik", "tema": "obitelj", "prednja": "los padres", "odgovor": "roditelji (množina od el padre može značiti i \"očevi\", ali najčešće znači roditelji)", "primjer": "Mis padres viven en Zagreb. – Moji roditelji žive u Zagrebu."},
+  {"kat": "jezik", "tema": "obitelj", "prednja": "Kako se na španjolskom kaže \"unuk\"?", "odgovor": "el nieto (unuka – la nieta)", "primjer": "Mi abuelo tiene tres nietos. – Moj djed ima troje unučadi."},
+  {"kat": "ai", "prednja": "Što je napad preko lanca opskrbe (supply chain attack)?", "odgovor": "Napad u kojem se upada preko vanjskog dobavljača, usluge ili softverskog paketa kojem žrtva vjeruje, umjesto izravno u sustav žrtve."},
+  {"kat": "ai", "prednja": "Kako GPS prijemnik određuje svoj položaj?", "odgovor": "Mjeri kašnjenje signala s barem četiri satelita: iz tri udaljenosti računa položaj, a četvrti satelit služi za ispravak njegova sata."},
+  {"kat": "znanje", "prednja": "Što su rijetki zemni metali?", "odgovor": "Skupina od 17 metala (lantanidi te skandij i itrij) ključnih za magnete, elektroniku i elektromotore; Kina drži gotovo cijelu njihovu preradu."},
+  {"kat": "znanje", "prednja": "Kada je Finska postala članica NATO-a?", "odgovor": "4. travnja 2023., kao 31. članica; na to ju je potaknula ruska invazija na Ukrajinu 2022."},
+  {"kat": "vijesti", "prednja": "Koji je ruski projektil Finska oborila 23. prosinca 2026.?", "odgovor": "Krstareći projektil Kh-101; prema finskoj vladi letio je prema skladištu streljiva, ali nema dokaza da je napad bio namjeran."},
+  {"kat": "vijesti", "prednja": "Što je prema Crobarometru najviše obilježilo 2026. u Hrvatskoj?", "odgovor": "Afera s ilegalnim otpadom u Gospiću, smrt pacijenta u zagrebačkom Jankomiru i rast cijena."}
+ ]
+}

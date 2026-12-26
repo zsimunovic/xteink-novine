@@ -1,0 +1,134 @@
+{
+  "datum": "2026-12-26",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 25. prosinca 2026.",
+  "vrijeme": "Zagreb danas: ujutro mjestimice mraz i magla (1–3 °C), danju malo do umjereno oblačno i suho, najviše 7–10 °C, slab sjeverac. Idućih dana: prohladno i suho cijeli vikend bez većih promjena temperature, a od utorka slabo jugo i zatopljenje, uz obilnije oborine od sredine tjedna.",
+  "ukratko": [
+    "Nakon isteka božićnog primirja ruski napadi ostavili su cijeli istočni dio Kijeva bez vode, a najmanje 11 ljudi je ozlijeđeno, javlja gradonačelnik.",
+    "Finski predsjednik Alexander Stubb potvrdio je da je letjelica oborena 23. prosinca bila ruski krstareći projektil Kh-101; Finska kaže da je letio prema skladištu streljiva, ali nema dokaza da je napad bio namjeran.",
+    "Prema Crobarometru, Hrvatsku su u 2026. najviše obilježili afera s ilegalnim otpadom u Gospiću, smrt pacijenta u zagrebačkom Jankomiru i rast cijena.",
+    "Kina razmatra potpunu zabranu izvoza rijetkih zemnih metala kao odgovor na američki zakon o izvozu AI čipova, a Iran prijeti napadima na američke AI objekte u regiji.",
+    "Srbija u nedjelju bira predsjednika; favorit, profesor kemije Radomir Saičić, kaže da je za eksploziju u Bariču prerano kriviti Rusiju."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "Crobarometar: afere i cijene obilježile 2026.",
+          "tekst": "Afera s ilegalnim otpadom u Gospiću, smrt pacijenta u zagrebačkom Jankomiru i rast cijena događaji su koji su najviše obilježili 2026. godinu, pokazuje prosinačko istraživanje Crobarometar koje je za Dnevnik Nove TV provela agencija Ipsos. Unatoč brojnim negativnim događajima, građani su relativno zadovoljni osobnim životom.",
+          "izvor": "Tportal"
+        },
+        {
+          "naslov": "Pet godina nakon drona na Jarunu: protuzračne obrane još nema",
+          "tekst": "Gotovo pet godina nakon što je sovjetska bespilotna letjelica Tu-141, teška oko šest tona, pala na zagrebački Jarun, Hrvatska još nema cjelovitu protuzračnu obranu. Hrvatskoj je tada za reakciju ostalo sedam minuta. Mađarska je tek sada otkrila da je zbog tog slučaja prijavila dvojicu časnika, no nitko nije optužen, a dokumentacija ostaje tajna do 2052.",
+          "zasto": "Obaranje ruske rakete nad Finskom ponovno je otvorilo pitanje može li Hrvatska zaštititi vlastito nebo.",
+          "izvor": "Index.hr, Bug"
+        },
+        {
+          "naslov": "Centar za otpad u Dalmaciji: osam izmjena i skok cijene",
+          "tekst": "Projekt Centra za gospodarenje otpadom u Dalmaciji mijenjan je osam puta, a njegova je cijena znatno porasla. Izgradnja ozbiljno kasni, a pojavile su se i teške optužbe, piše Index.hr.",
+          "izvor": "Index.hr"
+        },
+        {
+          "naslov": "ENC: stari dugovi za cestarinu neće se zaboraviti",
+          "tekst": "Po novom sustavu elektroničke naplate cestarine nadzornici na autocestama moći će vozaču naplatiti evidentirana dugovanja za cestarinu i s ranijih putovanja, neovisno o tome koji koncesionar upravlja dionicom na kojoj je dug nastao.",
+          "zasto": "Tko ima neplaćenu cestarinu, mogao bi je morati platiti pri bilo kojoj kontroli na autocesti.",
+          "izvor": "Tportal"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Policija sumnjiči 37-godišnjaka iz Osijeka da je naknadama za transakcije vlastitih kriptotokena zaradio više od tri milijuna dolara bez prijave poreza, a dio novca oprao kupnjom stana. Hrvatska je rekorder EU-a po osobnim transferima iz inozemstva: lani je u zemlju stiglo 6,62 milijarde eura. U hrvatskim se kućanstvima, prema procjeni, svakoga dana baci oko 400 tona hrane. Karlovačka županija poziva domaće poljoprivrednike da se do 28. siječnja prijave za opskrbu njezinih javnih ustanova sa 700 tona hrane godišnje. Hrvatska po broju oglasa na Airbnbu po stanovniku zaostaje tek za nekoliko manjih karipskih destinacija.",
+          "izvor": "Bug, Poslovni dnevnik, Index.hr"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "Primirje isteklo, Kijev bez vode",
+          "tekst": "Nakon završetka dvodnevnog božićnog primirja ruski napadi ostavili su cijeli istočni dio Kijeva bez opskrbe vodom, a najmanje 11 ljudi je ozlijeđeno, rekao je gradonačelnik grada. Tijekom primirja američko zapovjedništvo za Europu (EUCOM) javljalo je da se ono uglavnom poštuje. Rusko ministarstvo obrane tvrdi da su ruske snage u tjednu prije primirja zauzele četiri naselja u Harkivskoj i Dnjipropetrovskoj oblasti. Bila su dogovorena tri kratka dvodnevna prekida vatre; sljedeća dva predviđena su za Novu godinu i pravoslavni Božić.",
+          "zasto": "Brz povratak napada na infrastrukturu pokazuje koliko su krhka kratka blagdanska primirja.",
+          "izvor": "BBC, N1, Index.hr"
+        },
+        {
+          "naslov": "Finska: oborena je ruska raketa Kh-101",
+          "tekst": "Finski predsjednik Alexander Stubb priopćio je na Božić da je zračni cilj koji je finsko zrakoplovstvo oborilo 23. prosinca bio ruski krstareći projektil Kh-101. Finska vlada navodi da je projektil letio prema skladištu streljiva; naglasila je da nema dokaza da je incident bio namjeran čin protiv Finske, ali da je situacija \"iznimno ozbiljna\".",
+          "zasto": "Ovo je prvo obaranje ruske krstareće rakete nad državom članicom NATO-a od početka rata, o čemu se raspravlja i u IT zajednici na Hacker Newsu.",
+          "izvor": "Index.hr, Jutarnji list"
+        },
+        {
+          "naslov": "Srbija sutra bira predsjednika",
+          "tekst": "Srbija u nedjelju, 27. prosinca, bira predsjednika, a na snazi je predizborna šutnja. Radomir Saičić, profesor kemije za kojeg se predviđa pobjeda, izjavio je da uzrok smrtonosne eksplozije u tvornici eksploziva u Bariču još nije poznat i da je pogrešno prerano okrivljavati Rusiju. Američki predsjednik Donald Trump, koji je ranije upitao \"Zašto bi to bila Rusija?\", poručio je da \"Srbija ima puno neprijatelja\" i da će se \"sve znati u roku od 24 sata\". U eksploziji u Bariču poginulo je 20 ljudi, a ozlijeđeno je više od 1.700.",
+          "izvor": "Tportal, Jutarnji list, N1"
+        },
+        {
+          "naslov": "Bliski istok: napad na bazu u Kuvajtu, Iran prijeti",
+          "tekst": "Najmoćnija iračka milicija saveznica Irana priopćila je da je napala američku bazu u Kuvajtu, nakon što je kuvajtsko ministarstvo vanjskih poslova objavilo da su napadi dronovima izvedeni s iračkog teritorija. Iranska Revolucionarna garda zaprijetila je da će gađati američke baze i objekte za razvoj umjetne inteligencije u regiji ako Washington ponovno napadne Iran.",
+          "izvor": "Tportal, Index.hr"
+        },
+        {
+          "naslov": "Japan odobrio rekordni vojni proračun",
+          "tekst": "Japanska vlada odobrila je prijedlog rekordnog obrambenog proračuna za fiskalnu godinu koja počinje u travnju, vrijednog više od 82,8 milijardi dolara, gotovo 50 posto više nego 2026. Naglasak je na bespilotnim letjelicama i teško uočljivim napadačkim sustavima, kao odgovor na sve intenzivnije aktivnosti kineske mornarice. Kina je istodobno kaznila dvije japanske kompanije, a napetosti traju više od godinu dana.",
+          "izvor": "Tportal, Index.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Obilan snijeg izazvao je prometni kolaps u Tirolu, pojedina su naselja odsječena, a u većem dijelu austrijskih Alpa vrijedi četvrti, drugi najviši stupanj opasnosti od lavina. Broj poginulih u odronu tla u peruanskim Andama porastao je na 70, a u klizištima u ekvadorskoj pokrajini Esmeraldas poginulo je najmanje 17 ljudi. U stampedu u nigerijskom Calabaru, nakon lažne glasine o podjeli riže, poginulo je najmanje 19 ljudi. Oluje na sjeveroistoku SAD-a na Božić su odgodile više od 2.700 letova i otkazale 400. Crnogorski predsjednik Jakov Milatović pozvao je premijera Milojka Spajića da podnese ostavku. Njemačka od 6. siječnja uvodi najviše dopuštene cijene benzina i dizela, s 35 centi višom granicom na autocestama. Putin je potpisao dekret o novačenju 286.000 ljudi u 2027.",
+          "izvor": "Jutarnji list, Tportal, N1, BBC, Index.hr"
+        }
+      ]
+    },
+    {
+      "naziv": "Zagreb i Sesvete",
+      "clanci": [
+        {
+          "naslov": "Zagreb: smrtna nesreća kod Dugog Sela",
+          "tekst": "U prometnoj nesreći na Božić oko 21 sat u Prikraju, na području općine Brckovljani kraj Dugog Sela, sudarila su se dva automobila; jedna je osoba umrla u bolnici, a tri su ozlijeđene. Za Elektru Zagreb HEP za danas nema najavljenih planiranih prekida struje.",
+          "izvor": "Index.hr, HEP ODS"
+        },
+        {
+          "naslov": "Zagreb: Kostelska ulica obnovljena",
+          "tekst": "Završeni su radovi u Kostelskoj ulici na Trešnjevci, koja je više od tri mjeseca bila gradilište.",
+          "izvor": "Jutarnji list"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "Kina prijeti metalima, Nvidijini čipovi u iranskim dronovima",
+          "tekst": "Kina razmatra potpunu zabranu izvoza rijetkih zemnih metala, piše Bug: ti metali nisu rijetki, ali Kina drži gotovo cijelu njihovu preradu za magnete potrebne tvornicama automobila i čipova. Povod je američki zakon o ograničenju izvoza AI čipova, čiji je potpis Trump najavio, a kineska strana upozorava na \"golemi globalni kaos\". New York Times, pozivajući se na neimenovane američke izvore, piše da su poluvodiči tvrtke Nvidia pronađeni u iranskim dronovima koji se koriste protiv američkih snaga, iako SAD od 1995. zabranjuje prodaju čipova Iranu.",
+          "zasto": "Zabrana izvoza tih metala mogla bi zaustaviti proizvodnju elektronike i automobila diljem svijeta.",
+          "izvor": "Bug, Index.hr, Jutarnji list"
+        },
+        {
+          "naslov": "KFC Japan: moguće curenje podataka 17,45 milijuna ljudi",
+          "tekst": "KFC Japan objavio je da su napadači provalili u vanjsku uslugu za analizu podataka u oblaku koju tvrtka koristi, zbog čega bi mogli biti izloženi podaci do 17,45 milijuna ljudi, kupaca i zaposlenika. Riječ je o imenima, brojevima telefona, datumima rođenja, e-adresama i brojevima članstva; tvrtka navodi da brojeve kreditnih kartica ne pohranjuje. Broj od 17,45 milijuna odnosi se na skupinu koja se istražuje, a ne na potvrđene žrtve.",
+          "zasto": "Primjer napada preko vanjskog dobavljača (SaaS usluge), o kojem se raspravlja i na Hacker Newsu.",
+          "izvor": "BleepingComputer, Security Affairs"
+        },
+        {
+          "naslov": "AI u božićnim porukama i strah sinkronizatora",
+          "tekst": "Papa Lav XIV. u božićnoj je poruci pozvao svijet da se \"probudi\" i osvijesti rizike umjetne inteligencije, a britanski kralj Charles III. rekao je da AI ima potencijal za \"ogromno dobro, ali i za veliku štetu\". Elon Musk predvidio je da će digitalna superinteligencija 2027. nadmašiti gotovo svakog čovjeka u svim zadacima. U Njemačkoj se stotine glumaca sinkronizatora mjesecima protive ugovoru za koji strahuju da bi ih s vremenom mogao zamijeniti umjetnom inteligencijom.",
+          "izvor": "Index.hr, BBC"
+        },
+        {
+          "naslov": "Kako to radi: GPS",
+          "tekst": "GPS čini najmanje 24 satelita koji kruže oko Zemlje na visini od oko 20.200 kilometara, raspoređeni tako da je s gotovo svakog mjesta na Zemlji uvijek vidljivo barem njih četiri. Svaki satelit neprestano odašilje signal s točnim vremenom iz svojih atomskih satova i podacima o vlastitom položaju. Prijemnik u mobitelu ne šalje ništa, nego samo sluša: iz kašnjenja signala izračuna koliko je udaljen od svakog satelita, jer signal putuje brzinom svjetlosti. Udaljenosti od tri satelita dovoljne su da se odredi položaj, a četvrti služi da se ispravi netočnost jeftinog sata u prijemniku. Greška sata od samo jedne milijuntinke sekunde znači pogrešku položaja od oko 300 metara, pa satovi moraju biti iznimno točni. Europski Galileo radi na istom načelu, a mobiteli najčešće koriste oba sustava.",
+          "izvor": "Novine"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Aircash je lansirao virtualnu karticu Aircash Mastercard koja se besplatno izrađuje u aplikaciji i odmah se može koristiti za plaćanje. Istraživanje tvrtke Ookla u više od 100 gradova u 60 zemalja pokazuje da europski i sjevernoamerički gradovi imaju znatno slabiji mobilni signal u zatvorenim prostorima od gradova istočne Azije i Perzijskog zaljeva. Hrvatski student razvija aplikaciju za traženje studentskih poslova po uzoru na Tinder. Apple je patentirao metodu skrivanja kamere i senzora iza zaslona. Njemački ZF razvio je električni pogon koji postiže do 30.000 okretaja u minuti, gotovo 25 posto je manji i lakši i treba upola manje magneta; proizvodnja se planira do 2030.",
+          "izvor": "Bug"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Mozgalica: Ana ima jednako braće i sestara. Njezin brat Ivan ima dvostruko više sestara nego braće. Koliko je djece u toj obitelji i koliko je među njima dječaka, a koliko djevojčica? Rješenje u sutrašnjem izdanju."
+  }
+}

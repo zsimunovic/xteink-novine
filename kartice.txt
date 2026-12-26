@@ -1,4 +1,4 @@
-D|2026-12-25
+D|2026-12-26
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -1099,3 +1099,47 @@ C|2026-12-25-10
 K|vijesti
 P|Što predviđa nuklearni akcijski plan koji je Vlada usvojila u prosincu 2026.?
 O|Analize tehnologije i financiranja nuklearnih elektrana u 2027.; o lokacijama će se odlučivati nakon posebnog zakona.
+C|2026-12-26-01
+K|jezik
+P|el novio / la novia [el nobio / la nobia]
+O|dečko / djevojka (u vezi); također zaručnik / zaručnica ili mladoženja / mladenka
+E|Mi novia es de Madrid. – Moja djevojka je iz Madrida.
+C|2026-12-26-02
+K|jezik
+P|mayor / menor
+O|stariji / mlađi (o dobi); el hermano mayor – stariji brat
+E|Mi hermana menor tiene diez años. – Moja mlađa sestra ima deset godina.
+C|2026-12-26-03
+K|jezik
+P|los padres
+O|roditelji (množina od el padre može značiti i "očevi", ali najčešće znači roditelji)
+E|Mis padres viven en Zagreb. – Moji roditelji žive u Zagrebu.
+C|2026-12-26-04
+K|jezik
+P|Kako se na španjolskom kaže "unuk"?
+O|el nieto (unuka – la nieta)
+E|Mi abuelo tiene tres nietos. – Moj djed ima troje unučadi.
+C|2026-12-26-05
+K|ai
+P|Što je napad preko lanca opskrbe (supply chain attack)?
+O|Napad u kojem se upada preko vanjskog dobavljača, usluge ili softverskog paketa kojem žrtva vjeruje, umjesto izravno u sustav žrtve.
+C|2026-12-26-06
+K|ai
+P|Kako GPS prijemnik određuje svoj položaj?
+O|Mjeri kašnjenje signala s barem četiri satelita: iz tri udaljenosti računa položaj, a četvrti satelit služi za ispravak njegova sata.
+C|2026-12-26-07
+K|znanje
+P|Što su rijetki zemni metali?
+O|Skupina od 17 metala (lantanidi te skandij i itrij) ključnih za magnete, elektroniku i elektromotore; Kina drži gotovo cijelu njihovu preradu.
+C|2026-12-26-08
+K|znanje
+P|Kada je Finska postala članica NATO-a?
+O|4. travnja 2023., kao 31. članica; na to ju je potaknula ruska invazija na Ukrajinu 2022.
+C|2026-12-26-09
+K|vijesti
+P|Koji je ruski projektil Finska oborila 23. prosinca 2026.?
+O|Krstareći projektil Kh-101; prema finskoj vladi letio je prema skladištu streljiva, ali nema dokaza da je napad bio namjeran.
+C|2026-12-26-10
+K|vijesti
+P|Što je prema Crobarometru najviše obilježilo 2026. u Hrvatskoj?
+O|Afera s ilegalnim otpadom u Gospiću, smrt pacijenta u zagrebačkom Jankomiru i rast cijena.
