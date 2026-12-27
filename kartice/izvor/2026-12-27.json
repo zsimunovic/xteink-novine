@@ -1,0 +1,15 @@
+{
+ "datum": "2026-12-27",
+ "kartice": [
+  {"kat": "jezik", "tema": "obitelj", "prednja": "el suegro / la suegra", "odgovor": "svekar ili punac / svekrva ili punica (roditelj supružnika)", "primjer": "Mi suegra cocina muy bien. – Moja svekrva/punica jako dobro kuha."},
+  {"kat": "jezik", "tema": "obitelj", "prednja": "casado / soltero", "odgovor": "oženjen ili udana / neoženjen ili neudana (za ženu: casada / soltera)", "primjer": "Mi hermano está casado. – Moj brat je oženjen."},
+  {"kat": "jezik", "tema": "obitelj", "prednja": "el bebé [el bebe]", "odgovor": "beba (riječ je muškog roda i za dječaka i za djevojčicu)", "primjer": "El bebé duerme. – Beba spava."},
+  {"kat": "jezik", "tema": "obitelj", "prednja": "Kako se na španjolskom kaže \"ujak\" ili \"stric\"?", "odgovor": "el tío (teta ili ujna – la tía)", "primjer": "Mi tío vive en Sevilla. – Moj ujak živi u Sevilli."},
+  {"kat": "ai", "prednja": "Što je kubit?", "odgovor": "Osnovna jedinica informacije u kvantnom računalu; za razliku od bita (0 ili 1) može biti u superpoziciji obaju stanja dok se ne izmjeri."},
+  {"kat": "ai", "prednja": "Što je DDoS napad?", "odgovor": "Napad u kojem se poslužitelj ili mreža zatrpava golemom količinom prometa s mnogo uređaja dok ne postane nedostupan pravim korisnicima."},
+  {"kat": "znanje", "prednja": "Što je tapetum lucidum?", "odgovor": "Sloj iza mrežnice kod mnogih životinja (mačke, psi, sobovi) koji odbija svjetlost natrag kroz mrežnicu, pa bolje vide u mraku; zato im oči svijetle."},
+  {"kat": "znanje", "prednja": "Što su Flegrejska polja?", "odgovor": "Velika vulkanska kaldera zapadno od Napulja u Italiji, poznata po čestim potresima i podizanju i spuštanju tla (bradiseizmu)."},
+  {"kat": "vijesti", "prednja": "Koliko građana Hrvatske vjeruje EU-u prema jesenskom Eurobarometru 2026.?", "odgovor": "59 posto, 10 postotnih bodova više od prosjeka EU-a; Hrvati više vjeruju europskim institucijama nego Saboru i Vladi."},
+  {"kat": "vijesti", "prednja": "Koje usluge HPB-a nisu radile od 26. prosinca 2026.?", "odgovor": "Internetsko i mobilno bankarstvo te prijava u e-Građane s HPB-ovim vjerodajnicama; kartice i bankomati radili su, a oporavak je najavljen za 28. prosinca."}
+ ]
+}

@@ -1,0 +1,140 @@
+{
+  "datum": "2026-12-27",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 26. prosinca 2026.",
+  "vrijeme": "Zagreb danas: magla, 5–7 °C, bez oborina; žuto upozorenje za maglu do 10 sati. Idućih dana: pon 4/9 °C, oblačno; uto 3/9 °C, oblačno; sri 1/10 °C, magla i vjetrovitije, bez većih promjena.",
+  "ukratko": [
+    "Internetsko i mobilno bankarstvo Hrvatske poštanske banke ne radi, kao ni prijava u e-Građane s HPB-ovim vjerodajnicama; kartice i bankomati rade, a digitalni kanali trebali bi proraditi u ponedjeljak.",
+    "Srbija danas bira predsjednika; favorit je Radomir Saičić, kandidat studentskog pokreta.",
+    "Izrael tvrdi da je zračnim napadom gađao glavnog vojnog zapovjednika Hezbolaha, a zračna luka u Bejrutu obustavila je sve letove zbog prosvjeda.",
+    "Nakon isteka božićnog primirja Rusija je napala Kijev, Zaporižju i Odesu; Zelenski upozorava na moguće masovne napade prije novogodišnjeg primirja.",
+    "SAD dovodi vojne tankere na Floridu, a američki ratni brod uočen je 12 kilometara od kubanske obale; Kuba poručuje da je spremna braniti svoj suverenitet."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "HPB bez internetskog i mobilnog bankarstva",
+          "tekst": "Hrvatska poštanska banka u subotu je izvijestila da ne rade njezino internetsko i mobilno bankarstvo te prijava u sustav NIAS na portalu e-Građani putem HPB-ovih vjerodajnica. Poslijepodne je banka javila da kartično plaćanje na prodajnim mjestima i bankomatska mreža rade bez smetnji, a potpuna funkcionalnost digitalnih usluga očekuje se u ponedjeljak, 28. prosinca. Uzrok poteškoća nije objavljen. Poslovni dnevnik piše da su hrvatske banke navodno pod kibernetičkim napadom; HNB se oglasio o sigurnosti imovine i novca klijenata, ali u kratkom odgovoru nije naveo koje su institucije zahvaćene ni što je uzrokovalo poteškoće.",
+          "zasto": "Klijenti HPB-a do ponedjeljka ne mogu plaćati putem aplikacije ni ulaziti u e-Građane s HPB-ovim podacima; kartice i bankomati rade.",
+          "izvor": "Index.hr, Poslovni dnevnik"
+        },
+        {
+          "naslov": "Gripa, korona i RSV istodobno u porastu",
+          "tekst": "Broj oboljelih od gripe u Hrvatskoj naglo raste, a istodobno je sve više zaraženih koronavirusom i respiratornim sincicijskim virusom (RSV). Epidemiolozi poručuju da je ostanak kod kuće uz simptome bolesti najveći znak pažnje prema bližnjima.",
+          "zasto": "Blagdanska okupljanja pogoduju širenju virusa, posebno prema starijima i kroničnim bolesnicima.",
+          "izvor": "N1"
+        },
+        {
+          "naslov": "Eurobarometar: Hrvati više vjeruju EU-u nego Saboru i Vladi",
+          "tekst": "Prema jesenskom Eurobarometru, Europskoj uniji vjeruje 59 posto građana Hrvatske, 10 postotnih bodova više od prosjeka EU-a. Hrvati više vjeruju europskim institucijama nego domaćima, Saboru i Vladi.",
+          "izvor": "Index.hr"
+        },
+        {
+          "naslov": "EU mijenja pravila o lijekovima nakon 20 godina",
+          "tekst": "Europski parlament izglasao je reformu farmaceutskog zakonodavstva, čiji je cilj bolja dostupnost lijekova i sprječavanje nestašica. Hrvatskoj to donosi mogućnost zajedničke nabave lijekova s drugim članicama i brži dolazak novih terapija.",
+          "zasto": "Nestašice lijekova posljednjih su godina pogađale i hrvatske ljekarne.",
+          "izvor": "Index.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Od utorka bi, nakon gotovo dva mjeseca pojeftinjenja, trebale poskupjeti sve vrste goriva, a konačnu odluku Vlada donosi na telefonskoj sjednici u ponedjeljak. Od 1. siječnja u EU-u, pa i u Hrvatskoj, počinje nova faza primjene pravila za sustav u novim automobilima koji nakon teške nesreće automatski poziva pomoć. U Hrvatskoj 335 djece čeka posvojenje, a registrirano je 1.160 posvojitelja. Vodstvo SDP-a priprema provjeru lojalnosti svojih zastupnika nakon što je nekoliko izabranih na SDP-ovim listama prešlo vladajućoj većini. Policija je državljanki BiH na Badnjak na Bajakovu odbila ulazak u Hrvatsku jer je na društvenim mrežama veličala ratne zločince.",
+          "izvor": "Poslovni dnevnik, N1, Tportal, Index.hr"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "Ukrajina: napadi odmah nakon primirja",
+          "tekst": "Kijev je napadnut projektilima nekoliko trenutaka nakon što je u ponoć isteklo 48-satno božićno primirje. U napadu na glavni grad jedna je osoba poginula, a 13 ih je ozlijeđeno; napadi su zabilježeni i u Zaporižji i Odesi, a dijelovi zemlje ostali su bez struje. Zelenski upozorava da Rusija priprema \"masovne\" napade uoči sljedećeg, novogodišnjeg primirja. Zamjenik ruskog ministra vanjskih poslova Sergej Rjabkov optužio je Europljane da namjerno sabotiraju pregovore, dok su američki pregovarači Steve Witkoff i Jared Kushner, po njegovim riječima, diplomatskom procesu dali određeni zamah.",
+          "zasto": "Kratka blagdanska primirja dosad nisu donijela trajnije smirivanje, a napadi su i dalje usmjereni na energetiku.",
+          "izvor": "BBC, N1, Index.hr"
+        },
+        {
+          "naslov": "Srbija danas bira predsjednika",
+          "tekst": "Srbija danas bira novog predsjednika. Za Radomira Saičića, profesora kemije i kandidata studentskog pokreta, predviđa se pobjeda; protukandidati su mu Ivica Dačić, čelnik Socijalističke partije Srbije, i Bogoljub Karić. Dejan Šoškić iz Studentske liste, kojeg mediji navode kao budućeg premijera, najavio je da su prioriteti nove vlade proračun, reforme i vladavina prava, a članstvo u EU-u nije prioritet. Sedam članova studentskog pokreta podnijelo je kaznene prijave protiv sigurnosnih službi i tvrtke NSO Group zbog sumnje da su im telefoni špijunirani softverima Pegasus i NOVI2. Vojska je u subotu oborila dron u zabranjenoj zoni oko tvornice u Bariču, gdje je u eksploziji prije dva tjedna poginulo 20 ljudi.",
+          "izvor": "Jutarnji list, Index.hr, N1"
+        },
+        {
+          "naslov": "Libanon i Izrael: udar na zapovjednika Hezbolaha",
+          "tekst": "Izraelska vojska objavila je da je zračnim napadom kod Bejruta gađala glavnog vojnog zapovjednika Hezbolaha, što je najznačajniji izraelski napad na tu skupinu otkako je Gadi Eisenkot ovaj mjesec postao premijer. Zračna luka u Bejrutu obustavila je sve letove jer pristaše Hezbolaha zapaljenim gumama i barikadama ponovno blokiraju ceste nakon božićne stanke, pa su putnici prtljagu vukli pješice. U Tel Avivu su stotine prosvjednika koji podržavaju Netanyahua probile barikade na glavnu autocestu, a u sukobu s policijom ozlijeđeno je desetke ljudi.",
+          "izvor": "BBC, N1, Index.hr"
+        },
+        {
+          "naslov": "Kuba strahuje od američkog napada",
+          "tekst": "Više od deset američkih vojnih zračnih tankera stiglo je na Floridu, a putnici s kruzera tijekom blagdana uočili su američki ratni brod Hershel \"Woody\" Williams oko 12 kilometara od kubanske obale. Predsjednik Trump razmatra moguće poteze protiv Kube, a Wall Street Journal piše da Kuba pojačava vojnu pripravnost. Kubanski veleposlanik pri UN-u Ernesto Soberón Guzmán upozorio je SAD na posljedice moguće invazije i poručio da je Kuba spremna braniti suverenitet.",
+          "izvor": "Index.hr, N1, Jutarnji list, BBC"
+        },
+        {
+          "naslov": "Novi upadi u zračni prostor NATO-a",
+          "tekst": "Finsko ministarstvo obrane istražuje moguću povredu zračnog prostora za koju sumnjiči ruski vojni zrakoplov, samo nekoliko dana nakon što je Finska oborila rusku krstareću raketu. Ruski dron u subotu navečer ušao je u poljski zračni prostor i srušio se; poljski ministar obrane kaže da je bio u poljskom zračnom prostoru 150 sekundi i da ga je protuzračna obrana pratila cijelo vrijeme. Poljski lovci istog su dana presreli i ruski izviđački zrakoplov iznad Baltičkog mora.",
+          "zasto": "Niz incidenata na istočnom krilu NATO-a pojačava napetosti između Saveza i Rusije.",
+          "izvor": "BBC, N1, Jutarnji list, Index.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "U stampedu u Nigeriji među ljudima koji su čekali hranu i božićne darove poginula je 21 osoba, dan nakon što je u sličnom slučaju stradalo najmanje 19 ljudi; ljudi su poginuli i u stampedu prije koncerta na stadionu u kamerunskom Yaoundéu. Boko Haram ubio je 56 čadskih vojnika kraj granice s Nigerom. U požaru doma za starije u brazilskoj saveznoj državi Santa Catarina poginulo je najmanje 14 ljudi, a u padu vojnog helikoptera u Južnom Sudanu svih 15 osoba u njemu. Flegrejska polja kod Napulja pogodilo je više od 127 potresa u manje od 17 sati, najjači magnitude 4,0, a tlo se podiže 15 mm mjesečno. U ruskom arktičkom gradu Dudinki oko 19.000 ljudi danima je bez grijanja i vode na -25 °C. OESS se dogovorio o državama koje će mu predsjedati iduće četiri godine. Pakistan je zabranio rad Al Jazeere.",
+          "izvor": "BBC, Index.hr, N1, Tportal"
+        }
+      ]
+    },
+    {
+      "naziv": "Zagreb i Sesvete",
+      "clanci": [
+        {
+          "naslov": "Zagreb: jutarnja magla na cestama",
+          "tekst": "Za Zagreb do 10 sati vrijedi žuto upozorenje za maglu, pa vozače na putu između Sesveta i grada očekuje smanjena vidljivost. Za Elektru Zagreb HEP za danas nema najavljenih planiranih prekida struje.",
+          "izvor": "Meteoalarm/DHMZ, HEP ODS"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "Kibernetički napadi: Coinbase, bolnice i hakeri uz pomoć AI-ja",
+          "tekst": "Burza kriptovaluta Coinbase potvrdila je da su napadači na Božić iskoristili ranjivost na njezinoj platformi i ukrali korporativna sredstva, nakon izvješća o više od 86 milijuna dolara sumnjivih isplata. Floridski zdravstveni sustav Orlando Health potvrdio je da su nedavne smetnje izazvane kibernetičkim napadom ARTEX, koji se koristi umjetnom inteligencijom, zbog čega je morao isključiti informatičke sustave. Sjevernokorejski hakeri, prema pisanju Indexa, koristili su američke AI alate za napade na više od 1.400 žrtava i ukrali osjetljive podatke te više od 400 milijuna dolara u kriptovalutama.",
+          "zasto": "AI sve češće pomaže napadačima, a mete su i bolnice i financijske platforme.",
+          "izvor": "BleepingComputer, Index.hr"
+        },
+        {
+          "naslov": "AI se aktivira u gotovo tri četvrtine Googleovih pretraživanja",
+          "tekst": "Gotovo tri četvrtine pretraživanja na Googleu sada aktivira umjetnu inteligenciju, piše Bug. Promjene u tražilici i sve veća upotreba AI chatbotova zamagljuju dosad jasnu vezu između pretraživanja, klikova na internetske stranice i online kupnje.",
+          "zasto": "Ako korisnici odgovor dobiju od AI-ja, manje klikaju na izvorne stranice, što mijenja poslovanje medija i trgovina.",
+          "izvor": "Bug"
+        },
+        {
+          "naslov": "Slovenci napravili vlastiti kubit, Hrvatska zaostaje",
+          "tekst": "U Ljubljani su izradili supravodljivi kubit, osnovnu jedinicu kvantnog računala, ohladili ga gotovo do apsolutne nule i očitali mu kvantno stanje. Hrvatska takav kubit nije predstavila, iako Zagreb već četiri godine ima dilucijski hladnjak, uređaj za takvo hlađenje koji je Ljubljana dobila tek u listopadu.",
+          "izvor": "Bug"
+        },
+        {
+          "naslov": "Svemir: helikopteri za Mars i tajanstveni SR-71",
+          "tekst": "U zračnom tunelu ispitan je dizajn rotora za NASA-inu misiju SkyFall, koja će prvi put ispustiti tri autonomna helikoptera tijekom ulaska u Marsovu atmosferu, umjesto da ih lansira s landera; to su nasljednici helikoptera Ingenuity. Muzej američkog ratnog zrakoplovstva potvrdio je da s NASA-om pregledava dijelove i zemaljsku opremu za SR-71 Blackbird, najbrži mlazni avion s posadom; NASA ne govori zašto joj trebaju.",
+          "izvor": "Bug"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Od 1. siječnja pravilnik IATA-e načelno zabranjuje prijenosne baterije (power bankove) kapaciteta većeg od 100 Wh u zrakoplovima, pa prije leta treba provjeriti pravila aviokompanije. Microsoft za Solitaire Collection bez oglasa traži tri dolara mjesečno ili 20 dolara godišnje po uređaju. U Kini je ove godine zabilježeno 10,8 milijuna stavki u opozivima vozila, od čega više od polovice otpada na Teslu zbog kvaka na vratima i softvera za pomoć vozaču. Norveška s oko 850.000 eura podupire dvogodišnje testiranje plutajućeg podatkovnog centra na energiju vjetra kod Stavangera. Izašao je Kali Linux 2026.4 s pet novih alata i okruženjem GNOME 51. X je svim korisnicima omogućio objavu dužih članaka.",
+          "izvor": "Bug, BleepingComputer, Index.hr"
+        }
+      ]
+    },
+    {
+      "naziv": "Tjedan ukratko",
+      "clanci": [
+        {
+          "naslov": "Pet stvari ovog tjedna",
+          "tekst": "1. Nova većina: nakon izlaska Domovinskog pokreta iz koalicije Plenković je 22. prosinca predstavio novu vladajuću većinu od 77 zastupnika, uz Ivicu Baksu, Dubravka Bilića i bivšeg SDP-ovca Branka Kolarića; oporba govori o \"žetonima\". 2. Božićno primirje: prvo dvodnevno primirje između Rusije i Ukrajine uglavnom se poštovalo, ali su odmah nakon isteka uslijedili napadi koji su istočni dio Kijeva ostavili bez vode. 3. Finska je 23. prosinca oborila objekt u svom zračnom prostoru, a predsjednik Stubb potvrdio je da je riječ o ruskoj krstarećoj raketi Kh-101; Finska ne vidi dokaze da je napad bio namjeran. 4. Barič: broj poginulih u eksploziji u srpskoj tvornici eksploziva porastao je na 20, zapadni dužnosnici sumnjaju na ruske dronove, što Kremlj odbacuje, a Srbija danas bira predsjednika. 5. AI čipovi: američki Kongres jednoglasno je izglasao strogu kontrolu izvoza AI čipova, Trump neće staviti veto, a Kina razmatra potpunu zabranu izvoza rijetkih zemnih metala.",
+          "izvor": "Novine, izdanja od 21. do 26. prosinca 2026."
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Rješenje jučerašnje mozgalice: u obitelji je sedmero djece, četiri djevojčice i tri dječaka. Ana ima tri sestre i tri brata, a Ivan četiri sestre i dva brata. Zanimljivost: sobovi na Arktiku mijenjaju boju očiju. Ljeti, kad je danju gotovo neprestano svijetlo, sloj iza mrežnice koji odbija svjetlost (tapetum lucidum) svjetluca zlatno, a tijekom duge polarne zime postaje tamnoplav. Plavi sloj raspršuje više svjetla po mrežnici, pa oko bolje vidi u polumraku, uz cijenu nešto mutnije slike. Promjenu su 2013. opisali znanstvenici s londonskog University Collegea i norveškog Sveučilišta u Tromsøu."
+  }
+}

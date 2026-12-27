@@ -1,4 +1,4 @@
-D|2026-12-26
+D|2026-12-27
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -1143,3 +1143,47 @@ C|2026-12-26-10
 K|vijesti
 P|Što je prema Crobarometru najviše obilježilo 2026. u Hrvatskoj?
 O|Afera s ilegalnim otpadom u Gospiću, smrt pacijenta u zagrebačkom Jankomiru i rast cijena.
+C|2026-12-27-01
+K|jezik
+P|el suegro / la suegra
+O|svekar ili punac / svekrva ili punica (roditelj supružnika)
+E|Mi suegra cocina muy bien. – Moja svekrva/punica jako dobro kuha.
+C|2026-12-27-02
+K|jezik
+P|casado / soltero
+O|oženjen ili udana / neoženjen ili neudana (za ženu: casada / soltera)
+E|Mi hermano está casado. – Moj brat je oženjen.
+C|2026-12-27-03
+K|jezik
+P|el bebé [el bebe]
+O|beba (riječ je muškog roda i za dječaka i za djevojčicu)
+E|El bebé duerme. – Beba spava.
+C|2026-12-27-04
+K|jezik
+P|Kako se na španjolskom kaže "ujak" ili "stric"?
+O|el tío (teta ili ujna – la tía)
+E|Mi tío vive en Sevilla. – Moj ujak živi u Sevilli.
+C|2026-12-27-05
+K|ai
+P|Što je kubit?
+O|Osnovna jedinica informacije u kvantnom računalu; za razliku od bita (0 ili 1) može biti u superpoziciji obaju stanja dok se ne izmjeri.
+C|2026-12-27-06
+K|ai
+P|Što je DDoS napad?
+O|Napad u kojem se poslužitelj ili mreža zatrpava golemom količinom prometa s mnogo uređaja dok ne postane nedostupan pravim korisnicima.
+C|2026-12-27-07
+K|znanje
+P|Što je tapetum lucidum?
+O|Sloj iza mrežnice kod mnogih životinja (mačke, psi, sobovi) koji odbija svjetlost natrag kroz mrežnicu, pa bolje vide u mraku; zato im oči svijetle.
+C|2026-12-27-08
+K|znanje
+P|Što su Flegrejska polja?
+O|Velika vulkanska kaldera zapadno od Napulja u Italiji, poznata po čestim potresima i podizanju i spuštanju tla (bradiseizmu).
+C|2026-12-27-09
+K|vijesti
+P|Koliko građana Hrvatske vjeruje EU-u prema jesenskom Eurobarometru 2026.?
+O|59 posto, 10 postotnih bodova više od prosjeka EU-a; Hrvati više vjeruju europskim institucijama nego Saboru i Vladi.
+C|2026-12-27-10
+K|vijesti
+P|Koje usluge HPB-a nisu radile od 26. prosinca 2026.?
+O|Internetsko i mobilno bankarstvo te prijava u e-Građane s HPB-ovim vjerodajnicama; kartice i bankomati radili su, a oporavak je najavljen za 28. prosinca.
