@@ -1,0 +1,15 @@
+{
+ "datum": "2026-12-28",
+ "kartice": [
+  {"kat": "jezik", "tema": "obitelj", "prednja": "el cuñado / la cuñada [el kunjado / la kunjada]", "odgovor": "šogor ili šurjak / šogorica ili snaha (brat ili sestra supružnika)", "primjer": "Mi cuñado es médico. – Moj šogor je liječnik."},
+  {"kat": "jezik", "tema": "obitelj", "prednja": "el marido / la mujer", "odgovor": "muž / žena (supruga); la mujer znači i općenito \"žena\"", "primjer": "Mi mujer se llama Ana. – Moja se žena zove Ana."},
+  {"kat": "jezik", "tema": "obitelj", "prednja": "los gemelos / las gemelas [los hemelos]", "odgovor": "blizanci / blizanke", "primjer": "Mis hijos son gemelos. – Moji sinovi su blizanci."},
+  {"kat": "jezik", "tema": "obitelj", "prednja": "Kako se na španjolskom kaže \"roditelji\"?", "odgovor": "los padres (doslovno \"očevi\", ali u množini znači otac i majka)", "primjer": "Mis padres viven en Zagreb. – Moji roditelji žive u Zagrebu."},
+  {"kat": "ai", "prednja": "Što je kolizija kod kriptografske hash funkcije?", "odgovor": "Dva različita ulaza koja daju isti sažetak (hash). Za sigurnu funkciju kao što je SHA-512 kolizije bi trebalo biti praktično nemoguće pronaći."},
+  {"kat": "ai", "prednja": "Što je EUV litografija?", "odgovor": "Postupak izrade najnaprednijih čipova u kojem se uzorci tiskaju ekstremnim ultraljubičastim svjetlom valne duljine 13,5 nm; strojeve za to proizvodi samo nizozemski ASML."},
+  {"kat": "znanje", "prednja": "Kada je Fidel Castro preuzeo vlast na Kubi?", "odgovor": "U siječnju 1959.: 1. siječnja diktator Fulgencio Batista pobjegao je s Kube, a pobjeda Kubanske revolucije dovela je Castra na vlast."},
+  {"kat": "znanje", "prednja": "Koji je glavni grad Kameruna?", "odgovor": "Yaoundé; najveći grad i glavna luka je Douala."},
+  {"kat": "vijesti", "prednja": "Tko je 27. prosinca 2026. izabran za predsjednika Srbije i s koliko glasova?", "odgovor": "Radomir Saičić, profesor kemije i kandidat Studentske liste, s oko 83,7 % glasova (CRTA, preliminarno) već u prvom krugu."},
+  {"kat": "vijesti", "prednja": "Što je Ukrajina prvi put napravila napadom na Elektrodetal (prosinac 2026.)?", "odgovor": "Prvi put je pogodila cilj u Rusiji isključivo domaćim balističkim i krstarećim projektilima; tvornica u Brjanskoj oblasti radi dijelove za Iskander i Kinžal."}
+ ]
+}

@@ -1,77 +1,69 @@
-D|2026-12-27
+D|2026-12-28
 N|Jutarnji pregled
-R|Vijesti od 26. prosinca 2026.
-V|Zagreb danas: magla, 5–7 °C, bez oborina; žuto upozorenje za maglu do 10 sati. Idućih dana: pon 4/9 °C, oblačno; uto 3/9 °C, oblačno; sri 1/10 °C, magla i vjetrovitije, bez većih promjena.
-G|2026-12-27T05:12:14Z
-U|Internetsko i mobilno bankarstvo Hrvatske poštanske banke ne radi, kao ni prijava u e-Građane s HPB-ovim vjerodajnicama; kartice i bankomati rade, a digitalni kanali trebali bi proraditi u ponedjeljak.
-U|Srbija danas bira predsjednika; favorit je Radomir Saičić, kandidat studentskog pokreta.
-U|Izrael tvrdi da je zračnim napadom gađao glavnog vojnog zapovjednika Hezbolaha, a zračna luka u Bejrutu obustavila je sve letove zbog prosvjeda.
-U|Nakon isteka božićnog primirja Rusija je napala Kijev, Zaporižju i Odesu; Zelenski upozorava na moguće masovne napade prije novogodišnjeg primirja.
-U|SAD dovodi vojne tankere na Floridu, a američki ratni brod uočen je 12 kilometara od kubanske obale; Kuba poručuje da je spremna braniti svoj suverenitet.
+R|Vijesti od 27. prosinca 2026.
+V|Zagreb danas: oblačno, 3–8 °C, bez oborina. Idućih dana: uto 3/10 °C, oblačno; sri 1/12 °C, oblačno i vjetrovitije; čet (Stara godina) osjetno toplije, 8/15 °C, slaba kiša i vjetrovito.
+G|2026-12-28T05:11:44Z
+U|Radomir Saičić, kandidat studentskog pokreta, novi je predsjednik Srbije: prema preliminarnim podacima CRTA-e osvojio je 83,7 posto glasova već u prvom krugu.
+U|Nakon višednevnih problema HPB-a poteškoće s digitalnim uslugama imala je i Erste banka; sumnja se na kibernetičke napade, a HNB poručuje da su novac i imovina građana sigurni.
+U|Ukrajina je prvi put pogodila cilj u Rusiji isključivo domaćim balističkim i krstarećim projektilima, a Rusija je ponovno napala ukrajinske gradove.
+U|Trump tvrdi da SAD ima "priliku osloboditi Kubu"; dio demokrata i republikanaca protivi se mogućoj vojnoj akciji.
+U|Vlada danas odlučuje o cijenama goriva od utorka; najavljuje se poskupljenje nakon gotovo dva mjeseca pojeftinjenja.
 S|Hrvatska
-T|HPB bez internetskog i mobilnog bankarstva
-X|Hrvatska poštanska banka u subotu je izvijestila da ne rade njezino internetsko i mobilno bankarstvo te prijava u sustav NIAS na portalu e-Građani putem HPB-ovih vjerodajnica. Poslijepodne je banka javila da kartično plaćanje na prodajnim mjestima i bankomatska mreža rade bez smetnji, a potpuna funkcionalnost digitalnih usluga očekuje se u ponedjeljak, 28. prosinca. Uzrok poteškoća nije objavljen. Poslovni dnevnik piše da su hrvatske banke navodno pod kibernetičkim napadom; HNB se oglasio o sigurnosti imovine i novca klijenata, ali u kratkom odgovoru nije naveo koje su institucije zahvaćene ni što je uzrokovalo poteškoće.
-Z|Klijenti HPB-a do ponedjeljka ne mogu plaćati putem aplikacije ni ulaziti u e-Građane s HPB-ovim podacima; kartice i bankomati rade.
-I|Index.hr, Poslovni dnevnik
-T|Gripa, korona i RSV istodobno u porastu
-X|Broj oboljelih od gripe u Hrvatskoj naglo raste, a istodobno je sve više zaraženih koronavirusom i respiratornim sincicijskim virusom (RSV). Epidemiolozi poručuju da je ostanak kod kuće uz simptome bolesti najveći znak pažnje prema bližnjima.
-Z|Blagdanska okupljanja pogoduju širenju virusa, posebno prema starijima i kroničnim bolesnicima.
-I|N1
-T|Eurobarometar: Hrvati više vjeruju EU-u nego Saboru i Vladi
-X|Prema jesenskom Eurobarometru, Europskoj uniji vjeruje 59 posto građana Hrvatske, 10 postotnih bodova više od prosjeka EU-a. Hrvati više vjeruju europskim institucijama nego domaćima, Saboru i Vladi.
-I|Index.hr
-T|EU mijenja pravila o lijekovima nakon 20 godina
-X|Europski parlament izglasao je reformu farmaceutskog zakonodavstva, čiji je cilj bolja dostupnost lijekova i sprječavanje nestašica. Hrvatskoj to donosi mogućnost zajedničke nabave lijekova s drugim članicama i brži dolazak novih terapija.
-Z|Nestašice lijekova posljednjih su godina pogađale i hrvatske ljekarne.
-I|Index.hr
+T|Nakon HPB-a problemi i u Erste banci
+X|Nakon višednevnih problema s digitalnim uslugama Hrvatske poštanske banke, u nedjelju su poteškoće s bankarskim uslugama imali i korisnici Erste banke, koja je javila da ih otklanja. Mediji pišu da su hrvatske banke pogođene mogućim kibernetičkim napadima. HNB poručuje da novac i imovina građana nisu ugroženi. HPB najavljuje normalizaciju digitalnih usluga danas, u ponedjeljak.
+Z|Ako ste klijent HPB-a ili Erste banke, računajte da aplikacije možda još neće raditi normalno; kartice i bankomati HPB-a radili su i tijekom zastoja.
+I|Index.hr, N1
+T|HZZO vraća novac za privatne pretrage
+X|Nakon intervencije pučke pravobraniteljice Tene Šimonović Einwalter HZZO je pacijentima vraćao novac za pretrage koje su zbog dugog čekanja obavili privatno. Pravobraniteljica ponovno upozorava na nepouzdanost podataka na e-Listama čekanja i duga čekanja koja pacijente tjeraju u privatne ustanove. Zdravstvo je godinama među područjima s najviše pritužbi građana; lani ih je zaprimljeno 525.
+Z|Pacijent koji predugo čeka pretragu u javnom sustavu može imati pravo na povrat novca za privatnu pretragu.
+I|N1, Poslovni dnevnik
+T|Počinje razdoblje dopuštene pirotehnike
+X|Počelo je razdoblje u kojem je uporaba dijela pirotehnike dopuštena. HZJZ uoči Nove godine upozorava roditelje da djeci ne daju ni prskalice. Na širem području Slatine dijete je u petak teško ozlijeđeno kad mu se u ruci aktiviralo pirotehničko sredstvo koje su prethodno pronašle i ponovno zapalile maloljetnice. Zagrebačko sklonište za nezbrinute životinje i udruga Prijatelji životinja upozoravaju na stres koji buka izaziva kod kućnih ljubimaca.
+I|Index.hr, N1
 T|Ukratko
-X|Od utorka bi, nakon gotovo dva mjeseca pojeftinjenja, trebale poskupjeti sve vrste goriva, a konačnu odluku Vlada donosi na telefonskoj sjednici u ponedjeljak. Od 1. siječnja u EU-u, pa i u Hrvatskoj, počinje nova faza primjene pravila za sustav u novim automobilima koji nakon teške nesreće automatski poziva pomoć. U Hrvatskoj 335 djece čeka posvojenje, a registrirano je 1.160 posvojitelja. Vodstvo SDP-a priprema provjeru lojalnosti svojih zastupnika nakon što je nekoliko izabranih na SDP-ovim listama prešlo vladajućoj većini. Policija je državljanki BiH na Badnjak na Bajakovu odbila ulazak u Hrvatsku jer je na društvenim mrežama veličala ratne zločince.
-I|Poslovni dnevnik, N1, Tportal, Index.hr
+X|Od 1. siječnja na snagu stupa novi zakon koji mijenja i uvjete za obavljanje ugostiteljske djelatnosti. Iznajmljivačima koji turistima nude apartmane i vikendice bez registarskog broja mogli bi doći inspektori, komunalni redari pa i carinici. U Hrvatskoj čak 195 naselja nema nijednog stanovnika. Raste najniža dnevnica za sezonske radnike u poljoprivredi u 2027.; takve poslove mogu obavljati i umirovljenici bez obustave mirovine te nezaposleni bez brisanja iz evidencije. Eurozastupnik Tonino Picula, izvjestitelj Europskog parlamenta za Srbiju, čestitao je Saičiću, istaknuvši prava nacionalnih manjina i odnose sa susjedima.
+I|Poslovni dnevnik, Tportal, N1
 S|Svijet
-T|Ukrajina: napadi odmah nakon primirja
-X|Kijev je napadnut projektilima nekoliko trenutaka nakon što je u ponoć isteklo 48-satno božićno primirje. U napadu na glavni grad jedna je osoba poginula, a 13 ih je ozlijeđeno; napadi su zabilježeni i u Zaporižji i Odesi, a dijelovi zemlje ostali su bez struje. Zelenski upozorava da Rusija priprema "masovne" napade uoči sljedećeg, novogodišnjeg primirja. Zamjenik ruskog ministra vanjskih poslova Sergej Rjabkov optužio je Europljane da namjerno sabotiraju pregovore, dok su američki pregovarači Steve Witkoff i Jared Kushner, po njegovim riječima, diplomatskom procesu dali određeni zamah.
-Z|Kratka blagdanska primirja dosad nisu donijela trajnije smirivanje, a napadi su i dalje usmjereni na energetiku.
-I|BBC, N1, Index.hr
-T|Srbija danas bira predsjednika
-X|Srbija danas bira novog predsjednika. Za Radomira Saičića, profesora kemije i kandidata studentskog pokreta, predviđa se pobjeda; protukandidati su mu Ivica Dačić, čelnik Socijalističke partije Srbije, i Bogoljub Karić. Dejan Šoškić iz Studentske liste, kojeg mediji navode kao budućeg premijera, najavio je da su prioriteti nove vlade proračun, reforme i vladavina prava, a članstvo u EU-u nije prioritet. Sedam članova studentskog pokreta podnijelo je kaznene prijave protiv sigurnosnih službi i tvrtke NSO Group zbog sumnje da su im telefoni špijunirani softverima Pegasus i NOVI2. Vojska je u subotu oborila dron u zabranjenoj zoni oko tvornice u Bariču, gdje je u eksploziji prije dva tjedna poginulo 20 ljudi.
-I|Jutarnji list, Index.hr, N1
-T|Libanon i Izrael: udar na zapovjednika Hezbolaha
-X|Izraelska vojska objavila je da je zračnim napadom kod Bejruta gađala glavnog vojnog zapovjednika Hezbolaha, što je najznačajniji izraelski napad na tu skupinu otkako je Gadi Eisenkot ovaj mjesec postao premijer. Zračna luka u Bejrutu obustavila je sve letove jer pristaše Hezbolaha zapaljenim gumama i barikadama ponovno blokiraju ceste nakon božićne stanke, pa su putnici prtljagu vukli pješice. U Tel Avivu su stotine prosvjednika koji podržavaju Netanyahua probile barikade na glavnu autocestu, a u sukobu s policijom ozlijeđeno je desetke ljudi.
-I|BBC, N1, Index.hr
-T|Kuba strahuje od američkog napada
-X|Više od deset američkih vojnih zračnih tankera stiglo je na Floridu, a putnici s kruzera tijekom blagdana uočili su američki ratni brod Hershel "Woody" Williams oko 12 kilometara od kubanske obale. Predsjednik Trump razmatra moguće poteze protiv Kube, a Wall Street Journal piše da Kuba pojačava vojnu pripravnost. Kubanski veleposlanik pri UN-u Ernesto Soberón Guzmán upozorio je SAD na posljedice moguće invazije i poručio da je Kuba spremna braniti suverenitet.
-I|Index.hr, N1, Jutarnji list, BBC
-T|Novi upadi u zračni prostor NATO-a
-X|Finsko ministarstvo obrane istražuje moguću povredu zračnog prostora za koju sumnjiči ruski vojni zrakoplov, samo nekoliko dana nakon što je Finska oborila rusku krstareću raketu. Ruski dron u subotu navečer ušao je u poljski zračni prostor i srušio se; poljski ministar obrane kaže da je bio u poljskom zračnom prostoru 150 sekundi i da ga je protuzračna obrana pratila cijelo vrijeme. Poljski lovci istog su dana presreli i ruski izviđački zrakoplov iznad Baltičkog mora.
-Z|Niz incidenata na istočnom krilu NATO-a pojačava napetosti između Saveza i Rusije.
+T|Saičić novi predsjednik Srbije
+X|Sveučilišni profesor kemije i akademik Radomir Saičić (65), kandidat Studentske liste, pobijedio je na prijevremenim predsjedničkim izborima u Srbiji već u prvom krugu. Prema preliminarnim podacima organizacije CRTA osvojio je 83,7 posto glasova, odnosno oko 1,8 milijuna; Ivici Dačiću procjenjuje se oko 200.000, a Bogoljubu Kariću oko 90.000 glasova. Tportal piše da takav rezultat nije zabilježen od uvođenja višestranačja 1990. EU i SAD čestitali su mu, a Saičić je susjedima poručio da će u Srbiji naći sugovornika spremnog razgovarati i o najtežim pitanjima. Bivši predsjednik Aleksandar Vučić napao je novu vlast i RTS te najavio skup za 40 dana, a Jovo Bakić, predsjednik kluba Studentske liste u parlamentu, izjavio je da očekuje Vučićevo uhićenje.
+Z|Nakon pobjede na parlamentarnim izborima studentski pokret sada ima i predsjednika države, što zaokružuje kraj Vučićeve ere i može promijeniti odnose Srbije s Hrvatskom i EU-om.
+I|BBC, Index.hr, N1, Tportal, Poslovni dnevnik
+T|Ukrajina: prvi napad samo domaćim projektilima
+X|Predsjednik Zelenski objavio je da je Ukrajina prvi put napala cilj u Rusiji koristeći isključivo krstareće i balističke projektile domaće proizvodnje. Meta je bila tvornica Elektrodetal u Karačevu u Brjanskoj oblasti, koja proizvodi komponente za rakete Iskander i Kinžal; Zelenski kaže da je cilj da domaće balističke rakete uđu u operativnu uporabu do kraja godine ostvaren. U ruskim napadima na nekoliko ukrajinskih gradova pogođene su zgrade i tramvaj, a među poginulima je i trudnica. Moldavija je uputila prosvjed zbog ponovljenih upada ruskih dronova u svoj zračni prostor, a slovački premijer Robert Fico otputovao je u Moskvu na sastanak s Putinom.
 I|BBC, N1, Jutarnji list, Index.hr
+T|Izrael ubio načelnika stožera Hezbolaha
+X|Izraelska vojska ubila je u napadu južno od Bejruta Bilala Abu Issu, načelnika stožera Hezbolaha, što je najznačajniji izraelski napad na tu skupinu otkako je Gadi Eisenkot ovaj mjesec postao premijer. Izrael je potom izveo niz zračnih napada u dolini Bekaa, a Iran je napad nazvao terorističkim činom. Na sprovodu u nedjelju okupile su se mase Hezbolahovih pristaša. Letovi iz Bejruta trebali bi se nastaviti nakon što su ih prekinuli ulični prosvjedi. U Tel Avivu je policija šok-bombama i vodenim topovima rastjerala Netanyahuove pristaše, a Netanyahu poručuje da će se prosvjedi nastaviti dok Eisenkotova vlada ne padne.
+I|BBC, N1, Jutarnji list
+T|Kuba: raste pritisak SAD-a
+X|Predsjednik Trump ustvrdio je da Kuba posjeduje i proizvodi dronove i projektile te da SAD ima "priliku osloboditi Kubu". Američka vojska u jednom je danu na Floridu premjestila najmanje 22 zrakoplova, a Dominikanska Republika zaplijenila je 265.000 litara dizela namijenjenog Kubi, koja je pod američkom blokadom opskrbe. Američki veleposlanik pri UN-u Mike Waltz nazvao je kubanski režim "klimavim". Demokratski zastupnici i dio republikanaca izrazili su zabrinutost zbog moguće vojne akcije; Alexandria Ocasio-Cortez upozorava da bi napad bio nezakonit.
+Z|Američka vojna akcija protiv Kube bila bi najveća kriza na Karibima u posljednjih nekoliko desetljeća.
+I|Index.hr, Jutarnji list, N1, BBC
 T|Ukratko
-X|U stampedu u Nigeriji među ljudima koji su čekali hranu i božićne darove poginula je 21 osoba, dan nakon što je u sličnom slučaju stradalo najmanje 19 ljudi; ljudi su poginuli i u stampedu prije koncerta na stadionu u kamerunskom Yaoundéu. Boko Haram ubio je 56 čadskih vojnika kraj granice s Nigerom. U požaru doma za starije u brazilskoj saveznoj državi Santa Catarina poginulo je najmanje 14 ljudi, a u padu vojnog helikoptera u Južnom Sudanu svih 15 osoba u njemu. Flegrejska polja kod Napulja pogodilo je više od 127 potresa u manje od 17 sati, najjači magnitude 4,0, a tlo se podiže 15 mm mjesečno. U ruskom arktičkom gradu Dudinki oko 19.000 ljudi danima je bez grijanja i vode na -25 °C. OESS se dogovorio o državama koje će mu predsjedati iduće četiri godine. Pakistan je zabranio rad Al Jazeere.
-I|BBC, Index.hr, N1, Tportal
+X|Prema Reutersu, potpredsjednik JD Vance ovog je mjeseca Iranu predložio izravne pregovore i poslao broj za kontakt preko WhatsAppa; Teheran još nije odgovorio. U stampedu pred koncert repera Tiakole u kamerunskom Yaoundéu poginula je 21 osoba, a organizatori su privedeni. U toplinskom valu u Boliviji, povezanom s El Niñom, umrlo je 13 ljudi, a rekordni snijeg i kiša na Himalaji u 48 sati odnijeli su najmanje 12 života. U Rijadu su dvije žene poginule od krhotina presretnutog projektila jemenskih Huta. BMW opoziva dva milijuna vozila zbog rizika od požara. Pariška robna kuća BHV zatvorena je nakon 170 godina.
+I|BBC, Index.hr, Jutarnji list
 S|Zagreb i Sesvete
-T|Zagreb: jutarnja magla na cestama
-X|Za Zagreb do 10 sati vrijedi žuto upozorenje za maglu, pa vozače na putu između Sesveta i grada očekuje smanjena vidljivost. Za Elektru Zagreb HEP za danas nema najavljenih planiranih prekida struje.
-I|Meteoalarm/DHMZ, HEP ODS
+T|Zagreb: pijan vozio A3 u suprotnom smjeru
+X|Zagrebačka policija uhitila je 38-godišnjaka koji je pod utjecajem alkohola vozio autocestom A3 u zabranjenom smjeru i izazvao niz sudara, nakon čega je završio u bolnici i pritvoru. HAK upozorava da su kolnici mjestimice mokri i skliski, uz mogućnost poledice i magle.
+I|N1
+T|Zagreb: potraga nakon nesreće u Grančarima
+X|U Grančarima kod Brezovice automobil je u nedjelju prije podne sletio s ceste; dvije osobe su ozlijeđene, a hitne službe uz pomoć drona tragale su za još dvije mlađe osobe koje su bile u automobilu. Mještani kažu da sudari na tom mjestu nisu rijetkost. Za Elektru Zagreb HEP za danas nema najavljenih planiranih prekida struje.
+I|Jutarnji list, N1, HEP ODS
 S|Tehnologija i AI
-T|Kibernetički napadi: Coinbase, bolnice i hakeri uz pomoć AI-ja
-X|Burza kriptovaluta Coinbase potvrdila je da su napadači na Božić iskoristili ranjivost na njezinoj platformi i ukrali korporativna sredstva, nakon izvješća o više od 86 milijuna dolara sumnjivih isplata. Floridski zdravstveni sustav Orlando Health potvrdio je da su nedavne smetnje izazvane kibernetičkim napadom ARTEX, koji se koristi umjetnom inteligencijom, zbog čega je morao isključiti informatičke sustave. Sjevernokorejski hakeri, prema pisanju Indexa, koristili su američke AI alate za napade na više od 1.400 žrtava i ukrali osjetljive podatke te više od 400 milijuna dolara u kriptovalutama.
-Z|AI sve češće pomaže napadačima, a mete su i bolnice i financijske platforme.
-I|BleepingComputer, Index.hr
-T|AI se aktivira u gotovo tri četvrtine Googleovih pretraživanja
-X|Gotovo tri četvrtine pretraživanja na Googleu sada aktivira umjetnu inteligenciju, piše Bug. Promjene u tražilici i sve veća upotreba AI chatbotova zamagljuju dosad jasnu vezu između pretraživanja, klikova na internetske stranice i online kupnje.
-Z|Ako korisnici odgovor dobiju od AI-ja, manje klikaju na izvorne stranice, što mijenja poslovanje medija i trgovina.
+T|Trump pušta zakon o AI čipovima bez potpisa
+X|Predsjednik Trump poručio je da neće potpisati zakon kojim se postrožuju ograničenja izvoza naprednih čipova za umjetnu inteligenciju u Kinu jer bi, kako tvrdi, ozbiljno naštetio odnosima s Kinom, ali da će ga pustiti da stupi na snagu bez svog potpisa. Kongres je zakon izglasao jednoglasno. Singapur je u međuvremenu postao prva država koja je podigla optužnicu protiv tvrtke Megaspeed u skandalu oko navodnog krijumčarenja Nvidijinih čipova.
+Z|Kontrola izvoza AI čipova jedno je od glavnih oružja u tehnološkom nadmetanju SAD-a i Kine.
+I|BBC, Jutarnji list, Tportal
+T|Curenja podataka: Vodafone, Rogers, Coinbase
+X|Vodafone je potvrdio curenje podataka manje od 25.000 korisnika u Ujedinjenom Kraljevstvu, pri čemu su mogli biti izloženi osobni podaci, podaci o bankovnim računima i dijelovi brojeva kartica. Kanadski telekom Rogers upozorava korisnike interneta i televizije da su napadači pristupili internom sustavu s podacima o klijentima. Bug piše da je napadač na Coinbaseu iskoristio grešku u obradi uplata i odnio novac same burze; Coinbase govori o malom iznosu, a analitičari o 80 do 85,6 milijuna dolara.
+I|BleepingComputer, Bug
+T|WhatsApp uvodi zaštitu od kvantnih računala
+X|WhatsApp je počeo štititi poruke od napada budućih kvantnih računala. Korisnicima najnovijih inačica aplikacije zaštita se uključuje automatski, bez mijenjanja postavki.
+Z|Šifrirane poruke koje netko presretne danas mogle bi se jednog dana dešifrirati kvantnim računalom; nova zaštita to sprječava.
 I|Bug
-T|Slovenci napravili vlastiti kubit, Hrvatska zaostaje
-X|U Ljubljani su izradili supravodljivi kubit, osnovnu jedinicu kvantnog računala, ohladili ga gotovo do apsolutne nule i očitali mu kvantno stanje. Hrvatska takav kubit nije predstavila, iako Zagreb već četiri godine ima dilucijski hladnjak, uređaj za takvo hlađenje koji je Ljubljana dobila tek u listopadu.
-I|Bug
-T|Svemir: helikopteri za Mars i tajanstveni SR-71
-X|U zračnom tunelu ispitan je dizajn rotora za NASA-inu misiju SkyFall, koja će prvi put ispustiti tri autonomna helikoptera tijekom ulaska u Marsovu atmosferu, umjesto da ih lansira s landera; to su nasljednici helikoptera Ingenuity. Muzej američkog ratnog zrakoplovstva potvrdio je da s NASA-om pregledava dijelove i zemaljsku opremu za SR-71 Blackbird, najbrži mlazni avion s posadom; NASA ne govori zašto joj trebaju.
-I|Bug
+T|Svemir: popravak na ISS-u i dronovi za Mjesec
+X|Astronauti Anil Menon i Joshua Kutryk u nedjelju su u šestosatnoj svemirskoj šetnji uklonili i zamijenili neispravni modul crpke za hlađenje Međunarodne svemirske postaje. NASA-in laboratorij JPL razvija misiju MoonFall i do kraja 2028. planira poslati tri autonomna drona na raketni pogon na južni pol Mjeseca. NASA nudi i besplatno "posvajanje" piksela sa snimke maglice Kobilica od gotovo 1,3 milijarde piksela, jedne od prvih snimki teleskopa Nancy Grace Roman.
+I|BBC, Space.com, Bug
 T|Ukratko
-X|Od 1. siječnja pravilnik IATA-e načelno zabranjuje prijenosne baterije (power bankove) kapaciteta većeg od 100 Wh u zrakoplovima, pa prije leta treba provjeriti pravila aviokompanije. Microsoft za Solitaire Collection bez oglasa traži tri dolara mjesečno ili 20 dolara godišnje po uređaju. U Kini je ove godine zabilježeno 10,8 milijuna stavki u opozivima vozila, od čega više od polovice otpada na Teslu zbog kvaka na vratima i softvera za pomoć vozaču. Norveška s oko 850.000 eura podupire dvogodišnje testiranje plutajućeg podatkovnog centra na energiju vjetra kod Stavangera. Izašao je Kali Linux 2026.4 s pet novih alata i okruženjem GNOME 51. X je svim korisnicima omogućio objavu dužih članaka.
-I|Bug, BleepingComputer, Index.hr
-S|Tjedan ukratko
-T|Pet stvari ovog tjedna
-X|1. Nova većina: nakon izlaska Domovinskog pokreta iz koalicije Plenković je 22. prosinca predstavio novu vladajuću većinu od 77 zastupnika, uz Ivicu Baksu, Dubravka Bilića i bivšeg SDP-ovca Branka Kolarića; oporba govori o "žetonima". 2. Božićno primirje: prvo dvodnevno primirje između Rusije i Ukrajine uglavnom se poštovalo, ali su odmah nakon isteka uslijedili napadi koji su istočni dio Kijeva ostavili bez vode. 3. Finska je 23. prosinca oborila objekt u svom zračnom prostoru, a predsjednik Stubb potvrdio je da je riječ o ruskoj krstarećoj raketi Kh-101; Finska ne vidi dokaze da je napad bio namjeran. 4. Barič: broj poginulih u eksploziji u srpskoj tvornici eksploziva porastao je na 20, zapadni dužnosnici sumnjaju na ruske dronove, što Kremlj odbacuje, a Srbija danas bira predsjednika. 5. AI čipovi: američki Kongres jednoglasno je izglasao strogu kontrolu izvoza AI čipova, Trump neće staviti veto, a Kina razmatra potpunu zabranu izvoza rijetkih zemnih metala.
-I|Novine, izdanja od 21. do 26. prosinca 2026.
-K|Rješenje jučerašnje mozgalice: u obitelji je sedmero djece, četiri djevojčice i tri dječaka. Ana ima tri sestre i tri brata, a Ivan četiri sestre i dva brata. Zanimljivost: sobovi na Arktiku mijenjaju boju očiju. Ljeti, kad je danju gotovo neprestano svijetlo, sloj iza mrežnice koji odbija svjetlost (tapetum lucidum) svjetluca zlatno, a tijekom duge polarne zime postaje tamnoplav. Plavi sloj raspršuje više svjetla po mrežnici, pa oko bolje vidi u polumraku, uz cijenu nešto mutnije slike. Promjenu su 2013. opisali znanstvenici s londonskog University Collegea i norveškog Sveučilišta u Tromsøu.
+X|Nobelovac Geoffrey Hinton upozorava da čovječanstvo čeka "vrlo mračna budućnost" ako se ne reguliraju rizici umjetne inteligencije, poput kibernetičkih napada i masovne nezaposlenosti. Alphabet je u Europi imao 100 milijardi dolara prodaje, a platio 362 milijuna dolara poreza; Google tvrdi da porez na dobit plaća u svakoj državi u kojoj posluje. Studio se odrekao filma o OpenAI-ju nakon što je Amazon s OpenAI-jem sklopio partnerstvo vrijedno desetke milijardi dolara. Apple, prema Bugu, ne očekuje dobru prodaju iPhonea Air 2. Na Hacker Newsu, gdje se okuplja IT zajednica, ovih su dana među najraspravljanijim temama strah od gubitka posla zbog AI-ja i novi kriptografski napadi na SHA-512.
+I|Index.hr, Bug, Hacker News
+K|Pojam dana – apsolutna većina: većina od više od polovice svih glasova, za razliku od relativne većine, kad pobjeđuje onaj tko ima najviše glasova, makar i manje od pola. U mnogim predsjedničkim sustavima, pa i u Hrvatskoj, kandidat pobjeđuje u prvom krugu samo ako dobije apsolutnu većinu glasova birača koji su glasovali. Ako to nikome ne uspije, dva najbolje plasirana kandidata idu u drugi krug. Saičić je s više od 80 posto glasova tu granicu prešao uvjerljivo, pa drugog kruga u Srbiji neće biti.

@@ -1,4 +1,4 @@
-D|2026-12-27
+D|2026-12-28
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -1187,3 +1187,47 @@ C|2026-12-27-10
 K|vijesti
 P|Koje usluge HPB-a nisu radile od 26. prosinca 2026.?
 O|Internetsko i mobilno bankarstvo te prijava u e-Građane s HPB-ovim vjerodajnicama; kartice i bankomati radili su, a oporavak je najavljen za 28. prosinca.
+C|2026-12-28-01
+K|jezik
+P|el cuñado / la cuñada [el kunjado / la kunjada]
+O|šogor ili šurjak / šogorica ili snaha (brat ili sestra supružnika)
+E|Mi cuñado es médico. – Moj šogor je liječnik.
+C|2026-12-28-02
+K|jezik
+P|el marido / la mujer
+O|muž / žena (supruga); la mujer znači i općenito "žena"
+E|Mi mujer se llama Ana. – Moja se žena zove Ana.
+C|2026-12-28-03
+K|jezik
+P|los gemelos / las gemelas [los hemelos]
+O|blizanci / blizanke
+E|Mis hijos son gemelos. – Moji sinovi su blizanci.
+C|2026-12-28-04
+K|jezik
+P|Kako se na španjolskom kaže "roditelji"?
+O|los padres (doslovno "očevi", ali u množini znači otac i majka)
+E|Mis padres viven en Zagreb. – Moji roditelji žive u Zagrebu.
+C|2026-12-28-05
+K|ai
+P|Što je kolizija kod kriptografske hash funkcije?
+O|Dva različita ulaza koja daju isti sažetak (hash). Za sigurnu funkciju kao što je SHA-512 kolizije bi trebalo biti praktično nemoguće pronaći.
+C|2026-12-28-06
+K|ai
+P|Što je EUV litografija?
+O|Postupak izrade najnaprednijih čipova u kojem se uzorci tiskaju ekstremnim ultraljubičastim svjetlom valne duljine 13,5 nm; strojeve za to proizvodi samo nizozemski ASML.
+C|2026-12-28-07
+K|znanje
+P|Kada je Fidel Castro preuzeo vlast na Kubi?
+O|U siječnju 1959.: 1. siječnja diktator Fulgencio Batista pobjegao je s Kube, a pobjeda Kubanske revolucije dovela je Castra na vlast.
+C|2026-12-28-08
+K|znanje
+P|Koji je glavni grad Kameruna?
+O|Yaoundé; najveći grad i glavna luka je Douala.
+C|2026-12-28-09
+K|vijesti
+P|Tko je 27. prosinca 2026. izabran za predsjednika Srbije i s koliko glasova?
+O|Radomir Saičić, profesor kemije i kandidat Studentske liste, s oko 83,7 % glasova (CRTA, preliminarno) već u prvom krugu.
+C|2026-12-28-10
+K|vijesti
+P|Što je Ukrajina prvi put napravila napadom na Elektrodetal (prosinac 2026.)?
+O|Prvi put je pogodila cilj u Rusiji isključivo domaćim balističkim i krstarećim projektilima; tvornica u Brjanskoj oblasti radi dijelove za Iskander i Kinžal.
