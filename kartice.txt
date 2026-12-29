@@ -1,4 +1,4 @@
-D|2026-12-28
+D|2026-12-29
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -1231,3 +1231,47 @@ C|2026-12-28-10
 K|vijesti
 P|Što je Ukrajina prvi put napravila napadom na Elektrodetal (prosinac 2026.)?
 O|Prvi put je pogodila cilj u Rusiji isključivo domaćim balističkim i krstarećim projektilima; tvornica u Brjanskoj oblasti radi dijelove za Iskander i Kinžal.
+C|2026-12-29-01
+K|jezik
+P|el pan
+O|kruh
+E|Compro pan todos los días. – Kupujem kruh svaki dan.
+C|2026-12-29-02
+K|jezik
+P|el agua [el agua]
+O|voda; riječ je ženskog roda, ali ispred nje stoji el zbog naglašenog a na početku (el agua fría – hladna voda)
+E|Un vaso de agua, por favor. – Čašu vode, molim.
+C|2026-12-29-03
+K|jezik
+P|la leche [la leče]
+O|mlijeko; café con leche – kava s mlijekom
+E|Quiero un café con leche. – Želim kavu s mlijekom.
+C|2026-12-29-04
+K|jezik
+P|Kako se na španjolskom kaže "nećak"?
+O|el sobrino (nećakinja – la sobrina)
+E|Mi sobrino tiene cinco años. – Moj nećak ima pet godina.
+C|2026-12-29-05
+K|ai
+P|Što je otisak uređaja (device fingerprinting)?
+O|Prepoznavanje računala ili mobitela po skupu njegovih svojstava (sustav, hardver, postavke), bez kolačića; koristi se protiv prijevara, ali i za praćenje korisnika.
+C|2026-12-29-06
+K|ai
+P|Čemu služi protokol SMTP?
+O|Simple Mail Transfer Protocol: standard za slanje e-pošte između programa i poslužitelja; poruke se primaju drugim protokolima (IMAP, POP3).
+C|2026-12-29-07
+K|znanje
+P|Kada je bila Kubanska raketna kriza?
+O|U listopadu 1962.: SAD je otkrio sovjetske nuklearne rakete na Kubi; kriza je završila nakon 13 dana dogovorom Kennedyja i Hruščova o njihovu povlačenju.
+C|2026-12-29-08
+K|znanje
+P|Koji je najveći otok na Karibima?
+O|Kuba, s površinom od oko 105.000 km²; drugi je Hispaniola, koju dijele Haiti i Dominikanska Republika.
+C|2026-12-29-09
+K|vijesti
+P|Što je SAD napao na Kubi 28. prosinca 2026. i s kojim obrazloženjem?
+O|Vojno postrojenje i brodogradilište u havanskoj luci; Trump tvrdi da je cilj bio uništiti kubanski program dronova i projektila, a Kuba da su se ondje radile peći.
+C|2026-12-29-10
+K|vijesti
+P|Koliko je osoba USKOK optužio za nezakonito odlaganje otpada (prosinac 2026.)?
+O|19 hrvatskih državljana i šest tvrtki, pred Županijskim sudom u Rijeci; među optuženima su Šincek i zlatar Paško Dodić.

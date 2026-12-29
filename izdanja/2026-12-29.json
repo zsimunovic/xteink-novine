@@ -1,0 +1,139 @@
+{
+  "datum": "2026-12-29",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 28. prosinca 2026.",
+  "vrijeme": "Zagreb danas: magla, 0–8 °C, bez oborina. Idućih dana: sri 1/12 °C, magla; čet (Stara godina) osjetno toplije, 7/15 °C, kiša i jako jugo s udarima do 48 km/h, za doček DHMZ najavljuje kišu i vjetar; pet 5/9 °C, pljuskovi.",
+  "ukratko": [
+    "SAD je zračnim napadom pogodio vojno postrojenje i brodogradilište u Havani; Trump ne isključuje nove napade, glavni tajnik UN-a napad je osudio, a Vijeće sigurnosti danas održava izvanrednu sjednicu.",
+    "Od danas poskupljuju sve vrste goriva, odlučila je Vlada na telefonskoj sjednici.",
+    "Od danas ne rade online usluge HZZ-a: prijave u evidenciju nezaposlenih i zahtjevi za naknadu neko se vrijeme podnose osobno.",
+    "USKOK je zbog nezakonitog odlaganja otpada podigao optužnicu protiv 19 osoba i šest tvrtki, među njima i zlatara Paška Dodića.",
+    "Putin je finskom predsjedniku Stubbu priznao da je projektil koji je prošlog tjedna ušao u finski zračni prostor bio ruski te da je riječ o kvaru."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "Optužnica za otpad u Lici: 19 osoba i šest tvrtki",
+          "tekst": "USKOK je nakon istrage pred Županijskim sudom u Rijeci podigao optužnicu protiv 19 hrvatskih državljana i šest pravnih osoba zbog nezakonitog odlaganja otpada. Među optuženima su Šincek i zlatar Paško Dodić. Tvrtka CE-ZA-R nije među optuženima: USKOK navodi da joj je zbog svrsishodnosti postupka dao mogućnost da sanira odlagalište u Benkovcu i tako izbjegne osudu. Most traži da istraga obuhvati cijeli lanac odgovornosti, uključujući institucije koje su odlaganje dopuštale, i da Ličani saznaju što je u njihovoj vodi bez čekanja kraja suđenja.",
+          "zasto": "Afera s otpadom u Lici prema Crobarometru je bila među događajima koji su najviše obilježili godinu; optužnica je prvi veliki sudski korak.",
+          "izvor": "N1, Index.hr"
+        },
+        {
+          "naslov": "Spor oko zastare za zlostavljače djece",
+          "tekst": "Možemo! je iz saborske procedure povukao prijedlog izmjena Kaznenog zakona kojim je tražio ukidanje zastare za seksualno zlostavljanje djece, što je izazvalo oštre reakcije. Glavni tajnik HDZ-a Krunoslav Katičić poručio je da zaštita djece nije sredstvo za PR kampanje, a Marija Selak Raspudić optužila je Ivanu Kekin da obmanjuje javnost jer prikuplja potpise za prijedlog koji je stranka povukla. Sandra Benčić odgovara da prijedlog nije povučen nego ažuriran kako bi se dodatno pojačala zaštita djece žrtava. Premijer Plenković u Petrinji je oštro napao Kekin.",
+          "izvor": "N1, Jutarnji list, Index.hr"
+        },
+        {
+          "naslov": "Država nema dovoljno elektroničkih narukvica",
+          "tekst": "Ministarstvo pravosuđa nema dovoljno narukvica za elektronički nadzor, pa osobe kojima je sud odredio kućni pritvor ostaju u zatvoru. To pogađa i četvero okrivljenih za smrt pacijenta u Jankomiru (slučaj Periš), koji su trebali izaći iz Remetinca; obrana traži da do nabave budu kod kuće bez nadzora. Sindikat pita tko će odgovarati za takvu situaciju.",
+          "zasto": "Sudske odluke ne mogu se provesti zbog nedostatka opreme, što otvara pitanje zakonitosti zadržavanja u zatvoru.",
+          "izvor": "Index.hr, N1"
+        },
+        {
+          "naslov": "Šest godina od potresa u Petrinji",
+          "tekst": "Premijer Andrej Plenković obišao je Petrinju na šestu obljetnicu razornog potresa. Rekao je da je za obnovu Zagreba i Banije osigurano više od 5,3 milijarde eura, od čega je u Sisačko-moslavačku županiju uloženo 2,2 milijarde. Premijer je rekao da će za deset sekundi potresa trebati deset godina sanacije.",
+          "izvor": "Index.hr, Jutarnji list"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Od danas poskupljuju sve vrste goriva, a ministar Bačić najavio je stambene kredite na 35 godina s kamatom od oko dva posto i povratom 55 posto plaćenog PDV-a za kupnju stana u novogradnji ili gradnju kuće. Online usluge HZZ-a od danas su nedostupne, pa se prijave i zahtjevi za naknadu neko vrijeme predaju osobno. Od 1. siječnja eRačune moraju izdavati i primati sve tvrtke i obrti te sve zdravstvene ustanove. Od 1. siječnja ugostitelj s digitalnim cjenikom mora gostu na zahtjev pokazati papirnati, uz kaznu do 5.300 eura. Uoči Nove godine pirotehnikom je ozlijeđeno 15 djece, a MUP poziva građane da Novu godinu dočekaju bez pirotehnike. Plenković od novih srbijanskih vlasti očekuje dokumente o grobnicama nestalih iz Domovinskog rata. Prvi hrvatski brod-muzej Galeb otvoren je u Rijeci nakon 17 godina obnove i 20 milijuna eura ulaganja.",
+          "izvor": "N1, Index.hr, Poslovni dnevnik, Bug"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "SAD bombardirao vojne ciljeve u Havani",
+          "tekst": "Predsjednik Donald Trump objavio je da je američka vojska izvela precizni napad na Kubu kako bi uništila njezin \"ofenzivni program dronova i projektila\"; pogođeni su vojni objekt i mornaričko brodogradilište u havanskoj luci, a Tportal piše o 32 bombe. Kuba tvrdi da su se u pogođenom pogonu proizvodile peći i kućanski aparati; Reuters navodi da su predsjedniku Díaz-Canelu u travnju ondje prikazani popravci motora za vlakove i proizvodnja kućanskih aparata. CNN prenosi izvore prema kojima su kubanski dronovi primitivni, na razini onih koje rade hobisti. Díaz-Canel optužio je Washington da želi \"istrijebiti\" Kubu, a Trump je zaprijetio da je SAD spreman \"ići do kraja\" i rekao da želi pomoći Kubancima da sruše komunistički režim. Glavni tajnik UN-a António Guterres napad je osudio kao kršenje međunarodnog prava, Macron ga je osudio, a čelnici EU-a pozvali su na deeskalaciju; na zahtjev Rusije i Kine Vijeće sigurnosti danas održava izvanrednu sjednicu.",
+          "zasto": "Godina koja je počela američkim napadom na Venezuelu završava napadom na Kubu, a osude stižu i od europskih saveznika SAD-a.",
+          "izvor": "BBC, N1, Index.hr, Jutarnji list, Tportal"
+        },
+        {
+          "naslov": "Putin priznao: projektil nad Finskom bio je ruski",
+          "tekst": "Ruski predsjednik Vladimir Putin u razgovoru s finskim predsjednikom Alexanderom Stubbom priznao je da je ruski projektil prošlog tjedna narušio finski zračni prostor. Rekao je da je do incidenta došlo zbog tehničkog kvara i izrazio žaljenje, objavile su obje zemlje.",
+          "zasto": "Rijetko je da Kremlj otvoreno prizna incident na teritoriju članice NATO-a.",
+          "izvor": "N1, Jutarnji list, Index.hr"
+        },
+        {
+          "naslov": "Ukrajina: strah od novih ruskih napada uoči primirja",
+          "tekst": "Predsjednik Volodimir Zelenski upozorio je da se Rusija priprema za nove masovne napade na energetsku infrastrukturu uoči drugog od tri dogovorena blagdanska primirja te je naložio pregovaračima da o tome razgovaraju s Amerikancima; dodao je da obećani američki presretači nisu stigli. Ukrajinska vojska javila je da je pogodila tvornicu protuzračnih sustava u Krasnodarskom kraju i bazu dronova na okupiranom istoku Ukrajine. Slovački premijer Robert Fico nenajavljeno je u Moskvi razgovarao s Putinom, koji je poručio da je Rusija i dalje spremna na dijalog s Europom.",
+          "izvor": "N1, Jutarnji list, Tportal, Index.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "U Leverkusenu se nakon eksplozije urušila stambena zgrada; poginule su najmanje dvije osobe, a traga se za još deset ljudi. Prema državnom izbornom povjerenstvu Radomir Saičić osvojio je gotovo 85 posto glasova na predsjedničkim izborima u Srbiji, a Vučić mu osporava legitimitet; izašla je tek oko trećina birača. Iran poručuje da neće pregovarati sa SAD-om dok se ne ukinu sankcije i pomorska blokada. Japan je pogubio dvojicu osuđenika, među njima Satoshija Uematsua, koji je 2016. ubio 19 ljudi u domu za osobe s invaliditetom. Novi izraelski ministar vanjskih poslova Yair Lapid naložio je diplomatima da ne favoriziraju ni ljevicu ni desnicu. Vrhovni sud Tajlanda suspendirao je 25 senatora zbog optužbi za namještanje izbora 2024.",
+          "izvor": "Index.hr, N1, Jutarnji list, BBC"
+        }
+      ]
+    },
+    {
+      "naziv": "Zagreb i Sesvete",
+      "clanci": [
+        {
+          "naslov": "Zagreb: cisterna sletjela s Radničke ceste",
+          "tekst": "Cisterna koja prevozi gorivo u ponedjeljak je predvečer sletjela s kolnika Radničke ceste i zabila se u stup javne rasvjete. Vatrogasci su dojavu zaprimili nešto prije 18 sati.",
+          "izvor": "Jutarnji list, Index.hr"
+        },
+        {
+          "naslov": "Zagreb: Zelena akcija ide na sud zbog energane na otpad",
+          "tekst": "Zelena akcija ostaje pri stavu da Zagrebu ne treba energana na otpad, koju smatra spalionicom, i najavljuje sudski postupak. Podsjećaju da su planove spalionice zaustavili i u vrijeme gradonačelnika Bandića.",
+          "izvor": "Jutarnji list"
+        },
+        {
+          "naslov": "Zagreb: OŠ Vrbani dobiva 14 novih učionica",
+          "tekst": "Grad Zagreb pokrenuo je javnu nabavu za dogradnju i rekonstrukciju Osnovne škole Vrbani vrijednu 10,25 milijuna eura. Škola će dobiti 14 novih učionica i obnovljena igrališta, čime će se stvoriti uvjeti za jednosmjenski rad za 784 učenika.",
+          "izvor": "Tportal, Index.hr"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "Anthropic uklonio skriveni sustav provjere uređaja iz Claude Desktopa",
+          "tekst": "Anthropic je isključio mehanizam za prepoznavanje uređaja (device fingerprinting) u aplikaciji Claude Desktop za Windows i macOS nakon što je istraživač otkrio opsežan modul za prikupljanje podataka nazvan Umber Finch, javlja BleepingComputer. Na Hacker Newsu su objave kritične prema Anthropicu bile među najčitanijima dana, a pojavio se i alat kojim korisnici mogu provjeriti je li se provjera izvršila na njihovu računalu.",
+          "zasto": "O ovome je dan raspravljala cijela IT zajednica; slučaj pokazuje koliko korisnici pozorno prate što AI aplikacije rade na njihovim računalima.",
+          "izvor": "BleepingComputer, Hacker News"
+        },
+        {
+          "naslov": "Hrvatska: zastoji u bankama i napad na web dubrovačke zračne luke",
+          "tekst": "Više hrvatskih banaka imalo je višednevne prekide digitalnih usluga. Sumnja se na kibernetički napad, ali potvrde još nema; HNB tvrdi da je novac siguran, a HPB i Erste u ponedjeljak su vraćali sustave. Zračna luka Dubrovnik potvrdila je kibernetički napad na infrastrukturu vanjskog poslužitelja, zbog kojeg njezina službena web stranica nije dostupna.",
+          "zasto": "Ako aplikacija vaše banke ne radi, ne nasjedajte na poruke i pozive koji traže podatke \"radi popravka\": prevaranti često koriste takve zastoje.",
+          "izvor": "Bug, Index.hr"
+        },
+        {
+          "naslov": "Val napada: Springer Nature, Blackboard, Mistral, Japan",
+          "tekst": "Izdavač Springer Nature (Nature, BioMed Central) danima je izvan mreže nakon kibernetičkog napada otkrivenog na Badnjak. Blackboard je potvrdio da je sustav za online nastavu isključio zbog proboja koji je pogodio dio korisnika. Francuska AI tvrtka Mistral obavijestila je korisnike da su napadači početkom studenoga pristupili njihovim Vibe sandboxima i traži promjenu pristupnih podataka. Japanska Digitalna agencija objavila je neovlašteni pristup sustavima portala My Number, zbog kojeg su mogli biti izloženi podaci 300.000 ljudi.",
+          "izvor": "BleepingComputer, The Verge"
+        },
+        {
+          "naslov": "Kina predlaže zakon o umjetnoj inteligenciji",
+          "tekst": "Kina je uputila u proceduru prijedlog zakona o umjetnoj inteligenciji koji uređuje razvoj tehnologije, sigurnosne rizike i međunarodnu suradnju, uz želju da slična pravila prihvate i druge države. Sony je pak promijenio pravila privatnosti PlayStationa: osobne podatke korisnika koristit će i za razvoj i treniranje AI modela, a izmjene vrijede i u Hrvatskoj.",
+          "izvor": "Index.hr"
+        },
+        {
+          "naslov": "Svemir: Artemis III na rampi, Mars Odyssey se oprostio",
+          "tekst": "NASA je u ponedjeljak dovezla dio rakete SLS za misiju Artemis III na lansirnu rampu 39B u Kennedyjevu svemirskom centru radi probnog punjenja gorivom. Letjelica Mars Odyssey završila je misiju 7. prosinca jer je ostala bez goriva; znanstvenicima ostavlja 25 godina podataka o površini Marsa i posljednje crno-bijele snimke.",
+          "izvor": "Space.com, Bug"
+        },
+        {
+          "naslov": "AI savjet tjedna: kod dugih dokumenata prvo zatražite citate",
+          "tekst": "Kad AI modelu date dug dokument (ugovor, pravilnik, zapisnik), zamolite ga da prije odgovora doslovno izvuče rečenice koje se odnose na pitanje, pa tek onda odgovori samo na temelju njih. Primjer: \"Iz priloženog ugovora prvo doslovno navedi sve rečenice koje govore o otkaznom roku. Zatim na temelju tih citata odgovori koliki je otkazni rok. Ako takvih rečenica nema, reci da nema.\" Tu tehniku Anthropic preporučuje u svojim uputama za rad s dugim tekstovima jer smanjuje izmišljanje. Prednost je i što citate možete sami brzo provjeriti pretragom (Ctrl+F) u izvornom dokumentu. Radi u Claudeu, ChatGPT-u i Geminiju.",
+          "izvor": "Anthropic, upute za pisanje zahtjeva (dugi kontekst)"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Microsoft od kraja siječnja 2027. u Exchange Onlineu po zadanom isključuje osnovnu (basic) autentifikaciju za SMTP. Hakeri iskorištavaju kritičnu ranjivost u samostalno hostanim instalacijama HaloPSA, pa proizvođač savjetuje da ih se isključi s mreže. Na archive.org se pojavila kopija CD-a s izvornim kodom Windowsa 3.1 iz IBM-ova OS/2. Grammarly se nagodio s autorima čiji je stil oponašala njegova AI značajka; nagodba se procjenjuje na tri do 3,5 milijuna dolara. Samsung je predstavio svoj najveći senzor za kamere, ISOCELL HPU od 200 megapiksela. Japanski izdavač rječnika Sanseido za riječ godine izabrao je \"gyurareru\", koja opisuje strah da će vam AI preuzeti posao.",
+          "izvor": "BleepingComputer, Bug"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Zanimljivost: Med se gotovo ne kvari. U njemu je vrlo malo vode, obično manje od petine, a toliko šećera da on mikrobima izvlači vodu iz stanica, pa bakterije i plijesni u njemu ne mogu rasti. Med je i kiseo, a enzim koji mu dodaju pčele u razrijeđenom medu stvara male količine vodikova peroksida, koji dodatno sprečava razvoj mikroba. Zato dobro zatvoren med može stajati godinama. Ako se zgusne i kristalizira, nije se pokvario: dovoljno ga je lagano zagrijati u vodenoj kupelji."
+  }
+}

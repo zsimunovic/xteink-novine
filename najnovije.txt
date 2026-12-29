@@ -1,69 +1,78 @@
-D|2026-12-28
+D|2026-12-29
 N|Jutarnji pregled
-R|Vijesti od 27. prosinca 2026.
-V|Zagreb danas: oblačno, 3–8 °C, bez oborina. Idućih dana: uto 3/10 °C, oblačno; sri 1/12 °C, oblačno i vjetrovitije; čet (Stara godina) osjetno toplije, 8/15 °C, slaba kiša i vjetrovito.
-G|2026-12-28T05:11:44Z
-U|Radomir Saičić, kandidat studentskog pokreta, novi je predsjednik Srbije: prema preliminarnim podacima CRTA-e osvojio je 83,7 posto glasova već u prvom krugu.
-U|Nakon višednevnih problema HPB-a poteškoće s digitalnim uslugama imala je i Erste banka; sumnja se na kibernetičke napade, a HNB poručuje da su novac i imovina građana sigurni.
-U|Ukrajina je prvi put pogodila cilj u Rusiji isključivo domaćim balističkim i krstarećim projektilima, a Rusija je ponovno napala ukrajinske gradove.
-U|Trump tvrdi da SAD ima "priliku osloboditi Kubu"; dio demokrata i republikanaca protivi se mogućoj vojnoj akciji.
-U|Vlada danas odlučuje o cijenama goriva od utorka; najavljuje se poskupljenje nakon gotovo dva mjeseca pojeftinjenja.
+R|Vijesti od 28. prosinca 2026.
+V|Zagreb danas: magla, 0–8 °C, bez oborina. Idućih dana: sri 1/12 °C, magla; čet (Stara godina) osjetno toplije, 7/15 °C, kiša i jako jugo s udarima do 48 km/h, za doček DHMZ najavljuje kišu i vjetar; pet 5/9 °C, pljuskovi.
+G|2026-12-29T05:12:24Z
+U|SAD je zračnim napadom pogodio vojno postrojenje i brodogradilište u Havani; Trump ne isključuje nove napade, glavni tajnik UN-a napad je osudio, a Vijeće sigurnosti danas održava izvanrednu sjednicu.
+U|Od danas poskupljuju sve vrste goriva, odlučila je Vlada na telefonskoj sjednici.
+U|Od danas ne rade online usluge HZZ-a: prijave u evidenciju nezaposlenih i zahtjevi za naknadu neko se vrijeme podnose osobno.
+U|USKOK je zbog nezakonitog odlaganja otpada podigao optužnicu protiv 19 osoba i šest tvrtki, među njima i zlatara Paška Dodića.
+U|Putin je finskom predsjedniku Stubbu priznao da je projektil koji je prošlog tjedna ušao u finski zračni prostor bio ruski te da je riječ o kvaru.
 S|Hrvatska
-T|Nakon HPB-a problemi i u Erste banci
-X|Nakon višednevnih problema s digitalnim uslugama Hrvatske poštanske banke, u nedjelju su poteškoće s bankarskim uslugama imali i korisnici Erste banke, koja je javila da ih otklanja. Mediji pišu da su hrvatske banke pogođene mogućim kibernetičkim napadima. HNB poručuje da novac i imovina građana nisu ugroženi. HPB najavljuje normalizaciju digitalnih usluga danas, u ponedjeljak.
-Z|Ako ste klijent HPB-a ili Erste banke, računajte da aplikacije možda još neće raditi normalno; kartice i bankomati HPB-a radili su i tijekom zastoja.
+T|Optužnica za otpad u Lici: 19 osoba i šest tvrtki
+X|USKOK je nakon istrage pred Županijskim sudom u Rijeci podigao optužnicu protiv 19 hrvatskih državljana i šest pravnih osoba zbog nezakonitog odlaganja otpada. Među optuženima su Šincek i zlatar Paško Dodić. Tvrtka CE-ZA-R nije među optuženima: USKOK navodi da joj je zbog svrsishodnosti postupka dao mogućnost da sanira odlagalište u Benkovcu i tako izbjegne osudu. Most traži da istraga obuhvati cijeli lanac odgovornosti, uključujući institucije koje su odlaganje dopuštale, i da Ličani saznaju što je u njihovoj vodi bez čekanja kraja suđenja.
+Z|Afera s otpadom u Lici prema Crobarometru je bila među događajima koji su najviše obilježili godinu; optužnica je prvi veliki sudski korak.
+I|N1, Index.hr
+T|Spor oko zastare za zlostavljače djece
+X|Možemo! je iz saborske procedure povukao prijedlog izmjena Kaznenog zakona kojim je tražio ukidanje zastare za seksualno zlostavljanje djece, što je izazvalo oštre reakcije. Glavni tajnik HDZ-a Krunoslav Katičić poručio je da zaštita djece nije sredstvo za PR kampanje, a Marija Selak Raspudić optužila je Ivanu Kekin da obmanjuje javnost jer prikuplja potpise za prijedlog koji je stranka povukla. Sandra Benčić odgovara da prijedlog nije povučen nego ažuriran kako bi se dodatno pojačala zaštita djece žrtava. Premijer Plenković u Petrinji je oštro napao Kekin.
+I|N1, Jutarnji list, Index.hr
+T|Država nema dovoljno elektroničkih narukvica
+X|Ministarstvo pravosuđa nema dovoljno narukvica za elektronički nadzor, pa osobe kojima je sud odredio kućni pritvor ostaju u zatvoru. To pogađa i četvero okrivljenih za smrt pacijenta u Jankomiru (slučaj Periš), koji su trebali izaći iz Remetinca; obrana traži da do nabave budu kod kuće bez nadzora. Sindikat pita tko će odgovarati za takvu situaciju.
+Z|Sudske odluke ne mogu se provesti zbog nedostatka opreme, što otvara pitanje zakonitosti zadržavanja u zatvoru.
 I|Index.hr, N1
-T|HZZO vraća novac za privatne pretrage
-X|Nakon intervencije pučke pravobraniteljice Tene Šimonović Einwalter HZZO je pacijentima vraćao novac za pretrage koje su zbog dugog čekanja obavili privatno. Pravobraniteljica ponovno upozorava na nepouzdanost podataka na e-Listama čekanja i duga čekanja koja pacijente tjeraju u privatne ustanove. Zdravstvo je godinama među područjima s najviše pritužbi građana; lani ih je zaprimljeno 525.
-Z|Pacijent koji predugo čeka pretragu u javnom sustavu može imati pravo na povrat novca za privatnu pretragu.
-I|N1, Poslovni dnevnik
-T|Počinje razdoblje dopuštene pirotehnike
-X|Počelo je razdoblje u kojem je uporaba dijela pirotehnike dopuštena. HZJZ uoči Nove godine upozorava roditelje da djeci ne daju ni prskalice. Na širem području Slatine dijete je u petak teško ozlijeđeno kad mu se u ruci aktiviralo pirotehničko sredstvo koje su prethodno pronašle i ponovno zapalile maloljetnice. Zagrebačko sklonište za nezbrinute životinje i udruga Prijatelji životinja upozoravaju na stres koji buka izaziva kod kućnih ljubimaca.
-I|Index.hr, N1
+T|Šest godina od potresa u Petrinji
+X|Premijer Andrej Plenković obišao je Petrinju na šestu obljetnicu razornog potresa. Rekao je da je za obnovu Zagreba i Banije osigurano više od 5,3 milijarde eura, od čega je u Sisačko-moslavačku županiju uloženo 2,2 milijarde. Premijer je rekao da će za deset sekundi potresa trebati deset godina sanacije.
+I|Index.hr, Jutarnji list
 T|Ukratko
-X|Od 1. siječnja na snagu stupa novi zakon koji mijenja i uvjete za obavljanje ugostiteljske djelatnosti. Iznajmljivačima koji turistima nude apartmane i vikendice bez registarskog broja mogli bi doći inspektori, komunalni redari pa i carinici. U Hrvatskoj čak 195 naselja nema nijednog stanovnika. Raste najniža dnevnica za sezonske radnike u poljoprivredi u 2027.; takve poslove mogu obavljati i umirovljenici bez obustave mirovine te nezaposleni bez brisanja iz evidencije. Eurozastupnik Tonino Picula, izvjestitelj Europskog parlamenta za Srbiju, čestitao je Saičiću, istaknuvši prava nacionalnih manjina i odnose sa susjedima.
-I|Poslovni dnevnik, Tportal, N1
+X|Od danas poskupljuju sve vrste goriva, a ministar Bačić najavio je stambene kredite na 35 godina s kamatom od oko dva posto i povratom 55 posto plaćenog PDV-a za kupnju stana u novogradnji ili gradnju kuće. Online usluge HZZ-a od danas su nedostupne, pa se prijave i zahtjevi za naknadu neko vrijeme predaju osobno. Od 1. siječnja eRačune moraju izdavati i primati sve tvrtke i obrti te sve zdravstvene ustanove. Od 1. siječnja ugostitelj s digitalnim cjenikom mora gostu na zahtjev pokazati papirnati, uz kaznu do 5.300 eura. Uoči Nove godine pirotehnikom je ozlijeđeno 15 djece, a MUP poziva građane da Novu godinu dočekaju bez pirotehnike. Plenković od novih srbijanskih vlasti očekuje dokumente o grobnicama nestalih iz Domovinskog rata. Prvi hrvatski brod-muzej Galeb otvoren je u Rijeci nakon 17 godina obnove i 20 milijuna eura ulaganja.
+I|N1, Index.hr, Poslovni dnevnik, Bug
 S|Svijet
-T|Saičić novi predsjednik Srbije
-X|Sveučilišni profesor kemije i akademik Radomir Saičić (65), kandidat Studentske liste, pobijedio je na prijevremenim predsjedničkim izborima u Srbiji već u prvom krugu. Prema preliminarnim podacima organizacije CRTA osvojio je 83,7 posto glasova, odnosno oko 1,8 milijuna; Ivici Dačiću procjenjuje se oko 200.000, a Bogoljubu Kariću oko 90.000 glasova. Tportal piše da takav rezultat nije zabilježen od uvođenja višestranačja 1990. EU i SAD čestitali su mu, a Saičić je susjedima poručio da će u Srbiji naći sugovornika spremnog razgovarati i o najtežim pitanjima. Bivši predsjednik Aleksandar Vučić napao je novu vlast i RTS te najavio skup za 40 dana, a Jovo Bakić, predsjednik kluba Studentske liste u parlamentu, izjavio je da očekuje Vučićevo uhićenje.
-Z|Nakon pobjede na parlamentarnim izborima studentski pokret sada ima i predsjednika države, što zaokružuje kraj Vučićeve ere i može promijeniti odnose Srbije s Hrvatskom i EU-om.
-I|BBC, Index.hr, N1, Tportal, Poslovni dnevnik
-T|Ukrajina: prvi napad samo domaćim projektilima
-X|Predsjednik Zelenski objavio je da je Ukrajina prvi put napala cilj u Rusiji koristeći isključivo krstareće i balističke projektile domaće proizvodnje. Meta je bila tvornica Elektrodetal u Karačevu u Brjanskoj oblasti, koja proizvodi komponente za rakete Iskander i Kinžal; Zelenski kaže da je cilj da domaće balističke rakete uđu u operativnu uporabu do kraja godine ostvaren. U ruskim napadima na nekoliko ukrajinskih gradova pogođene su zgrade i tramvaj, a među poginulima je i trudnica. Moldavija je uputila prosvjed zbog ponovljenih upada ruskih dronova u svoj zračni prostor, a slovački premijer Robert Fico otputovao je u Moskvu na sastanak s Putinom.
-I|BBC, N1, Jutarnji list, Index.hr
-T|Izrael ubio načelnika stožera Hezbolaha
-X|Izraelska vojska ubila je u napadu južno od Bejruta Bilala Abu Issu, načelnika stožera Hezbolaha, što je najznačajniji izraelski napad na tu skupinu otkako je Gadi Eisenkot ovaj mjesec postao premijer. Izrael je potom izveo niz zračnih napada u dolini Bekaa, a Iran je napad nazvao terorističkim činom. Na sprovodu u nedjelju okupile su se mase Hezbolahovih pristaša. Letovi iz Bejruta trebali bi se nastaviti nakon što su ih prekinuli ulični prosvjedi. U Tel Avivu je policija šok-bombama i vodenim topovima rastjerala Netanyahuove pristaše, a Netanyahu poručuje da će se prosvjedi nastaviti dok Eisenkotova vlada ne padne.
-I|BBC, N1, Jutarnji list
-T|Kuba: raste pritisak SAD-a
-X|Predsjednik Trump ustvrdio je da Kuba posjeduje i proizvodi dronove i projektile te da SAD ima "priliku osloboditi Kubu". Američka vojska u jednom je danu na Floridu premjestila najmanje 22 zrakoplova, a Dominikanska Republika zaplijenila je 265.000 litara dizela namijenjenog Kubi, koja je pod američkom blokadom opskrbe. Američki veleposlanik pri UN-u Mike Waltz nazvao je kubanski režim "klimavim". Demokratski zastupnici i dio republikanaca izrazili su zabrinutost zbog moguće vojne akcije; Alexandria Ocasio-Cortez upozorava da bi napad bio nezakonit.
-Z|Američka vojna akcija protiv Kube bila bi najveća kriza na Karibima u posljednjih nekoliko desetljeća.
-I|Index.hr, Jutarnji list, N1, BBC
+T|SAD bombardirao vojne ciljeve u Havani
+X|Predsjednik Donald Trump objavio je da je američka vojska izvela precizni napad na Kubu kako bi uništila njezin "ofenzivni program dronova i projektila"; pogođeni su vojni objekt i mornaričko brodogradilište u havanskoj luci, a Tportal piše o 32 bombe. Kuba tvrdi da su se u pogođenom pogonu proizvodile peći i kućanski aparati; Reuters navodi da su predsjedniku Díaz-Canelu u travnju ondje prikazani popravci motora za vlakove i proizvodnja kućanskih aparata. CNN prenosi izvore prema kojima su kubanski dronovi primitivni, na razini onih koje rade hobisti. Díaz-Canel optužio je Washington da želi "istrijebiti" Kubu, a Trump je zaprijetio da je SAD spreman "ići do kraja" i rekao da želi pomoći Kubancima da sruše komunistički režim. Glavni tajnik UN-a António Guterres napad je osudio kao kršenje međunarodnog prava, Macron ga je osudio, a čelnici EU-a pozvali su na deeskalaciju; na zahtjev Rusije i Kine Vijeće sigurnosti danas održava izvanrednu sjednicu.
+Z|Godina koja je počela američkim napadom na Venezuelu završava napadom na Kubu, a osude stižu i od europskih saveznika SAD-a.
+I|BBC, N1, Index.hr, Jutarnji list, Tportal
+T|Putin priznao: projektil nad Finskom bio je ruski
+X|Ruski predsjednik Vladimir Putin u razgovoru s finskim predsjednikom Alexanderom Stubbom priznao je da je ruski projektil prošlog tjedna narušio finski zračni prostor. Rekao je da je do incidenta došlo zbog tehničkog kvara i izrazio žaljenje, objavile su obje zemlje.
+Z|Rijetko je da Kremlj otvoreno prizna incident na teritoriju članice NATO-a.
+I|N1, Jutarnji list, Index.hr
+T|Ukrajina: strah od novih ruskih napada uoči primirja
+X|Predsjednik Volodimir Zelenski upozorio je da se Rusija priprema za nove masovne napade na energetsku infrastrukturu uoči drugog od tri dogovorena blagdanska primirja te je naložio pregovaračima da o tome razgovaraju s Amerikancima; dodao je da obećani američki presretači nisu stigli. Ukrajinska vojska javila je da je pogodila tvornicu protuzračnih sustava u Krasnodarskom kraju i bazu dronova na okupiranom istoku Ukrajine. Slovački premijer Robert Fico nenajavljeno je u Moskvi razgovarao s Putinom, koji je poručio da je Rusija i dalje spremna na dijalog s Europom.
+I|N1, Jutarnji list, Tportal, Index.hr
 T|Ukratko
-X|Prema Reutersu, potpredsjednik JD Vance ovog je mjeseca Iranu predložio izravne pregovore i poslao broj za kontakt preko WhatsAppa; Teheran još nije odgovorio. U stampedu pred koncert repera Tiakole u kamerunskom Yaoundéu poginula je 21 osoba, a organizatori su privedeni. U toplinskom valu u Boliviji, povezanom s El Niñom, umrlo je 13 ljudi, a rekordni snijeg i kiša na Himalaji u 48 sati odnijeli su najmanje 12 života. U Rijadu su dvije žene poginule od krhotina presretnutog projektila jemenskih Huta. BMW opoziva dva milijuna vozila zbog rizika od požara. Pariška robna kuća BHV zatvorena je nakon 170 godina.
-I|BBC, Index.hr, Jutarnji list
+X|U Leverkusenu se nakon eksplozije urušila stambena zgrada; poginule su najmanje dvije osobe, a traga se za još deset ljudi. Prema državnom izbornom povjerenstvu Radomir Saičić osvojio je gotovo 85 posto glasova na predsjedničkim izborima u Srbiji, a Vučić mu osporava legitimitet; izašla je tek oko trećina birača. Iran poručuje da neće pregovarati sa SAD-om dok se ne ukinu sankcije i pomorska blokada. Japan je pogubio dvojicu osuđenika, među njima Satoshija Uematsua, koji je 2016. ubio 19 ljudi u domu za osobe s invaliditetom. Novi izraelski ministar vanjskih poslova Yair Lapid naložio je diplomatima da ne favoriziraju ni ljevicu ni desnicu. Vrhovni sud Tajlanda suspendirao je 25 senatora zbog optužbi za namještanje izbora 2024.
+I|Index.hr, N1, Jutarnji list, BBC
 S|Zagreb i Sesvete
-T|Zagreb: pijan vozio A3 u suprotnom smjeru
-X|Zagrebačka policija uhitila je 38-godišnjaka koji je pod utjecajem alkohola vozio autocestom A3 u zabranjenom smjeru i izazvao niz sudara, nakon čega je završio u bolnici i pritvoru. HAK upozorava da su kolnici mjestimice mokri i skliski, uz mogućnost poledice i magle.
-I|N1
-T|Zagreb: potraga nakon nesreće u Grančarima
-X|U Grančarima kod Brezovice automobil je u nedjelju prije podne sletio s ceste; dvije osobe su ozlijeđene, a hitne službe uz pomoć drona tragale su za još dvije mlađe osobe koje su bile u automobilu. Mještani kažu da sudari na tom mjestu nisu rijetkost. Za Elektru Zagreb HEP za danas nema najavljenih planiranih prekida struje.
-I|Jutarnji list, N1, HEP ODS
+T|Zagreb: cisterna sletjela s Radničke ceste
+X|Cisterna koja prevozi gorivo u ponedjeljak je predvečer sletjela s kolnika Radničke ceste i zabila se u stup javne rasvjete. Vatrogasci su dojavu zaprimili nešto prije 18 sati.
+I|Jutarnji list, Index.hr
+T|Zagreb: Zelena akcija ide na sud zbog energane na otpad
+X|Zelena akcija ostaje pri stavu da Zagrebu ne treba energana na otpad, koju smatra spalionicom, i najavljuje sudski postupak. Podsjećaju da su planove spalionice zaustavili i u vrijeme gradonačelnika Bandića.
+I|Jutarnji list
+T|Zagreb: OŠ Vrbani dobiva 14 novih učionica
+X|Grad Zagreb pokrenuo je javnu nabavu za dogradnju i rekonstrukciju Osnovne škole Vrbani vrijednu 10,25 milijuna eura. Škola će dobiti 14 novih učionica i obnovljena igrališta, čime će se stvoriti uvjeti za jednosmjenski rad za 784 učenika.
+I|Tportal, Index.hr
 S|Tehnologija i AI
-T|Trump pušta zakon o AI čipovima bez potpisa
-X|Predsjednik Trump poručio je da neće potpisati zakon kojim se postrožuju ograničenja izvoza naprednih čipova za umjetnu inteligenciju u Kinu jer bi, kako tvrdi, ozbiljno naštetio odnosima s Kinom, ali da će ga pustiti da stupi na snagu bez svog potpisa. Kongres je zakon izglasao jednoglasno. Singapur je u međuvremenu postao prva država koja je podigla optužnicu protiv tvrtke Megaspeed u skandalu oko navodnog krijumčarenja Nvidijinih čipova.
-Z|Kontrola izvoza AI čipova jedno je od glavnih oružja u tehnološkom nadmetanju SAD-a i Kine.
-I|BBC, Jutarnji list, Tportal
-T|Curenja podataka: Vodafone, Rogers, Coinbase
-X|Vodafone je potvrdio curenje podataka manje od 25.000 korisnika u Ujedinjenom Kraljevstvu, pri čemu su mogli biti izloženi osobni podaci, podaci o bankovnim računima i dijelovi brojeva kartica. Kanadski telekom Rogers upozorava korisnike interneta i televizije da su napadači pristupili internom sustavu s podacima o klijentima. Bug piše da je napadač na Coinbaseu iskoristio grešku u obradi uplata i odnio novac same burze; Coinbase govori o malom iznosu, a analitičari o 80 do 85,6 milijuna dolara.
-I|BleepingComputer, Bug
-T|WhatsApp uvodi zaštitu od kvantnih računala
-X|WhatsApp je počeo štititi poruke od napada budućih kvantnih računala. Korisnicima najnovijih inačica aplikacije zaštita se uključuje automatski, bez mijenjanja postavki.
-Z|Šifrirane poruke koje netko presretne danas mogle bi se jednog dana dešifrirati kvantnim računalom; nova zaštita to sprječava.
-I|Bug
-T|Svemir: popravak na ISS-u i dronovi za Mjesec
-X|Astronauti Anil Menon i Joshua Kutryk u nedjelju su u šestosatnoj svemirskoj šetnji uklonili i zamijenili neispravni modul crpke za hlađenje Međunarodne svemirske postaje. NASA-in laboratorij JPL razvija misiju MoonFall i do kraja 2028. planira poslati tri autonomna drona na raketni pogon na južni pol Mjeseca. NASA nudi i besplatno "posvajanje" piksela sa snimke maglice Kobilica od gotovo 1,3 milijarde piksela, jedne od prvih snimki teleskopa Nancy Grace Roman.
-I|BBC, Space.com, Bug
+T|Anthropic uklonio skriveni sustav provjere uređaja iz Claude Desktopa
+X|Anthropic je isključio mehanizam za prepoznavanje uređaja (device fingerprinting) u aplikaciji Claude Desktop za Windows i macOS nakon što je istraživač otkrio opsežan modul za prikupljanje podataka nazvan Umber Finch, javlja BleepingComputer. Na Hacker Newsu su objave kritične prema Anthropicu bile među najčitanijima dana, a pojavio se i alat kojim korisnici mogu provjeriti je li se provjera izvršila na njihovu računalu.
+Z|O ovome je dan raspravljala cijela IT zajednica; slučaj pokazuje koliko korisnici pozorno prate što AI aplikacije rade na njihovim računalima.
+I|BleepingComputer, Hacker News
+T|Hrvatska: zastoji u bankama i napad na web dubrovačke zračne luke
+X|Više hrvatskih banaka imalo je višednevne prekide digitalnih usluga. Sumnja se na kibernetički napad, ali potvrde još nema; HNB tvrdi da je novac siguran, a HPB i Erste u ponedjeljak su vraćali sustave. Zračna luka Dubrovnik potvrdila je kibernetički napad na infrastrukturu vanjskog poslužitelja, zbog kojeg njezina službena web stranica nije dostupna.
+Z|Ako aplikacija vaše banke ne radi, ne nasjedajte na poruke i pozive koji traže podatke "radi popravka": prevaranti često koriste takve zastoje.
+I|Bug, Index.hr
+T|Val napada: Springer Nature, Blackboard, Mistral, Japan
+X|Izdavač Springer Nature (Nature, BioMed Central) danima je izvan mreže nakon kibernetičkog napada otkrivenog na Badnjak. Blackboard je potvrdio da je sustav za online nastavu isključio zbog proboja koji je pogodio dio korisnika. Francuska AI tvrtka Mistral obavijestila je korisnike da su napadači početkom studenoga pristupili njihovim Vibe sandboxima i traži promjenu pristupnih podataka. Japanska Digitalna agencija objavila je neovlašteni pristup sustavima portala My Number, zbog kojeg su mogli biti izloženi podaci 300.000 ljudi.
+I|BleepingComputer, The Verge
+T|Kina predlaže zakon o umjetnoj inteligenciji
+X|Kina je uputila u proceduru prijedlog zakona o umjetnoj inteligenciji koji uređuje razvoj tehnologije, sigurnosne rizike i međunarodnu suradnju, uz želju da slična pravila prihvate i druge države. Sony je pak promijenio pravila privatnosti PlayStationa: osobne podatke korisnika koristit će i za razvoj i treniranje AI modela, a izmjene vrijede i u Hrvatskoj.
+I|Index.hr
+T|Svemir: Artemis III na rampi, Mars Odyssey se oprostio
+X|NASA je u ponedjeljak dovezla dio rakete SLS za misiju Artemis III na lansirnu rampu 39B u Kennedyjevu svemirskom centru radi probnog punjenja gorivom. Letjelica Mars Odyssey završila je misiju 7. prosinca jer je ostala bez goriva; znanstvenicima ostavlja 25 godina podataka o površini Marsa i posljednje crno-bijele snimke.
+I|Space.com, Bug
+T|AI savjet tjedna: kod dugih dokumenata prvo zatražite citate
+X|Kad AI modelu date dug dokument (ugovor, pravilnik, zapisnik), zamolite ga da prije odgovora doslovno izvuče rečenice koje se odnose na pitanje, pa tek onda odgovori samo na temelju njih. Primjer: "Iz priloženog ugovora prvo doslovno navedi sve rečenice koje govore o otkaznom roku. Zatim na temelju tih citata odgovori koliki je otkazni rok. Ako takvih rečenica nema, reci da nema." Tu tehniku Anthropic preporučuje u svojim uputama za rad s dugim tekstovima jer smanjuje izmišljanje. Prednost je i što citate možete sami brzo provjeriti pretragom (Ctrl+F) u izvornom dokumentu. Radi u Claudeu, ChatGPT-u i Geminiju.
+I|Anthropic, upute za pisanje zahtjeva (dugi kontekst)
 T|Ukratko
-X|Nobelovac Geoffrey Hinton upozorava da čovječanstvo čeka "vrlo mračna budućnost" ako se ne reguliraju rizici umjetne inteligencije, poput kibernetičkih napada i masovne nezaposlenosti. Alphabet je u Europi imao 100 milijardi dolara prodaje, a platio 362 milijuna dolara poreza; Google tvrdi da porez na dobit plaća u svakoj državi u kojoj posluje. Studio se odrekao filma o OpenAI-ju nakon što je Amazon s OpenAI-jem sklopio partnerstvo vrijedno desetke milijardi dolara. Apple, prema Bugu, ne očekuje dobru prodaju iPhonea Air 2. Na Hacker Newsu, gdje se okuplja IT zajednica, ovih su dana među najraspravljanijim temama strah od gubitka posla zbog AI-ja i novi kriptografski napadi na SHA-512.
-I|Index.hr, Bug, Hacker News
-K|Pojam dana – apsolutna većina: većina od više od polovice svih glasova, za razliku od relativne većine, kad pobjeđuje onaj tko ima najviše glasova, makar i manje od pola. U mnogim predsjedničkim sustavima, pa i u Hrvatskoj, kandidat pobjeđuje u prvom krugu samo ako dobije apsolutnu većinu glasova birača koji su glasovali. Ako to nikome ne uspije, dva najbolje plasirana kandidata idu u drugi krug. Saičić je s više od 80 posto glasova tu granicu prešao uvjerljivo, pa drugog kruga u Srbiji neće biti.
+X|Microsoft od kraja siječnja 2027. u Exchange Onlineu po zadanom isključuje osnovnu (basic) autentifikaciju za SMTP. Hakeri iskorištavaju kritičnu ranjivost u samostalno hostanim instalacijama HaloPSA, pa proizvođač savjetuje da ih se isključi s mreže. Na archive.org se pojavila kopija CD-a s izvornim kodom Windowsa 3.1 iz IBM-ova OS/2. Grammarly se nagodio s autorima čiji je stil oponašala njegova AI značajka; nagodba se procjenjuje na tri do 3,5 milijuna dolara. Samsung je predstavio svoj najveći senzor za kamere, ISOCELL HPU od 200 megapiksela. Japanski izdavač rječnika Sanseido za riječ godine izabrao je "gyurareru", koja opisuje strah da će vam AI preuzeti posao.
+I|BleepingComputer, Bug
+K|Zanimljivost: Med se gotovo ne kvari. U njemu je vrlo malo vode, obično manje od petine, a toliko šećera da on mikrobima izvlači vodu iz stanica, pa bakterije i plijesni u njemu ne mogu rasti. Med je i kiseo, a enzim koji mu dodaju pčele u razrijeđenom medu stvara male količine vodikova peroksida, koji dodatno sprečava razvoj mikroba. Zato dobro zatvoren med može stajati godinama. Ako se zgusne i kristalizira, nije se pokvario: dovoljno ga je lagano zagrijati u vodenoj kupelji.
