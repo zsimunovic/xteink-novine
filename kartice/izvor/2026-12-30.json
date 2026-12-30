@@ -1,0 +1,15 @@
+{
+ "datum": "2026-12-30",
+ "kartice": [
+  {"kat": "jezik", "tema": "hrana i piće", "prednja": "el queso [el keso]", "odgovor": "sir", "primjer": "Me gusta el queso. – Volim sir."},
+  {"kat": "jezik", "tema": "hrana i piće", "prednja": "la carne", "odgovor": "meso", "primjer": "No como carne. – Ne jedem meso."},
+  {"kat": "jezik", "tema": "hrana i piće", "prednja": "la fruta", "odgovor": "voće", "primjer": "Como fruta todos los días. – Jedem voće svaki dan."},
+  {"kat": "jezik", "tema": "dani, mjeseci, godišnja doba", "prednja": "Kako se na španjolskom kaže \"nedjelja\"?", "odgovor": "el domingo", "primjer": "El domingo no trabajo. – U nedjelju ne radim."},
+  {"kat": "ai", "prednja": "Što je API ključ?", "odgovor": "Tajni niz znakova kojim program dokazuje da smije koristiti neku uslugu (API); tko ga ukrade, može se predstavljati kao vlasnik, pa ga nakon curenja treba odmah zamijeniti."},
+  {"kat": "ai", "prednja": "Što je eskalacija ovlasti (privilege escalation)?", "odgovor": "Napad u kojem korisnik ili program s ograničenim pravima iskoristi propust i dobije veće ovlasti, npr. administratorske (root)."},
+  {"kat": "znanje", "prednja": "Kada je otvorena Koncertna dvorana Vatroslava Lisinskog u Zagrebu?", "odgovor": "29. prosinca 1973.; na otvorenju je bilo oko 30.000 ljudi."},
+  {"kat": "znanje", "prednja": "Koji je glavni grad Mongolije?", "odgovor": "Ulan Bator; u njemu živi gotovo polovica stanovnika zemlje."},
+  {"kat": "vijesti", "prednja": "Što je Google objavio da mu je ukradeno za Božić 2026.?", "odgovor": "Kôd dviju verzija modela Gemini 4 (Hydrogen i Carbon), kopiran 24. i 25. prosinca iz testnog okruženja u oblaku; korisnički podaci prema Googleu nisu ugroženi."},
+  {"kat": "vijesti", "prednja": "Koja se porezna promjena za umirovljenike uvodi od 1. siječnja 2027.?", "odgovor": "Ukida se porez na dohodak za mirovine veće od 600 eura, što se odnosi na oko 541.000 mirovina."}
+ ]
+}

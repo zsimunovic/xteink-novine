@@ -1,0 +1,125 @@
+{
+  "datum": "2026-12-30",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 29. prosinca 2026.",
+  "vrijeme": "Zagreb danas: oko 0 do 10 °C, bez oborina, slab jugozapadni vjetar. Idućih dana: čet (Stara godina) osjetno toplije, 7/13 °C, malo kiše; pet 5/9 °C, bez oborina; sub 2/11 °C, obilnija kiša (DHMZ predviđa oko 20 mm).",
+  "ukratko": [
+    "Na izvanrednoj sjednici Vijeća sigurnosti UN-a američki napad na Kubu podržale su samo Argentina i Kolumbija, a Kuba je prekinula diplomatske odnose sa SAD-om.",
+    "Google je potvrdio da su napadači tijekom Božića iz testnog okruženja ukrali kôd dviju verzija modela Gemini 4.",
+    "Nastavlja se val kibernetičkih napada u Hrvatskoj: netko je neovlašteno pristupio OIB-ima i e-mail adresama klijenata PBZ-a te osobnim podacima kupaca Konzum.hr-a.",
+    "Od 1. siječnja ukida se porez na dohodak za oko 541.000 mirovina većih od 600 eura, a od Nove godine poskupljuje i plin.",
+    "Rusija i Ukrajina danas i sutra u Bjelorusiji razmjenjuju 1400 ratnih zarobljenika, po 700 sa svake strane."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "Afera s otpadom: Šincek nudi 20 milijuna, Pripuzova tvrtka sanira Benkovac",
+          "tekst": "Dan nakon USKOK-ove optužnice protiv 19 osoba i šest tvrtki prvooptuženi Josip Šincek rekao je za N1 da se smatra odgovornim i da će ponuditi 20 milijuna eura za sanaciju onečišćenih lokacija, ali odbacuje nagodbu s USKOK-om. Tvrtka CE-ZA-R iz C.I.O.S. Grupe Petra Pripuza, koja je s USKOK-om dogovorila uvjetnu odgodu kaznenog progona, mora ukloniti tisuće tona otpada iz kamenoloma Kukalj kod Benkovca i uplatiti 300.000 eura u humanitarne svrhe; u priopćenju tvrdi da ju je poslovni partner prevario. SDP-ov Mihael Zmajlović kaže da takav dogovor budi sumnju u pravosuđe, a kritizirao ga je i Nikola Grmoja.",
+          "zasto": "Dogovor s jednom od tvrtki postao je glavno političko pitanje afere: oporba pita zašto se netko može izvući iz optužnice sanacijom.",
+          "izvor": "N1, Index.hr, Jutarnji list"
+        },
+        {
+          "naslov": "Od 1. siječnja bez poreza na većinu mirovina iznad 600 eura",
+          "tekst": "Od 1. siječnja ukida se porez na dohodak koji se odnosi na otprilike 541.000 mirovina većih od 600 eura. HERA je odredila nove tarifne stavke za distribuciju plina i javnu uslugu opskrbe, pa plin od Nove godine poskupljuje zbog rasta troškova distribucije od 10,5 posto; HERA napominje da objavljene cijene ne uključuju vladine subvencije.",
+          "zasto": "Obje promjene izravno se osjete u kućnom proračunu već u siječnju.",
+          "izvor": "N1, Index.hr, Poslovni dnevnik"
+        },
+        {
+          "naslov": "Zdravstvo: gripa i covid, nova metoda za tumore jetre",
+          "tekst": "Gripa i covid ubrzano se šire Hrvatskom, a KBC Osijek zbog toga je zabranio posjete. U KBC-u Zagreb uvedena je transarterijska radioembolizacija (TARE), metoda kojom se tumor jetre kroz krvne žile ciljano zrači iznutra sitnim radioaktivnim česticama; prvi pacijent otišao je kući već sutradan. HZZO je tijekom 2026. na Osnovnu listu uvrstio 15 novih lijekova, 22 nove kliničke paralele i osam lijekova na Dopunsku listu. Ministarstvo zdravstva podsjetilo je privatne pružatelje zdravstvenih usluga da se od 1. siječnja moraju uključiti u Centralni zdravstveni informacijski sustav.",
+          "izvor": "Index.hr, N1"
+        },
+        {
+          "naslov": "Prepucavanje oko zastare i zlostavljača djece",
+          "tekst": "Možemo! je u ponedjeljak iz saborske procedure povukao prijedlog o ukidanju zastare za spolno zlostavljanje djece i isti dan uputio novi, prošireni prijedlog, a HDZ je na Facebooku objavio dopis o povlačenju i nastavio napade na Sandru Benčić. Predsjednik SDP-a Siniša Hajdaš Dončić uzvratio je da je premijer Plenković 2024. u isti zakon ubacio takozvani Lex AP. Zastupnik Dario Zurovec (Hrvatski put) traži od AZOP-a da ispita zakonitost prikupljanja osobnih podataka 35.000 građana za peticiju Možemo!. Ivan Penava, čiji je Domovinski pokret prije dva tjedna izašao iz vladajuće većine, poručio je da se stranka \"očistila\" od ljudi koji su je napustili zbog fotelja.",
+          "izvor": "N1, Jutarnji list, Index.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Splitsko županijsko državno odvjetništvo podiglo je optužnicu protiv prvog časnika katamarana Krilo Eclipse zbog nesreće u Splitskim vratima u kojoj je poginulo četvero čeških državljana. USKOK je otvorio istragu protiv bivše ravnateljice Županijske uprave za ceste Bjelovarsko-bilogorske županije Nataše Koronc, a istraga protiv bivšeg direktora Hrvatskog skijaškog saveza Vedrana Pavleka mogla bi se proširiti; iznos navodno izvučen iz Saveza sada se procjenjuje na 50 milijuna eura. Četvero osumnjičenih za smrt Kristiana Josipa Periša puštaju se u kućni pritvor. Premijer Plenković rekao je da će betonski dio konstrukcije Pelješkog mosta biti saniran u idućih godinu dana. Jadrolinija danas potpisuje prvi ugovor iz plana gradnje deset novih brodova vrijednog 200 milijuna eura. U Zaprešiću je pokopan branitelj Tihomir Kiseljak, nestao prvog dana Oluje i pronađen nakon 31 godine. U eksploziji petarde kod Pule teško je ozlijeđen dječak.",
+          "izvor": "Jutarnji list, Index.hr, N1"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "Kuba: osude u UN-u, Havana prekinula odnose sa SAD-om",
+          "tekst": "Nakon američkog napada na vojne objekte u Havani kubanske vlasti objavile su prekid diplomatskih odnosa sa SAD-om, a Vijeće sigurnosti UN-a održalo je izvanrednu sjednicu. Napad su ondje podržale samo Argentina i Kolumbija; osudili su ga kineski ministar vanjskih poslova Wang Yi i iranski vrhovni vođa Mojtaba Hamenei, a Putin je nazvao kubanskog predsjednika i dao mu podršku. Kremlj kaže da Trump Putina nije unaprijed obavijestio. BBC piše da je sjednica pokazala udaljavanje SAD-a od europskih saveznika. Trump sada sugerira da je Iran mogao opskrbljivati Kubu oružjem; Reuters je od tri izvora doznao da je Izrael prošle godine Trumpu dojavio da je Iran Kubi isporučio bespilotne letjelice. Za dron koji je Trump pokazao kao opravdanje stručnjaci kažu da je komercijalni kineski model od oko 300 eura.",
+          "zasto": "Prekid diplomatskih odnosa i izoliranost SAD-a u UN-u znače da se kriza ne smiruje, a Trump ne isključuje nove napade.",
+          "izvor": "N1, Index.hr, BBC, Tportal"
+        },
+        {
+          "naslov": "Ukrajina: razmjena 1400 zarobljenika, novi napadi na Zaporižje",
+          "tekst": "Rusija i Ukrajina 30. i 31. prosinca u Bjelorusiji razmjenjuju 1400 ratnih zarobljenika, po 700 sa svake strane, objavio je ruski pregovarač Vladimir Medinski. U ruskim napadima na studentski dom i stambene četvrti Zaporižja poginulo je najmanje petero ljudi, a devetero je ozlijeđeno. Finski predsjednik Alexander Stubb rekao je BBC-ju da se Putin ispričao zbog ruskog projektila koji je pao na finski teritorij i da je takva isprika \"prilično rijetka\". Italija je produljila pomoć Ukrajini do 2027., ali je slanje novog oružja odgođeno do idućih parlamentarnih izbora.",
+          "izvor": "N1, Index.hr, BBC"
+        },
+        {
+          "naslov": "Grčka od 1. siječnja zabranjuje društvene mreže djeci mlađoj od 15 godina",
+          "tekst": "Grčka od 1. siječnja uvodi zabranu korištenja najpopularnijih društvenih mreža, poput Facebooka i TikToka, za djecu mlađu od 15 godina.",
+          "zasto": "Grčka se pridružuje državama koje zakonom ograničavaju pristup djece društvenim mrežama, što je tema i u drugim članicama EU-a.",
+          "izvor": "Index.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Broj poginulih u urušavanju zgrade u Leverkusenu porastao je na četiri, a policija za izazivanje eksplozije sumnjiči jednog od stanara. Kim Jong-un rekao je da i dalje ima pozitivne osjećaje prema Trumpu i da je spreman poboljšati odnose sa SAD-om. U olujama na sjeveroistoku SAD-a poginule su četiri osobe, a Kaliforniji se približava novi val nevremena. Dva borbena aviona F-16 sudarila su se na tlu zračne luke u Tucsonu; piloti su se izvukli. UN upozorava na alarmantne vijesti iz Sudana, gdje tisuće ljudi bježe od borbi uz granicu s Etiopijom. UNICEF procjenjuje da će 2027. humanitarnu pomoć trebati oko 203 milijuna djece. Umrla je Philomena Lee, čija je potraga za sinom oduzetim radi posvajanja nadahnula film \"Philomena\".",
+          "izvor": "Index.hr, Jutarnji list, BBC, N1"
+        }
+      ]
+    },
+    {
+      "naziv": "Zagreb i Sesvete",
+      "clanci": [
+        {
+          "naslov": "Zagreb: sudarila se dva tramvaja",
+          "tekst": "Na raskrižju Šubićeve i Zvonimirove ulice u utorak oko 20.30 sudarila su se dva tramvaja. U prvim izvješćima nije bilo informacija o ozlijeđenima.",
+          "izvor": "Tportal, Index.hr"
+        },
+        {
+          "naslov": "Zagreb: tramvaji u novogodišnjoj noći voze izmijenjenim trasama",
+          "tekst": "U novogodišnjoj noći tramvaji u Zagrebu prometuju izmijenjenim trasama, a sve noćne tramvajske linije voze pojačano, svakih 20 minuta.",
+          "zasto": "Korisno ako na doček idete u centar grada; za autobuse prema Sesvetama provjerite obavijesti ZET-a.",
+          "izvor": "Poslovni dnevnik"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "Google: ukraden kôd modela Gemini 4",
+          "tekst": "Google je objavio da je netko 24. i 25. prosinca provalio u njegovo testno okruženje u oblaku i kopirao kôd dviju verzija modela Gemini 4, nazvanih Hydrogen i Carbon. Prema Googleu, nema znakova da su ugroženi korisnički podaci ili drugi modeli. BBC piše da se proboj nadovezuje na val kibernetičkih napada koji se povezuje s pojavom naprednih AI sustava. Googleova objava bila je najpopularnija tema dana na Hacker Newsu, s više od 1500 bodova i 800 komentara.",
+          "zasto": "Krađa najnaprednijih modela jedan je od najvećih strahova AI industrije, a o ovome raspravlja cijela IT zajednica.",
+          "izvor": "Bug, BleepingComputer, BBC, Hacker News"
+        },
+        {
+          "naslov": "Hrvatska: napadi na PBZ, Konzum i probleme u OTP-u",
+          "tekst": "PBZ je upozorio klijente da je netko neovlašteno pristupio njihovim OIB-ima i e-mail adresama, ali da novac i financijski podaci nisu ugroženi. U napadu na internetsku trgovinu Konzum.hr neovlaštena osoba došla je do dijela osobnih podataka kupaca; AZOP je obaviješten, a dokaza o otkrivanju lozinki zasad nema. Dio usluga OTP banke privremeno je bio nedostupan zbog tehničkih poteškoća, dok HPB ponovno radi. AZOP utvrđuje je li u napadima na banke došlo do izvlačenja podataka građana. Oko blagdana su i dvije slovenske i dvije češke banke same isključile internetsko i mobilno bankarstvo; u jednoj su hakeri skinuli novac s računa pedesetak klijenata.",
+          "zasto": "Samo s OIB-om i e-mailom nitko ne može podići kredit na vaše ime, ali prevaranti ih mogu iskoristiti za uvjerljive lažne poruke: ne otvarajte poveznice iz poruka koje traže podatke ili \"potvrdu\" računa.",
+          "izvor": "Index.hr, Bug, Poslovni dnevnik"
+        },
+        {
+          "naslov": "Sigurnost: Citrix, PaperCut, Ansible Galaxy, Wyoming",
+          "tekst": "Citrix upozorava korisnike da su napadači koji su na Badnjak provalili u njegovu uslugu Endpoint Management u oblaku ukrali osjetljive podatke, uključujući pristupne podatke i API ključeve, te ih poziva da ih promijene. PaperCut je objavio hitne zakrpe za sedam ranjivosti u softveru za upravljanje ispisom, od kojih su neke već iskorištavane. Red Hat je isključio Ansible Galaxy dok istražuje proboj, a napadači iskorištavaju i kritičnu ranjivost u ByteDanceovu AI agentu otvorenog koda UI-TARS. Američka savezna država Wyoming proglasila je izvanredno stanje nakon niza kibernetičkih napada na državne sustave.",
+          "izvor": "BleepingComputer"
+        },
+        {
+          "naslov": "Musk, Zuckerberg i Altman pred Kongresom u veljači",
+          "tekst": "Elon Musk, Mark Zuckerberg i Sam Altman svjedočit će 9. veljače pred američkim Kongresom o uvođenju strožih pravila za umjetnu inteligenciju; novi saziv Kongresa počinje 3. siječnja. Google je u Gemini uveo zaštite kako se model ne bi koristio za razbijanje kriptografije, nakon rasprava sa stručnjacima i suradnje s američkom vladom. Anthropic je potvrdio da je mehanizam za prepoznavanje uređaja u Claude Desktopu bio uključen kod manje od 10 posto korisnika i da briše sve podatke prikupljene tijekom testa.",
+          "izvor": "Index.hr, The Verge, Bug, BleepingComputer"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Dvojica astronauta u trećoj od tri šetnje svemirom zamijenila su pokvareni modul crpke rashladnog sustava izvan Međunarodne svemirske postaje. Dva studenta iz Beča preuzela su potpunu kontrolu nad Starlinkovom antenom bez fizičkog pristupa; SpaceX je propust zakrpao isti dan i dao im 100.000 dolara. Ørstedova pučinska vjetroelektrana Hornsea 3 počela je slati struju u britansku mrežu, a nakon dovršetka snagom od 2,9 GW napajat će više od 3,3 milijuna domova. Singapur je podigao optužnicu protiv tvrtke Megaspeed zbog nezakonitog prijenosa poslužitelja s Nvidijinim čipovima. Težina rudarenja bitcoina prvi će put godinu završiti niže nego što ju je počela, jer dio rudara struju radije prodaje za AI. Znanstvenici s Oxforda razvili su AI alat koji na rutinskim CT snimkama otkriva upalu krvnih žila godinama prije srčanog udara.",
+          "izvor": "Space.com, Bug, Poslovni dnevnik, Index.hr"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Mozgalica: Tiskar je za numeriranje svih stranica jedne knjige, od stranice 1 nadalje, upotrijebio ukupno 192 znamenke (broj 10 ima dvije znamenke, broj 100 tri). Koliko stranica ima knjiga? Rješenje u sutrašnjem izdanju."
+  }
+}

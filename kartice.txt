@@ -1,4 +1,4 @@
-D|2026-12-29
+D|2026-12-30
 C|2026-11-30-01
 K|jezik
 P|¡Hola!
@@ -1275,3 +1275,47 @@ C|2026-12-29-10
 K|vijesti
 P|Koliko je osoba USKOK optužio za nezakonito odlaganje otpada (prosinac 2026.)?
 O|19 hrvatskih državljana i šest tvrtki, pred Županijskim sudom u Rijeci; među optuženima su Šincek i zlatar Paško Dodić.
+C|2026-12-30-01
+K|jezik
+P|el queso [el keso]
+O|sir
+E|Me gusta el queso. – Volim sir.
+C|2026-12-30-02
+K|jezik
+P|la carne
+O|meso
+E|No como carne. – Ne jedem meso.
+C|2026-12-30-03
+K|jezik
+P|la fruta
+O|voće
+E|Como fruta todos los días. – Jedem voće svaki dan.
+C|2026-12-30-04
+K|jezik
+P|Kako se na španjolskom kaže "nedjelja"?
+O|el domingo
+E|El domingo no trabajo. – U nedjelju ne radim.
+C|2026-12-30-05
+K|ai
+P|Što je API ključ?
+O|Tajni niz znakova kojim program dokazuje da smije koristiti neku uslugu (API); tko ga ukrade, može se predstavljati kao vlasnik, pa ga nakon curenja treba odmah zamijeniti.
+C|2026-12-30-06
+K|ai
+P|Što je eskalacija ovlasti (privilege escalation)?
+O|Napad u kojem korisnik ili program s ograničenim pravima iskoristi propust i dobije veće ovlasti, npr. administratorske (root).
+C|2026-12-30-07
+K|znanje
+P|Kada je otvorena Koncertna dvorana Vatroslava Lisinskog u Zagrebu?
+O|29. prosinca 1973.; na otvorenju je bilo oko 30.000 ljudi.
+C|2026-12-30-08
+K|znanje
+P|Koji je glavni grad Mongolije?
+O|Ulan Bator; u njemu živi gotovo polovica stanovnika zemlje.
+C|2026-12-30-09
+K|vijesti
+P|Što je Google objavio da mu je ukradeno za Božić 2026.?
+O|Kôd dviju verzija modela Gemini 4 (Hydrogen i Carbon), kopiran 24. i 25. prosinca iz testnog okruženja u oblaku; korisnički podaci prema Googleu nisu ugroženi.
+C|2026-12-30-10
+K|vijesti
+P|Koja se porezna promjena za umirovljenike uvodi od 1. siječnja 2027.?
+O|Ukida se porez na dohodak za mirovine veće od 600 eura, što se odnosi na oko 541.000 mirovina.
