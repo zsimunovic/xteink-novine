@@ -1,0 +1,63 @@
+{
+ "datum": "2026-12-31",
+ "kartice": [
+  {
+   "kat": "jezik",
+   "tema": "hrana i piće",
+   "prednja": "el pescado",
+   "odgovor": "riba (kao hrana)",
+   "primjer": "Hoy como pescado. – Danas jedem ribu."
+  },
+  {
+   "kat": "jezik",
+   "tema": "hrana i piće",
+   "prednja": "el huevo [el uevo]",
+   "odgovor": "jaje",
+   "primjer": "Quiero dos huevos. – Želim dva jaja."
+  },
+  {
+   "kat": "jezik",
+   "tema": "hrana i piće",
+   "prednja": "el vino [el bino]",
+   "odgovor": "vino",
+   "primjer": "Un vino tinto, por favor. – Jedno crno vino, molim."
+  },
+  {
+   "kat": "jezik",
+   "tema": "hrana i piće",
+   "prednja": "Kako se na španjolskom kaže \"kruh\"?",
+   "odgovor": "el pan",
+   "primjer": "Compro pan cada mañana. – Svako jutro kupujem kruh."
+  },
+  {
+   "kat": "ai",
+   "prednja": "Što je razmjena ključeva Diffie-Hellman?",
+   "odgovor": "Postupak kojim dvije strane preko javne mreže dogovore zajednički tajni ključ, a da ga nikad ne pošalju; koristi se npr. pri uspostavi HTTPS veze."
+  },
+  {
+   "kat": "ai",
+   "prednja": "Što je pogon preglednika (browser engine)?",
+   "odgovor": "Dio web-preglednika koji čita HTML, CSS i JavaScript i iscrtava stranicu; npr. Blink (Chrome), Gecko (Firefox), WebKit (Safari)."
+  },
+  {
+   "kat": "znanje",
+   "prednja": "Koja dva oceana povezuje Panamski kanal?",
+   "odgovor": "Atlantski (preko Karipskog mora) i Tihi ocean; otvoren je 1914., a Panama njime potpuno upravlja od 31. 12. 1999."
+  },
+  {
+   "kat": "znanje",
+   "prednja": "Koji je najviši vrh Južne Amerike?",
+   "odgovor": "Aconcagua (oko 6961 m) u Andama, u Argentini; ujedno najviši vrh izvan Azije."
+  },
+  {
+   "kat": "vijesti",
+   "prednja": "Kolika je naknada za novorođeno dijete u Hrvatskoj od 1. 1. 2027.?",
+   "odgovor": "805 eura (dotad 618 eura, nepromijenjeno 17 godina); Vlada najavljuje više od 1000 eura od 2028."
+  },
+  {
+   "kat": "vijesti",
+   "prednja": "Što Snapchat mora uvesti nagodbom s američkim državama (prosinac 2026.)?",
+   "odgovor": "Dnevno ograničenje od 90 minuta i noćna ograničenja za tinejdžere; plaća do 500 milijuna dolara."
+  }
+ ]
+}

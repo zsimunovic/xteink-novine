@@ -1,70 +1,71 @@
-D|2026-12-30
+D|2026-12-31
 N|Jutarnji pregled
-R|Vijesti od 29. prosinca 2026.
-V|Zagreb danas: oko 0 do 10 °C, bez oborina, slab jugozapadni vjetar. Idućih dana: čet (Stara godina) osjetno toplije, 7/13 °C, malo kiše; pet 5/9 °C, bez oborina; sub 2/11 °C, obilnija kiša (DHMZ predviđa oko 20 mm).
-G|2026-12-30T05:12:56Z
-U|Na izvanrednoj sjednici Vijeća sigurnosti UN-a američki napad na Kubu podržale su samo Argentina i Kolumbija, a Kuba je prekinula diplomatske odnose sa SAD-om.
-U|Google je potvrdio da su napadači tijekom Božića iz testnog okruženja ukrali kôd dviju verzija modela Gemini 4.
-U|Nastavlja se val kibernetičkih napada u Hrvatskoj: netko je neovlašteno pristupio OIB-ima i e-mail adresama klijenata PBZ-a te osobnim podacima kupaca Konzum.hr-a.
-U|Od 1. siječnja ukida se porez na dohodak za oko 541.000 mirovina većih od 600 eura, a od Nove godine poskupljuje i plin.
-U|Rusija i Ukrajina danas i sutra u Bjelorusiji razmjenjuju 1400 ratnih zarobljenika, po 700 sa svake strane.
+R|Vijesti od 30. prosinca 2026.
+V|Zagreb danas (Stara godina): neobično toplo, 9–15 °C, vjetrovito s udarima do 45 km/h, pljuskovi mogući navečer oko ponoći. Idućih dana: pet 5/11 °C, slabi pljuskovi; sub 2/13 °C, obilna kiša (oko 19 mm) i jak vjetar s udarima do 58 km/h; ned osjetno hladnije, 1/4 °C, kiša.
+G|2026-12-31T05:12:22Z
+U|Između Rusije i Ukrajine na snazi je 48-satni novogodišnji prekid vatre, a Kremlj nakon razgovora Putina i Trumpa najavljuje novi krug mirovnih pregovora u siječnju.
+U|Vlada je u Sabor uputila strože kazne u prometu i novi Zakon o najmu stanova, a naknada za novorođeno dijete od 1. siječnja raste sa 618 na 805 eura.
+U|Procjena CIA-e pokazuje da kubanski dronovi ne mogu doletjeti do SAD-a, što dovodi u pitanje Trumpovo opravdanje za napad na Havanu.
+U|Američka NSA upozorava da matematička otkrića AI laboratorija ugrožavaju neke od najraširenijih algoritama šifriranja na internetu.
+U|Na istoku Zagreba otvoreni su produžetak Ulice Klin i nova dionica Kolakove ulice u Gornjoj Dubravi, vrijedni više od 5,6 milijuna eura.
 S|Hrvatska
-T|Afera s otpadom: Šincek nudi 20 milijuna, Pripuzova tvrtka sanira Benkovac
-X|Dan nakon USKOK-ove optužnice protiv 19 osoba i šest tvrtki prvooptuženi Josip Šincek rekao je za N1 da se smatra odgovornim i da će ponuditi 20 milijuna eura za sanaciju onečišćenih lokacija, ali odbacuje nagodbu s USKOK-om. Tvrtka CE-ZA-R iz C.I.O.S. Grupe Petra Pripuza, koja je s USKOK-om dogovorila uvjetnu odgodu kaznenog progona, mora ukloniti tisuće tona otpada iz kamenoloma Kukalj kod Benkovca i uplatiti 300.000 eura u humanitarne svrhe; u priopćenju tvrdi da ju je poslovni partner prevario. SDP-ov Mihael Zmajlović kaže da takav dogovor budi sumnju u pravosuđe, a kritizirao ga je i Nikola Grmoja.
-Z|Dogovor s jednom od tvrtki postao je glavno političko pitanje afere: oporba pita zašto se netko može izvući iz optužnice sanacijom.
-I|N1, Index.hr, Jutarnji list
-T|Od 1. siječnja bez poreza na većinu mirovina iznad 600 eura
-X|Od 1. siječnja ukida se porez na dohodak koji se odnosi na otprilike 541.000 mirovina većih od 600 eura. HERA je odredila nove tarifne stavke za distribuciju plina i javnu uslugu opskrbe, pa plin od Nove godine poskupljuje zbog rasta troškova distribucije od 10,5 posto; HERA napominje da objavljene cijene ne uključuju vladine subvencije.
-Z|Obje promjene izravno se osjete u kućnom proračunu već u siječnju.
-I|N1, Index.hr, Poslovni dnevnik
-T|Zdravstvo: gripa i covid, nova metoda za tumore jetre
-X|Gripa i covid ubrzano se šire Hrvatskom, a KBC Osijek zbog toga je zabranio posjete. U KBC-u Zagreb uvedena je transarterijska radioembolizacija (TARE), metoda kojom se tumor jetre kroz krvne žile ciljano zrači iznutra sitnim radioaktivnim česticama; prvi pacijent otišao je kući već sutradan. HZZO je tijekom 2026. na Osnovnu listu uvrstio 15 novih lijekova, 22 nove kliničke paralele i osam lijekova na Dopunsku listu. Ministarstvo zdravstva podsjetilo je privatne pružatelje zdravstvenih usluga da se od 1. siječnja moraju uključiti u Centralni zdravstveni informacijski sustav.
-I|Index.hr, N1
-T|Prepucavanje oko zastare i zlostavljača djece
-X|Možemo! je u ponedjeljak iz saborske procedure povukao prijedlog o ukidanju zastare za spolno zlostavljanje djece i isti dan uputio novi, prošireni prijedlog, a HDZ je na Facebooku objavio dopis o povlačenju i nastavio napade na Sandru Benčić. Predsjednik SDP-a Siniša Hajdaš Dončić uzvratio je da je premijer Plenković 2024. u isti zakon ubacio takozvani Lex AP. Zastupnik Dario Zurovec (Hrvatski put) traži od AZOP-a da ispita zakonitost prikupljanja osobnih podataka 35.000 građana za peticiju Možemo!. Ivan Penava, čiji je Domovinski pokret prije dva tjedna izašao iz vladajuće većine, poručio je da se stranka "očistila" od ljudi koji su je napustili zbog fotelja.
-I|N1, Jutarnji list, Index.hr
+T|Vlada: strože kazne u prometu, novi zakon o najmu i veća naknada za novorođene
+X|Vlada je na sjednici u srijedu u Sabor uputila izmjene Zakona o sigurnosti prometa: rastu kazne za nekorištenje pojasa, ilegalne utrke i nepropisno parkiranje, a za električne romobile uvode se stroža pravila i obveza evidentiranja. U proceduru je upućen i novi Zakon o najmu stanova, koji bi trebao zamijeniti zakon iz 1996. i detaljnije urediti odnose podstanara i vlasnika. Naknada za novorođeno dijete od 1. siječnja 2027. raste sa 618 na 805 eura; ministar Ivan Šipić istaknuo je da nije mijenjana 17 godina, a Vlada najavljuje da će od 2028. biti veća od tisuću eura. Za mjere aktivne politike zapošljavanja u 2027. osigurano je 98 milijuna eura. Premijer Plenković rekao je da će BDP u 2026. prvi put premašiti 100 milijardi eura i da je razvijenost Hrvatske porasla na 79 posto prosjeka EU-a.
+Z|Promjene u prometu i najmu izravno pogađaju vozače, korisnike romobila, podstanare i vlasnike stanova; o detaljima će odlučivati Sabor.
+I|N1, Bug, Poslovni dnevnik, Jutarnji list
+T|USKOK optužio bivšeg glavnog državnog inspektora Mikulića
+X|USKOK je podigao optužnicu zbog sumnje na korupciju protiv bivšeg HDZ-ova glavnog državnog inspektora Andrije Mikulića, još tri osobe i tri pravne osobe. Njegovi odvjetnici za N1 kažu da se ništa nije promijenilo i da Mikulić smatra da nije kriv. Ministar pravosuđa Damir Habijan poručio je da nema nedodirljivih. U aferi s otpadom poništen je natječaj za uklanjanje 33.000 tona otpada u Gospiću; ministrica Marija Vučković najavila je novi za prvi tjedan 2027., a građanska inicijativa "Gospić je naš dom" kaže da iz Gospića još nije odvezen ni gram opasnog otpada.
+I|N1, Index.hr
+T|Zastara za zlostavljanje djece: Habijan najavio ukidanje, nastavlja se sukob s Možemo!
+X|Ministar pravosuđa Damir Habijan najavio je ukidanje zastare za kaznena djela na štetu djece i sastao se s inicijativom "Moramo vam nešto reći", nakon čega je rekao da je potrebna dodatna edukacija sudaca. Premijer Plenković kritizirao je peticiju Možemo! za ukidanje zastare za sva kaznena djela spolnog zlostavljanja djece, a stranka mu je odgovorila da je "gadarija glasati protiv ukidanja zastare" i pozvala građane da potpišu peticiju. HDZ je na Facebooku ponovno napao zastupnice Možemo! Ivanu Kekin i Sandru Benčić.
+Z|Unatoč političkom prepucavanju, vlada i oporba sada obje govore o ukidanju zastare, pa je izgledno da će se zakon mijenjati.
+I|Index.hr, N1, Jutarnji list
+T|Zdravstvo i skrb: HZZO skraćuje liste čekanja, domovi za starije poskupljuju
+X|Upravno vijeće HZZO-a odlučilo je raspisati natječaj za obavljanje 31.000 dodatnih dijagnostičkih usluga, s ciljem skraćivanja lista čekanja. Smještaj u domovima za starije u 2027. poskupljuje i do 200 eura mjesečno; Ministarstvo rada potvrdilo je da planira povećati sredstva za domove.
+I|N1
 T|Ukratko
-X|Splitsko županijsko državno odvjetništvo podiglo je optužnicu protiv prvog časnika katamarana Krilo Eclipse zbog nesreće u Splitskim vratima u kojoj je poginulo četvero čeških državljana. USKOK je otvorio istragu protiv bivše ravnateljice Županijske uprave za ceste Bjelovarsko-bilogorske županije Nataše Koronc, a istraga protiv bivšeg direktora Hrvatskog skijaškog saveza Vedrana Pavleka mogla bi se proširiti; iznos navodno izvučen iz Saveza sada se procjenjuje na 50 milijuna eura. Četvero osumnjičenih za smrt Kristiana Josipa Periša puštaju se u kućni pritvor. Premijer Plenković rekao je da će betonski dio konstrukcije Pelješkog mosta biti saniran u idućih godinu dana. Jadrolinija danas potpisuje prvi ugovor iz plana gradnje deset novih brodova vrijednog 200 milijuna eura. U Zaprešiću je pokopan branitelj Tihomir Kiseljak, nestao prvog dana Oluje i pronađen nakon 31 godine. U eksploziji petarde kod Pule teško je ozlijeđen dječak.
-I|Jutarnji list, Index.hr, N1
+X|Predsjednik Milanović imenovao je brigadnog generala Željka Marinova zapovjednikom Hrvatske kopnene vojske, a brigadnog generala Ivana Raosa zapovjednikom Hrvatskog vojnog učilišta, obojicu od 1. siječnja. Novi glavni ravnatelj HRT-a Dražen Miočić imenovao je Katarinu Perišu Čakarun ravnateljicom Programa. Vrgorac je u zadnji čas izglasao proračun i izbjegao prijevremene izbore, Sinj je to zasad izbjegao privremenim financiranjem, a Gradsko vijeće Čazme ni u drugom pokušaju nije izglasalo proračun. Jadrolinija je s brodogradilištem Dalmont iz Kraljevice potpisala ugovor vrijedan 13,5 milijuna eura za gradnju broda Nova Postira, prvog Jadrolinijina broda građenog u Hrvatskoj nakon 12 godina. U 95. godini umro je književnik Bora Ćosić, rođen 1932. u Zagrebu, autor više od 60 knjiga. Policajac je teško ozlijeđen od strujnog udara na vlaku tijekom intervencije u Starom Grabovcu. Novac: HUP traži ukidanje poreza na minimalnu plaću, čime bi radnicima mjesečno ostalo oko 70 eura više.
+I|N1, Index.hr, Jutarnji list
 S|Svijet
-T|Kuba: osude u UN-u, Havana prekinula odnose sa SAD-om
-X|Nakon američkog napada na vojne objekte u Havani kubanske vlasti objavile su prekid diplomatskih odnosa sa SAD-om, a Vijeće sigurnosti UN-a održalo je izvanrednu sjednicu. Napad su ondje podržale samo Argentina i Kolumbija; osudili su ga kineski ministar vanjskih poslova Wang Yi i iranski vrhovni vođa Mojtaba Hamenei, a Putin je nazvao kubanskog predsjednika i dao mu podršku. Kremlj kaže da Trump Putina nije unaprijed obavijestio. BBC piše da je sjednica pokazala udaljavanje SAD-a od europskih saveznika. Trump sada sugerira da je Iran mogao opskrbljivati Kubu oružjem; Reuters je od tri izvora doznao da je Izrael prošle godine Trumpu dojavio da je Iran Kubi isporučio bespilotne letjelice. Za dron koji je Trump pokazao kao opravdanje stručnjaci kažu da je komercijalni kineski model od oko 300 eura.
-Z|Prekid diplomatskih odnosa i izoliranost SAD-a u UN-u znače da se kriza ne smiruje, a Trump ne isključuje nove napade.
-I|N1, Index.hr, BBC, Tportal
-T|Ukrajina: razmjena 1400 zarobljenika, novi napadi na Zaporižje
-X|Rusija i Ukrajina 30. i 31. prosinca u Bjelorusiji razmjenjuju 1400 ratnih zarobljenika, po 700 sa svake strane, objavio je ruski pregovarač Vladimir Medinski. U ruskim napadima na studentski dom i stambene četvrti Zaporižja poginulo je najmanje petero ljudi, a devetero je ozlijeđeno. Finski predsjednik Alexander Stubb rekao je BBC-ju da se Putin ispričao zbog ruskog projektila koji je pao na finski teritorij i da je takva isprika "prilično rijetka". Italija je produljila pomoć Ukrajini do 2027., ali je slanje novog oružja odgođeno do idućih parlamentarnih izbora.
-I|N1, Index.hr, BBC
-T|Grčka od 1. siječnja zabranjuje društvene mreže djeci mlađoj od 15 godina
-X|Grčka od 1. siječnja uvodi zabranu korištenja najpopularnijih društvenih mreža, poput Facebooka i TikToka, za djecu mlađu od 15 godina.
-Z|Grčka se pridružuje državama koje zakonom ograničavaju pristup djece društvenim mrežama, što je tema i u drugim članicama EU-a.
+T|Ukrajina: počelo novogodišnje primirje, pregovori u siječnju
+X|U srijedu u 22.01 po hrvatskom vremenu počeo je 48-satni novogodišnji prekid vatre između Rusije i Ukrajine, drugi od tri dogovorena za blagdane; trebao bi trajati do večeri 1. siječnja. Samo nekoliko sati prije Rusija je na Ukrajinu ispalila više od 50 raketa i oko 350 dronova. Prvog dana dvodnevne razmjene zarobljenika obje strane razmijenile su po 350 vojnika. Trump je nakon telefonskog razgovora s Putinom rekao da ima "snažan osjećaj" da ruski predsjednik želi završiti rat, a Putinov pomoćnik Jurij Ušakov rekao je da bi se novi krug pregovora pod okriljem SAD-a mogao održati u siječnju, moguće u Abu Dhabiju. Kim Jong Un obećao je Putinu u novogodišnjoj poruci "svu moguću potporu".
+Z|Primirje i najavljeni pregovori prvi su znak smirivanja nakon vala napada, ali i ovo primirje počelo je nakon velikog ruskog napada.
+I|Index.hr, BBC, Jutarnji list, N1, Tportal
+T|Kuba: CIA dovodi u pitanje Trumpovo opravdanje, Njemačka oštrija
+X|Procjena CIA-e pokazuje da kubanski dronovi ne mogu dosegnuti SAD, što dovodi u pitanje opravdanje Donalda Trumpa za napad na Havanu. Kubanski predsjednik Miguel Díaz-Canel poručio je da Kuba "neće kleknuti pred imperijem". Njemačka vlada kaže da na temelju dostupnih informacija ne može zaključiti da je Washington postupio u skladu s međunarodnim pravom, a Švicarska je ponudila posredovanje između SAD-a i Kube. Mike Waltz, dosadašnji veleposlanik pri UN-u koji 1. siječnja postaje glasnogovornik Bijele kuće, posvađao se u izravnom prijenosu s voditeljicom CNN-a braneći napad. Panamski predsjednik José Raúl Mulino pred čelnicima 14 latinoameričkih i karipskih država prekinuo je Trumpa i demantirao njegovu tvrdnju da je Panama kanal kupila od SAD-a za jedan dolar.
+I|Index.hr, Tportal, Jutarnji list, N1, BBC
+T|Pentagon: Kina se ubrzano priprema za moguću invaziju na Tajvan
+X|U godišnjem izvješću o kineskoj vojnoj moći Pentagon upozorava da Kina ubrzano jača vojsku i razvija sposobnosti potrebne za moguću invaziju na Tajvan, čime raste i rizik od sukoba sa SAD-om.
+Z|Tajvan je ključan za proizvodnju najnaprednijih čipova, pa bi sukob pogodio cijeli svijet.
 I|Index.hr
 T|Ukratko
-X|Broj poginulih u urušavanju zgrade u Leverkusenu porastao je na četiri, a policija za izazivanje eksplozije sumnjiči jednog od stanara. Kim Jong-un rekao je da i dalje ima pozitivne osjećaje prema Trumpu i da je spreman poboljšati odnose sa SAD-om. U olujama na sjeveroistoku SAD-a poginule su četiri osobe, a Kaliforniji se približava novi val nevremena. Dva borbena aviona F-16 sudarila su se na tlu zračne luke u Tucsonu; piloti su se izvukli. UN upozorava na alarmantne vijesti iz Sudana, gdje tisuće ljudi bježe od borbi uz granicu s Etiopijom. UNICEF procjenjuje da će 2027. humanitarnu pomoć trebati oko 203 milijuna djece. Umrla je Philomena Lee, čija je potraga za sinom oduzetim radi posvajanja nadahnula film "Philomena".
-I|Index.hr, Jutarnji list, BBC, N1
+X|Toplinski val na sjeverozapadu Argentine, s temperaturama mjestimice do 55 °C, odnio je najmanje 37 života. Na sjeveru Mozambika u napadu je ubijeno najmanje 34 kršćana, a tijela su pronađena odrubljenih glava. Broj poginulih u urušavanju zgrade u Leverkusenu porastao je na osam, među njima je i sedmogodišnja djevojčica. Gradovi u Srbiji otkazali su novogodišnje proslave na otvorenom, a novac preusmjerili za pomoć stradalima u eksplozijama u vojnoj tvornici u Bariču, u kojima je poginulo 20 ljudi. UN javlja da je 2026. na pomorskim migracijskim rutama poginulo ili nestalo najmanje 4400 ljudi. Mađarska vlada i središnja banka iduće godine izrađuju plan uvođenja eura. Kalifornijska novogodišnja parada ruža zbog nevremena je prvi put u 137 godina odgođena. Južna Koreja ove godine prvi put u 70 godina nije poslala nijedno dijete na posvajanje u inozemstvo.
+I|Jutarnji list, Index.hr, BBC, N1
 S|Zagreb i Sesvete
-T|Zagreb: sudarila se dva tramvaja
-X|Na raskrižju Šubićeve i Zvonimirove ulice u utorak oko 20.30 sudarila su se dva tramvaja. U prvim izvješćima nije bilo informacija o ozlijeđenima.
+T|Zagreb: otvoreni produžetak Klina i nova dionica Kolakove na istoku grada
+X|U srijedu su u Gornjoj Dubravi puštene u promet dvije nove prometnice: produžetak Ulice Klin, oko 800 metara od Ulice Vinka Žganeca do Lektrščice s mostom preko potoka Čučerska Reka i pješačko-biciklističkom stazom, te treća dionica produžene Ulice Rudolfa Kolaka, od produžene Branimirove do Ulice Emanuela Vidovića. Uz to su postavljeni novi semafori na raskrižjima. Oba projekta stajala su više od 5,6 milijuna eura iz gradskog proračuna. Gradonačelnik Tomislav Tomašević rekao je da se nastavlja gradnja produžene Kolakove od Dankovečke do Branimirove, oko 2,7 kilometara četverotračne ceste vrijedne više od 23 milijuna eura.
+Z|Nove ceste trebale bi rasteretiti promet na istoku grada i olakšati vožnju između Sesveta, Dubrave i središta Zagreba.
+I|N1
+T|Zagreb: ZET za Novu godinu
+X|U noći sa 31. prosinca na 1. siječnja noćne tramvajske linije voze prema subotnjem rasporedu, a na Novu godinu tramvaji i autobusi voze prema nedjeljnom rasporedu.
+Z|Ako se na doček ili s njega vraćate u Sesvete javnim prijevozom, računajte na rjeđe polaske; točna vremena za svoju liniju provjerite na zet.hr.
 I|Tportal, Index.hr
-T|Zagreb: tramvaji u novogodišnjoj noći voze izmijenjenim trasama
-X|U novogodišnjoj noći tramvaji u Zagrebu prometuju izmijenjenim trasama, a sve noćne tramvajske linije voze pojačano, svakih 20 minuta.
-Z|Korisno ako na doček idete u centar grada; za autobuse prema Sesvetama provjerite obavijesti ZET-a.
-I|Poslovni dnevnik
 S|Tehnologija i AI
-T|Google: ukraden kôd modela Gemini 4
-X|Google je objavio da je netko 24. i 25. prosinca provalio u njegovo testno okruženje u oblaku i kopirao kôd dviju verzija modela Gemini 4, nazvanih Hydrogen i Carbon. Prema Googleu, nema znakova da su ugroženi korisnički podaci ili drugi modeli. BBC piše da se proboj nadovezuje na val kibernetičkih napada koji se povezuje s pojavom naprednih AI sustava. Googleova objava bila je najpopularnija tema dana na Hacker Newsu, s više od 1500 bodova i 800 komentara.
-Z|Krađa najnaprednijih modela jedan je od najvećih strahova AI industrije, a o ovome raspravlja cijela IT zajednica.
-I|Bug, BleepingComputer, BBC, Hacker News
-T|Hrvatska: napadi na PBZ, Konzum i probleme u OTP-u
-X|PBZ je upozorio klijente da je netko neovlašteno pristupio njihovim OIB-ima i e-mail adresama, ali da novac i financijski podaci nisu ugroženi. U napadu na internetsku trgovinu Konzum.hr neovlaštena osoba došla je do dijela osobnih podataka kupaca; AZOP je obaviješten, a dokaza o otkrivanju lozinki zasad nema. Dio usluga OTP banke privremeno je bio nedostupan zbog tehničkih poteškoća, dok HPB ponovno radi. AZOP utvrđuje je li u napadima na banke došlo do izvlačenja podataka građana. Oko blagdana su i dvije slovenske i dvije češke banke same isključile internetsko i mobilno bankarstvo; u jednoj su hakeri skinuli novac s računa pedesetak klijenata.
-Z|Samo s OIB-om i e-mailom nitko ne može podići kredit na vaše ime, ali prevaranti ih mogu iskoristiti za uvjerljive lažne poruke: ne otvarajte poveznice iz poruka koje traže podatke ili "potvrdu" računa.
-I|Index.hr, Bug, Poslovni dnevnik
-T|Sigurnost: Citrix, PaperCut, Ansible Galaxy, Wyoming
-X|Citrix upozorava korisnike da su napadači koji su na Badnjak provalili u njegovu uslugu Endpoint Management u oblaku ukrali osjetljive podatke, uključujući pristupne podatke i API ključeve, te ih poziva da ih promijene. PaperCut je objavio hitne zakrpe za sedam ranjivosti u softveru za upravljanje ispisom, od kojih su neke već iskorištavane. Red Hat je isključio Ansible Galaxy dok istražuje proboj, a napadači iskorištavaju i kritičnu ranjivost u ByteDanceovu AI agentu otvorenog koda UI-TARS. Američka savezna država Wyoming proglasila je izvanredno stanje nakon niza kibernetičkih napada na državne sustave.
-I|BleepingComputer
-T|Musk, Zuckerberg i Altman pred Kongresom u veljači
-X|Elon Musk, Mark Zuckerberg i Sam Altman svjedočit će 9. veljače pred američkim Kongresom o uvođenju strožih pravila za umjetnu inteligenciju; novi saziv Kongresa počinje 3. siječnja. Google je u Gemini uveo zaštite kako se model ne bi koristio za razbijanje kriptografije, nakon rasprava sa stručnjacima i suradnje s američkom vladom. Anthropic je potvrdio da je mehanizam za prepoznavanje uređaja u Claude Desktopu bio uključen kod manje od 10 posto korisnika i da briše sve podatke prikupljene tijekom testa.
-I|Index.hr, The Verge, Bug, BleepingComputer
+T|NSA: AI otkrića ugrožavaju raširene algoritme šifriranja
+X|Američka vlada upozorava da matematička otkrića AI laboratorija ugrožavaju neke široko korištene algoritme šifriranja, uključujući kriptografiju eliptičkih krivulja (ECC), DSA i Diffie-Hellman, koji štite internetski promet, softver i udaljene prijave. Uz upozorenje NSA-e, na Hacker Newsu su među najpopularnijim temama dana i NIST-ov plan prijelaza na nove kriptografske algoritme te zajednička izjava američke vlade o postkvantnoj kriptografiji. Prema FT-u, na koji se poziva The Verge, FBI istražuje i krađu kôda modela Gemini 4 iz Googleova testnog okruženja.
+Z|Ti algoritmi štite gotovo sve što radimo na internetu, pa će banke, preglednici i operativni sustavi morati ubrzati prelazak na nove, otpornije metode; o tome intenzivno raspravlja IT zajednica.
+I|BleepingComputer, The Verge, Hacker News
+T|Hrvatske banke: AZOP nadzire PBZ i druge, problemi i u Zagrebačkoj banci
+X|Agencija za zaštitu osobnih podataka nadzire PBZ i još nekoliko banaka nakon niza napada, a zbog kršenja GDPR-a već je izricala milijunske kazne. Korisnici su u srijedu navečer prijavljivali da ne radi mobilno bankarstvo Zagrebačke banke. Konzum je kupcima svoje internetske trgovine poslao upozorenje na moguću zlouporabu osobnih podataka nakon napada. Ministar Habijan kibernetičke napade nazvao je globalnim izazovom. U Australiji je trgovački lanac Woolworths objavio da ga je kibernetički napad stajao 647 milijuna dolara.
+Z|Nakon curenja podataka najveći je rizik uvjerljiva lažna poruka: banka vas nikad neće e-mailom ili SMS-om tražiti lozinku, PIN ni kod za potvrdu.
+I|Index.hr, BBC
+T|Sigurnost: stari propusti u Linuxu, provala u Apache i CCC
+X|U knjižnici GNU C Library (glibc) otkriven je 26 godina star propust kojim lokalni korisnik bez ovlasti može dobiti root pristup na zadanim instalacijama većine velikih distribucija Linuxa. Drugi, 12 godina star propust u jezgri Linuxa, nazvan BunkerBuster, omogućuje napadaču da zaobiđe pravila vatrozida za IPv6 i dođe do usluga poput SSH-a. Zaklada Apache Software Foundation objavila je da su napadači početkom prosinca pristupili njezinim internim sustavima i sigurnosnim kopijama te resetira pristupne podatke. Najveći europski hakerski kongres (CCC) hakiran je dvaput u tri dana: na Božić je na 5144 adrese poslano lažno upozorenje da ne dolaze, a dva dana kasnije procurilo je 1949 e-mailova organizatora.
+I|BleepingComputer, Bug
+T|Snapchat plaća do 500 milijuna dolara i uvodi ograničenje za tinejdžere
+X|Snap, vlasnik Snapchata, nagodio se s američkim saveznim državama koje su ga tužile da platforma stvara ovisnost i šteti mentalnom zdravlju mladih. Platit će do 500 milijuna dolara, od čega 350 milijuna 39 saveznih država i teritorija, a za tinejdžere uvodi dnevno ograničenje od 90 minuta, noćna ograničenja i nove kontrole nad algoritamskim feedom. Trump je potpisao zakon kojim se kineski automobili zabranjuju na američkom tržištu te zakon koji tržištima predviđanja poput Kalshija i Polymarketa zabranjuje oklade na rat i smrt.
+I|BBC, The Verge, N1
 T|Ukratko
-X|Dvojica astronauta u trećoj od tri šetnje svemirom zamijenila su pokvareni modul crpke rashladnog sustava izvan Međunarodne svemirske postaje. Dva studenta iz Beča preuzela su potpunu kontrolu nad Starlinkovom antenom bez fizičkog pristupa; SpaceX je propust zakrpao isti dan i dao im 100.000 dolara. Ørstedova pučinska vjetroelektrana Hornsea 3 počela je slati struju u britansku mrežu, a nakon dovršetka snagom od 2,9 GW napajat će više od 3,3 milijuna domova. Singapur je podigao optužnicu protiv tvrtke Megaspeed zbog nezakonitog prijenosa poslužitelja s Nvidijinim čipovima. Težina rudarenja bitcoina prvi će put godinu završiti niže nego što ju je počela, jer dio rudara struju radije prodaje za AI. Znanstvenici s Oxforda razvili su AI alat koji na rutinskim CT snimkama otkriva upalu krvnih žila godinama prije srčanog udara.
-I|Space.com, Bug, Poslovni dnevnik, Index.hr
-K|Mozgalica: Tiskar je za numeriranje svih stranica jedne knjige, od stranice 1 nadalje, upotrijebio ukupno 192 znamenke (broj 10 ima dvije znamenke, broj 100 tri). Koliko stranica ima knjiga? Rješenje u sutrašnjem izdanju.
+X|Nezavisni web-preglednik Ladybird, koji razvija vlastiti pogon za prikaz stranica, objavio je alfa izdanje za Windows; s više od tisuću bodova to je druga najpopularnija tema dana na Hacker Newsu. Šef Metine AI divizije Alexandr Wang ispričao se nakon što je u procurjeloj snimci upotrijebio uvredljiv izraz i ljude nazvao "glupima". Google s Pixel 10 i Pixel 11 telefona 31. siječnja uklanja AI funkciju Camera Coach. U kodu Googleove aplikacije za Android pronađena je opcija za rad Geminija bez interneta, na modelu Gemma 4 u mobitelu. Kineski Moore Threads predstavio je grafičku karticu s 96 GB memorije. SAD je u studenome zabilježio najveći robni trgovinski manjak u povijesti, dijelom zbog uvoza opreme za AI infrastrukturu. Hrvatski ICT sektor u 2026. očekuje više od lanjskih 8 milijardi eura prihoda.
+I|Hacker News, BBC, The Verge, Bug, Tportal, Poslovni dnevnik
+K|Rješenje jučerašnje mozgalice: knjiga ima 100 stranica. Stranice 1–9 troše 9 znamenki, stranice 10–99 još 90 × 2 = 180, ukupno 189; preostale 3 znamenke dovoljne su za točno jednu troznamenkastu stranicu, 100. Na današnji dan, 1999.: u podne 31. prosinca SAD je Panami predao potpuno upravljanje Panamskim kanalom, prema ugovorima koje su 1977. potpisali američki predsjednik Jimmy Carter i panamski vođa Omar Torrijos. Kanal, otvoren 1914., otad vodi panamska uprava – što je ovaj tjedan pred Trumpom ponovio i panamski predsjednik Mulino.
