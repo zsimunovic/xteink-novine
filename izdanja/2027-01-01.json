@@ -1,0 +1,125 @@
+{
+  "datum": "2027-01-01",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 31. prosinca 2026.",
+  "vrijeme": "Zagreb danas (Nova godina): 5–11 °C, povremeni pljuskovi, a od 18 sati žuto upozorenje za jak vjetar koje traje do nedjelje ujutro. Idućih dana: sub 2/10 °C, obilna kiša (oko 47 mm) i vjetar s udarima do 72 km/h; ned osjetno hladnije, 2/5 °C, kiša uz žuto upozorenje za snijeg i led ujutro; pon 2/5 °C, oblačno.",
+  "ukratko": [
+    "Val kibernetičkih napada pogodio je OTP banku i Croatia osiguranje, a dio građana ne može se u e-Građane prijaviti mTokenom svoje banke; Porezna poručuje da nitko neće izgubiti prava.",
+    "Od danas vrijede najviše dopuštene cijene taksi prijevoza u cijeloj Hrvatskoj, i za Uber i Bolt: vožnja od 10 km i 20 minuta smije stajati najviše 45 eura.",
+    "Trump razmatra nove velike napade na Iran, cijene nafte skočile su više od 5 posto, a Teheran poručuje da je spreman.",
+    "Vlada najavljuje spajanje HAC-a i Hrvatskih cesta, novi željeznički holding i zrakoplovnu grupu s Croatia Airlinesom i zračnim lukama.",
+    "Škole smiju 7. i 8. siječnja proglasiti nenastavnim danima, pa bi se učenici u klupe mogli vratiti tek 11. siječnja."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "Kibernetički napadi: pogođeni OTP banka, Croatia osiguranje i prijava u e-Građane",
+          "tekst": "Porezna uprava priopćila je da zbog pojačanih kibernetičkih napada na dio pružatelja usluga pojedini korisnici ne mogu ili teško mogu ući u sustav e-Građani i Središnji registar stanovništva mTokenima nekih banaka; savjetuje korištenje drugih vjerodajnica i poručuje da nitko neće izgubiti svoja prava. Erste banka je iz preventivnih razloga privremeno onemogućila prijavu u e-Građane, a njezini klijenti to ne mogu već danima. OTP banka potvrdila je da je 29. prosinca netko neovlašteno pristupio dijelu podataka klijenata (ime i prezime, e-mail, poštanska adresa i broj mobitela) i upozorava na moguće prijevare, a Croatia osiguranje obavijestilo je klijente da su im mogli procuriti imena, prezimena i OIB-i. Raiffeisen banka je na gotovo četiri dana onemogućila pristup internetskom i mobilnom bankarstvu iz inozemstva, navodeći unaprjeđenje sustava. Ministar obrane Ivan Anušić potvrdio je da je i MORH bio meta, ali su napadi spriječeni, a ministar Damir Habijan najavio je \"kibernetički štit\" vrijedan 70 milijuna eura. Bivši djelatnik SOA-e Bruno Pavić smatra da iza napada stoje kriminalne skupine motivirane zaradom, a ne strane države.",
+          "zasto": "Ukradeni kontakti i OIB-i koriste se za uvjerljive lažne poruke: banka ni osiguranje nikad neće tražiti lozinku, PIN ni kod iz mTokena.",
+          "izvor": "N1, Index.hr, Jutarnji list, Poslovni dnevnik, Tportal"
+        },
+        {
+          "naslov": "Vlada preslaguje državne tvrtke: spajaju se HAC i Hrvatske ceste",
+          "tekst": "Vlada je na Staru godinu najavila veliko preslagivanje državnih tvrtki: spojit će se Hrvatske autoceste i Hrvatske ceste, osnovat će se novi željeznički holding, a prva na redu bit će Hrvatska zrakoplovna grupa, koja će obuhvatiti Croatia Airlines i zračne luke. SDP tvrdi da Vlada spajanjem u zajednički holding želi gubitke Croatia Airlinesa prebaciti na šest hrvatskih zračnih luka i poručuje da \"zračne luke nisu bankomat\".",
+          "zasto": "Autoceste žive od cestarina, a državne ceste od proračuna i kredita, pa se otvara pitanje hoće li vozači spajanje osjetiti u cijeni ili kvaliteti cesta.",
+          "izvor": "Index.hr, Poslovni dnevnik, Bug"
+        },
+        {
+          "naslov": "Škole mogu produljiti zimske praznike za dva dana",
+          "tekst": "Ministarstvo znanosti, obrazovanja i mladih objavilo je da osnovne i srednje škole mogu odlučiti da 7. i 8. siječnja 2027. budu nenastavni dani, pri čemu moraju paziti da ostvare propisani broj nastavnih dana. Ako škola tako odluči, učenici bi se vratili u klupe 11. siječnja.",
+          "zasto": "Roditelji bi odluku svoje škole trebali provjeriti na vrijeme zbog organizacije čuvanja djece.",
+          "izvor": "Index.hr, N1, Jutarnji list"
+        },
+        {
+          "naslov": "Sinj mora primiti otpad iz Omiša, Bulj prijeti otporom",
+          "tekst": "Trgovački sud u Splitu na Staru godinu je naložio Gradu Sinju i gradonačelniku Miri Bulju da prihvate miješani komunalni otpad iz Omiša na odlagalište Mojanka. Bulj, koji je i saborski zastupnik Mosta, odgovorio je Vladi: \"Možete me zatvoriti, ali Sinj neće biti odlagalište HDZ-ove nesposobnosti\".",
+          "izvor": "N1, Index.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Vlada je kupila stan obitelji Tuđman u Nazorovoj ulici u Zagrebu, u kojem će biti uređen memorijalni muzej Franje Tuđmana, ali cijenu nije objavila. Ministar Anušić najavio je da će prioriteti MORH-a u 2027. biti nabava sustava protuzračne obrane srednjeg dometa i korveta te povećanje materijalnih prava vojnika. Ministarstvo poljoprivrede odgodilo je obvezu elektroničke prijave ulova za sportske i rekreacijske ribolovce s 1. siječnja 2027. na 2029. Documenta upozorava da pred hrvatskim sudovima još nitko nije osuđen za zločine nad civilima u Paljuvu, Pridrazi i Podgradini 1991. Ministarstvo je pojasnilo da se izjava ministra Šipića o \"tri puta više rođene djece\" odnosila na veći porast, a ne na ukupan broj rođenih. U eksplozijama improvizirane pirotehnike na Staru godinu teško su ozlijeđeni 19-godišnjak iz Privlake i 18-godišnjak kod Šibenika. Novac: HZMO potvrđuje da će zbog poreznog rasterećenja oko 541.000 umirovljenika već u siječnju dobiti veće mirovine, a ministar financija Ćorić očekuje da inflacija u 2027. uspori na 2,7 posto.",
+          "izvor": "Jutarnji list, Poslovni dnevnik, Tportal, Index.hr, N1"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "Trump razmatra nove napade na Iran, nafta poskupjela",
+          "tekst": "Američki predsjednik Donald Trump u srijedu navečer sastao se sa svojim timom za nacionalnu sigurnost kako bi razgovarali o sljedećim potezima prema Iranu; američki mediji javljaju da razmatra nastavak velikih vojnih operacija. Cijene nafte nakon tih vijesti skočile su više od 5 posto, a Iran je poručio da je \"napunjen i spreman\" (locked and loaded) i da bi posljedice novog napada mogla osjetiti cijela regija. Istodobno Trump kaže da SAD radi na izvlačenju Amerikanaca zaglavljenih na Kubi nakon američkih napada. Polymarket je objavio da su vlasnici najmanje 61 novootvorenog profila neposredno prije napada na Kubu uložili 17.000 dolara u okladu da će se on dogoditi.",
+          "zasto": "Novi sukob s Iranom mogao bi se brzo preliti na cijene goriva i u Europi.",
+          "izvor": "N1, Tportal, BBC, Jutarnji list"
+        },
+        {
+          "naslov": "Ukrajina: primirje uglavnom drži, Putin poručuje da će pobijediti",
+          "tekst": "Novogodišnji 48-satni prekid vatre između Rusije i Ukrajine uglavnom se poštuje, iako obje strane prijavljuju kršenja; Ukrajina kaže da su prvog dana poginule tri osobe. Strane su razmijenile još zarobljenika. Vladimir Putin u novogodišnjem je obraćanju rekao da je uvjeren u pobjedu u ratu, a Volodimir Zelenski u svojoj je poruci odao počast svima koji održavaju zemlju na životu. Wall Street Journal piše da su se ukrajinski vojnici od 2023. borili i u Sudanu, na strani pobunjeničkih Snaga za brzu potporu (RSF).",
+          "izvor": "BBC, Index.hr, N1, Jutarnji list"
+        },
+        {
+          "naslov": "Lavina u Kašmiru, pad autobusa u Turskoj, oluje u Kaliforniji",
+          "tekst": "U lavini koja je zatrpala selo u indijskom Kašmiru poginulo je najmanje 60 ljudi, a izvlačenje tijela otežava ekstremno vrijeme. U Turskoj je turistički autobus na putu prema Gruziji, gdje su putnici trebali dočekati Novu godinu, sletio 50 metara niz padinu: 23 osobe su poginule, a 25 ih je ozlijeđeno. U južnoj Kaliforniji nevrijeme je donijelo tornado u Los Angelesu, više od 35.000 kućanstava ostalo je bez struje, a Parada ruža prvi je put u povijesti odgođena.",
+          "izvor": "BBC, Index.hr, N1, The Verge"
+        },
+        {
+          "naslov": "Guterres otišao bez nasljednika, Mađarska u šoku zbog ubojstva djevojčice",
+          "tekst": "Mandat Antónija Guterresa na čelu UN-a završio je nakon deset godina, a nasljednik još nije izabran; od organizacije se oprostio sumornom porukom o stanju u svijetu. Emmanuel Macron održao je posljednji novogodišnji govor kao francuski predsjednik i rekao da će o njemu suditi povijest. U Mađarskoj je 56-godišnjak, koji je ranije objavljivao rasističke prijetnje, ubio devetogodišnju romsku djevojčicu; premijer Péter Magyar prekinuo je odmor i najavio temeljitu istragu mogućeg rasističkog motiva. Velika Britanija od 1. siječnja trajno zabranjuje prodaju duhanskih proizvoda svima rođenima 2009. i kasnije.",
+          "izvor": "N1, Tportal, Jutarnji list, Index.hr"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Trump je povisio carine na automobile iz Kanade, što prema stručnjacima može poremetiti sjevernoameričku autoindustriju. Turska se riješila ruskog sustava S-400 i sada od SAD-a traži ukidanje sankcija i borbene avione F-35. Kineski predsjednik Xi Jinping ocijenio je studeni summit s Trumpom i Putinom pozitivnim za globalnu stabilnost. Ulrich Siegmund, prvi AfD-ov pokrajinski premijer, pozvao je ostale njemačke stranke na suradnju. UN javlja da je 2026. na Zapadnoj obali srušeno rekordnih 1680 palestinskih objekata. U napadu dronom na hotel u Sudanu ubijen je snimatelj Al Jazeere. U 84. godini umrla je Štefka Kučan, supruga prvog predsjednika samostalne Slovenije Milana Kučana.",
+          "izvor": "BBC, Index.hr, N1, Jutarnji list"
+        }
+      ]
+    },
+    {
+      "naziv": "Zagreb i Sesvete",
+      "clanci": [
+        {
+          "naslov": "Zagreb: kreću četiri velike investicije u vodoopskrbu i odvodnju",
+          "tekst": "U sklopu Projekta Zagreb kreću četiri velike investicije u sustav vodoopskrbe i odvodnje te u pročišćavanje otpadnih voda, koje obuhvaćaju obnovu i proširenje mreže.",
+          "zasto": "Veliki komunalni radovi obično znače i privremena zatvaranja ulica, pa vrijedi pratiti gdje će se kopati.",
+          "izvor": "N1"
+        },
+        {
+          "naslov": "Zagreb: u Dubravi kažnjen zbog prodaje 1200 petardi iz prtljažnika",
+          "tekst": "Općinski prekršajni sud u Zagrebu kaznio je 24-godišnjaka sa 3050 eura jer je na parkiralištu u Fočanskoj ulici u Dubravi iz prtljažnika prodavao pirotehniku; policija je zaplijenila 1200 petardi i 13 vatrometnih kutija.",
+          "izvor": "N1, Index.hr, Jutarnji list"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "Napadi na banke šire se regijom: talijanske banke gase aplikacije na 85 sati",
+          "tekst": "Klijenti više talijanskih banaka od četvrtka u 18 sati do ponedjeljka 4. siječnja u 7 sati ne mogu koristiti bankovne aplikacije ni internetsko bankarstvo, zbog kibernetičkih napada. U Sloveniji je nakon Deželne banke Slovenije i Hranilnice Lon napad potvrdila i podružnica austrijske BKS Bank, koja tvrdi da su novac i lozinke sigurni. Francuska agencija za izdavanje osobnih dokumenata obustavila je rad nakon proboja podataka, a američka savezna država Virginia proglasila je izvanredno stanje zbog napada na državne službe potpomognutih umjetnom inteligencijom. Anthropic je potvrdio da je bio meta neuspjelih napada u isto vrijeme kad su hakeri provalili u Google i ukrali kôd dvaju modela Gemini. Južnokorejska obavještajna služba procjenjuje da su sjevernokorejski hakeri ove godine ukrali 1,5 milijardi eura više nego lani.",
+          "zasto": "Napadi na Hrvatsku dio su šireg europskog vala, pa je oprez s porukama i pozivima \"iz banke\" ovih dana posebno važan.",
+          "izvor": "Jutarnji list, Bug, BleepingComputer"
+        },
+        {
+          "naslov": "AI: spor oko Groka i Claudea, Grok 5 i golemi otvoreni model",
+          "tekst": "SpaceX je ukinuo pristup Claudeu nakon Anthropicovih pritužbi da su inženjeri SpaceX-a Claudeom neovlašteno trenirali model Grok; spor je brzo riješen, a ugovor o suradnji vrijedan 120,5 milijardi dolara zasad ostaje na snazi. Među najpopularnijim temama na Hacker Newsu su najava modela Grok 5 i River-1-Base, model otvorenih težina s 2,66 bilijuna parametara. Najviše bodova skupio je blog koji tvrdi da desktop aplikacija ChatGPT-a šalje lokalni kôd i kad su treniranje i analitika isključeni; OpenAI se na to zasad nije očitovao u našim izvorima. Bug piše da se europske tvrtke zbog pada povjerenja u američke dobavljače sve više okreću francuskom Mistralu i kineskim otvorenim modelima.",
+          "zasto": "O privatnosti koda u AI alatima intenzivno raspravlja IT zajednica; tko radi s povjerljivim kodom, neka provjeri postavke svojih alata.",
+          "izvor": "Bug, Hacker News"
+        },
+        {
+          "naslov": "Podatkovni centri u orbiti i Europa: milijarde za AI infrastrukturu",
+          "tekst": "Američka regulatorna agencija FCC odobrila je tvrtki Starcloud postavljanje do 88.000 podatkovnih centara u niskoj Zemljinoj orbiti. SpaceX traži dozvolu za Lunarlink, mrežu od 605 satelita između Zemlje i Mjeseca, pri čemu bi dotrajale satelite rušio na Mjesečevu površinu. EU želi za umjetnu inteligenciju mobilizirati više od 30 milijardi eura: za podatkovne centre pripremio je 10 milijardi, s ciljem da privuče najmanje 20 milijardi privatnih ulaganja, a stiglo je prvih pet ponuda. Huawei očekuje rekordnih više od 150 milijardi dolara prihoda u 2026.; ove je godine isporučio više od milijun AI čipova serije Ascend.",
+          "izvor": "Index.hr, Bug, Poslovni dnevnik"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Ranjivost u uređivaču teksta Vim na Linuxu i macOS-u omogućuje izvršavanje naredbi već pri otvaranju posebno pripremljene datoteke, pa vrijedi ažurirati. Tvrtka Vail Resorts potvrdila je curenje e-mail adresa gotovo 9 milijuna gostiju, a Zoho proboj nakon što su hakeri socijalnim inženjeringom preuzeli račune dvoje zaposlenika. Anonimni istraživač na GitHub je učitao 100 GB koda s više od 18 milijuna redaka, tvrdeći da je formalizirao dokaze nekoliko velikih matematičkih pretpostavki. Samsung bi novu seriju Galaxy S27 trebao predstaviti 17. veljače. NASA-ina letjelica OSIRIS-APEX promatrala je Zemlju kao da je daleki egzoplanet, kako bi pomogla u potrazi za nastanjivim svjetovima.",
+          "izvor": "BleepingComputer, Bug, Space.com"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Pojam dana – vjerodajnica: u e-Građanima vjerodajnica je elektronički \"ključ\" kojim dokazujete tko ste kad se prijavljujete u državne usluge. To može biti eOsobna iskaznica s čitačem ili mobitelom, mToken vaše banke ili neka druga odobrena vjerodajnica. Vjerodajnice imaju različite razine sigurnosti, a za osjetljivije usluge traži se viša razina. Kad jedna ne radi, kao ovih dana mTokeni nekih banaka zbog kibernetičkih napada, u sustav se može ući drugom vjerodajnicom iste ili više razine."
+  }
+}

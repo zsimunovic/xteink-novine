@@ -1,48 +1,4 @@
-D|2026-12-31
-C|2026-12-01-01
-K|jezik
-P|Buenas noches
-O|Laku noć / Dobra večer (kasno navečer)
-E|Buenas noches, hasta mañana. – Laku noć, do sutra.
-C|2026-12-01-02
-K|jezik
-P|Mucho gusto [mučo gusto]
-O|Drago mi je (pri upoznavanju)
-E|Me llamo Marko. Mucho gusto. – Zovem se Marko. Drago mi je.
-C|2026-12-01-03
-K|jezik
-P|¿De dónde eres?
-O|Odakle si?
-E|¿De dónde eres? – Soy de Croacia. – Odakle si? – Iz Hrvatske sam.
-C|2026-12-01-04
-K|jezik
-P|Kako se na španjolskom kaže "Dobro jutro"?
-O|Buenos días
-E|Buenos días, ¿qué tal? – Dobro jutro, kako si?
-C|2026-12-01-05
-K|ai
-P|Što je predtreniranje (pretraining) jezičnog modela?
-O|Prva i najskuplja faza učenja: model na golemoj količini teksta uči predviđati sljedeći token. Nakon toga slijedi dodatno učenje za korisno i sigurno ponašanje.
-C|2026-12-01-06
-K|ai
-P|Što su "težine" (weights) AI modela?
-O|Brojčani parametri naučeni tijekom treniranja; u njima je zapisano sve što model zna. Tko ih ukrade, ima kopiju modela.
-C|2026-12-01-07
-K|znanje
-P|Zašto je krv hobotnice plava?
-O|Kisik prenosi hemocijanin, bjelančevina s bakrom, a ne hemoglobin sa željezom kao kod ljudi.
-C|2026-12-01-08
-K|znanje
-P|Koliki je cilj inflacije Europske središnje banke?
-O|2 posto godišnje u srednjem roku.
-C|2026-12-01-09
-K|vijesti
-P|Na koliko je zatvora Sarkozy osuđen u žalbenom postupku za libijski novac?
-O|Na pet godina zatvora, 100.000 eura kazne i pet godina zabrane kandidiranja; žali se Kasacijskom sudu.
-C|2026-12-01-10
-K|vijesti
-P|Zašto je Anthropic odgodio predtreniranje sljedećeg modela?
-O|Da poboljša zaštitu težina modela i rad na usklađivanju (alignmentu); odgoda je najmanje šest tjedana, do siječnja.
+D|2027-01-01
 C|2026-12-02-01
 K|jezik
 P|Hasta luego [asta luego]
@@ -1319,3 +1275,47 @@ C|2026-12-31-10
 K|vijesti
 P|Što Snapchat mora uvesti nagodbom s američkim državama (prosinac 2026.)?
 O|Dnevno ograničenje od 90 minuta i noćna ograničenja za tinejdžere; plaća do 500 milijuna dolara.
+C|2027-01-01-01
+K|jezik
+P|el café [el kafe]
+O|kava
+E|Un café con leche, por favor. – Jednu kavu s mlijekom, molim.
+C|2027-01-01-02
+K|jezik
+P|la manzana [la mansana]
+O|jabuka
+E|Como una manzana al día. – Jedem jednu jabuku na dan.
+C|2027-01-01-03
+K|jezik
+P|el arroz [el aros]
+O|riža
+E|Me gusta el arroz con pollo. – Volim rižu s piletinom.
+C|2027-01-01-04
+K|jezik
+P|Kako se na španjolskom kaže "mlijeko"?
+O|la leche [la leče]
+E|Los niños beben leche. – Djeca piju mlijeko.
+C|2027-01-01-05
+K|ai
+P|Što su parametri (težine) AI modela?
+O|Brojevi unutar neuronske mreže koji se podešavaju tijekom treniranja; o njima ovisi što model 'zna'. Veliki modeli imaju stotine milijardi ili više.
+C|2027-01-01-06
+K|ai
+P|Što je niska Zemljina orbita (LEO)?
+O|Orbita do otprilike 2000 km visine; u njoj su npr. Međunarodna svemirska postaja i Starlink sateliti, a krug oko Zemlje traje oko 90–120 minuta.
+C|2027-01-01-07
+K|znanje
+P|Tko je uveo 1. siječnja kao početak godine?
+O|Julije Cezar, julijanskim kalendarom koji je stupio na snagu 45. pr. Kr.; prijelazna 46. pr. Kr. zato je imala 445 dana.
+C|2027-01-01-08
+K|znanje
+P|Koliko traje mandat glavnog tajnika UN-a i tko ga bira?
+O|Pet godina, uz mogućnost ponovnog izbora; bira ga Opća skupština na preporuku Vijeća sigurnosti.
+C|2027-01-01-09
+K|vijesti
+P|Koliko smije stajati taksi vožnja od 10 km i 20 minuta od 1. 1. 2027.?
+O|Najviše 45 eura (20 km i 30 minuta najviše 75 eura); pravila vrijede i za Uber i Bolt, a dodatne naknade su zabranjene.
+C|2027-01-01-10
+K|vijesti
+P|Koje državne tvrtke Vlada najavljuje spojiti (prosinac 2026.)?
+O|HAC i Hrvatske ceste; uz to novi željeznički holding te Hrvatsku zrakoplovnu grupu s Croatia Airlinesom i zračnim lukama.

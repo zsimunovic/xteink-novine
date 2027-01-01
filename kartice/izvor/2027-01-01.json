@@ -1,0 +1,15 @@
+{
+ "datum": "2027-01-01",
+ "kartice": [
+  {"kat": "jezik", "tema": "hrana i piće", "prednja": "el café [el kafe]", "odgovor": "kava", "primjer": "Un café con leche, por favor. – Jednu kavu s mlijekom, molim."},
+  {"kat": "jezik", "tema": "hrana i piće", "prednja": "la manzana [la mansana]", "odgovor": "jabuka", "primjer": "Como una manzana al día. – Jedem jednu jabuku na dan."},
+  {"kat": "jezik", "tema": "hrana i piće", "prednja": "el arroz [el aros]", "odgovor": "riža", "primjer": "Me gusta el arroz con pollo. – Volim rižu s piletinom."},
+  {"kat": "jezik", "tema": "hrana i piće", "prednja": "Kako se na španjolskom kaže \"mlijeko\"?", "odgovor": "la leche [la leče]", "primjer": "Los niños beben leche. – Djeca piju mlijeko."},
+  {"kat": "ai", "prednja": "Što su parametri (težine) AI modela?", "odgovor": "Brojevi unutar neuronske mreže koji se podešavaju tijekom treniranja; o njima ovisi što model 'zna'. Veliki modeli imaju stotine milijardi ili više."},
+  {"kat": "ai", "prednja": "Što je niska Zemljina orbita (LEO)?", "odgovor": "Orbita do otprilike 2000 km visine; u njoj su npr. Međunarodna svemirska postaja i Starlink sateliti, a krug oko Zemlje traje oko 90–120 minuta."},
+  {"kat": "znanje", "prednja": "Tko je uveo 1. siječnja kao početak godine?", "odgovor": "Julije Cezar, julijanskim kalendarom koji je stupio na snagu 45. pr. Kr.; prijelazna 46. pr. Kr. zato je imala 445 dana."},
+  {"kat": "znanje", "prednja": "Koliko traje mandat glavnog tajnika UN-a i tko ga bira?", "odgovor": "Pet godina, uz mogućnost ponovnog izbora; bira ga Opća skupština na preporuku Vijeća sigurnosti."},
+  {"kat": "vijesti", "prednja": "Koliko smije stajati taksi vožnja od 10 km i 20 minuta od 1. 1. 2027.?", "odgovor": "Najviše 45 eura (20 km i 30 minuta najviše 75 eura); pravila vrijede i za Uber i Bolt, a dodatne naknade su zabranjene."},
+  {"kat": "vijesti", "prednja": "Koje državne tvrtke Vlada najavljuje spojiti (prosinac 2026.)?", "odgovor": "HAC i Hrvatske ceste; uz to novi željeznički holding te Hrvatsku zrakoplovnu grupu s Croatia Airlinesom i zračnim lukama."}
+ ]
+}
