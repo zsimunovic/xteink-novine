@@ -1,0 +1,15 @@
+{
+ "datum": "2027-01-02",
+ "kartice": [
+  {"kat": "jezik", "tema": "hrana i piće", "prednja": "la cerveza [la servesa]", "odgovor": "pivo", "primjer": "Una cerveza fría, por favor. – Jedno hladno pivo, molim."},
+  {"kat": "jezik", "tema": "hrana i piće", "prednja": "el pollo [el pojo]", "odgovor": "piletina; pile", "primjer": "Hoy comemos pollo con patatas. – Danas jedemo piletinu s krumpirom."},
+  {"kat": "jezik", "tema": "hrana i piće", "prednja": "el zumo [el sumo]", "odgovor": "sok (u Španjolskoj; u Latinskoj Americi el jugo [el hugo])", "primjer": "Quiero un zumo de naranja. – Želim sok od naranče."},
+  {"kat": "jezik", "tema": "hrana i piće", "prednja": "Kako se na španjolskom kaže \"sir\"?", "odgovor": "el queso [el keso]", "primjer": "El queso es de Francia. – Sir je iz Francuske."},
+  {"kat": "ai", "prednja": "Što je NFC?", "odgovor": "Near Field Communication: bežična veza dometa nekoliko centimetara kojom rade beskontaktne kartice, plaćanje mobitelom i neke propusnice."},
+  {"kat": "ai", "prednja": "Zašto napadači kradu kolačiće sesije (session cookies)?", "odgovor": "Kolačić sesije dokazuje da ste već prijavljeni, pa s ukradenim kolačićem napadač ulazi u račun bez lozinke i dvofaktorske potvrde."},
+  {"kat": "znanje", "prednja": "Tko je i kada otkrio Ceres, prvo poznato tijelo u asteroidnom pojasu?", "odgovor": "Talijanski astronom Giuseppe Piazzi u Palermu, 1. siječnja 1801.; Ceres je danas svrstan u patuljaste planete."},
+  {"kat": "znanje", "prednja": "Koji je drugi najveći grad Irana?", "odgovor": "Mašhad (Mešhed) na sjeveroistoku zemlje; u njemu je svetište imama Reze, najvažnije šijitsko hodočasničko mjesto u Iranu."},
+  {"kat": "vijesti", "prednja": "Koja je članica EU-a prva zabranila društvene mreže djeci mlađoj od 15 godina?", "odgovor": "Grčka, od 1. siječnja 2027."},
+  {"kat": "vijesti", "prednja": "Zašto se na farmi u Brodskom Stupniku usmrćuje oko 80.000 purana?", "odgovor": "Zbog potvrđene ptičje gripe na Vindonovoj farmi (siječanj 2027.); farma je zatvorena, a meso povučeno iz trgovina."}
+ ]
+}

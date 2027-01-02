@@ -1,48 +1,4 @@
-D|2027-01-01
-C|2026-12-02-01
-K|jezik
-P|Hasta luego [asta luego]
-O|Vidimo se / Do viđenja (uskoro)
-E|Me voy a casa. ¡Hasta luego! – Idem kući. Vidimo se!
-C|2026-12-02-02
-K|jezik
-P|¿Cómo estás?
-O|Kako si? (odgovor: Estoy bien – Dobro sam)
-E|¿Cómo estás? – Estoy bien, gracias. – Kako si? – Dobro sam, hvala.
-C|2026-12-02-03
-K|jezik
-P|Encantado / Encantada
-O|Drago mi je (muškarac kaže encantado, žena encantada)
-E|Soy Ana. Encantada. – Ja sam Ana. Drago mi je.
-C|2026-12-02-04
-K|jezik
-P|Kako se na španjolskom kaže "Kako se zoveš?"
-O|¿Cómo te llamas?
-E|Hola, ¿cómo te llamas? – Bok, kako se zoveš?
-C|2026-12-02-05
-K|ai
-P|Što je model otvorenih težina (open-weight)?
-O|AI model čije su težine javno objavljene, pa ga svatko može preuzeti, pokretati na svom računalu i dodatno trenirati.
-C|2026-12-02-06
-K|ai
-P|Što znači ocjena ranjivosti CVSS 9,8?
-O|CVSS ocjenjuje ozbiljnost sigurnosnih propusta od 0 do 10; 9,0 i više je kritično, obično napad na daljinu bez prijave.
-C|2026-12-02-07
-K|znanje
-P|Kada počinje meteorološka (klimatološka) zima?
-O|1. prosinca; traje do kraja veljače. Astronomska zima počinje oko 21. prosinca, sa zimskim solsticijem.
-C|2026-12-02-08
-K|znanje
-P|Na kojoj rijeci leži estonski grad Narva?
-O|Na rijeci Narvi, koja je granica Estonije i Rusije; preko rijeke je ruski Ivangorod.
-C|2026-12-02-09
-K|vijesti
-P|Koliki manjak predviđa proračun RH za 2027.?
-O|4,18 milijardi eura; Sabor ga je izglasao 1. prosinca 2026. s 82 glasa za i 63 protiv.
-C|2026-12-02-10
-K|vijesti
-P|Kolika je bila inflacija u eurozoni u studenome 2026. (prva procjena)?
-O|3,7 posto, nakon 4,0 posto u listopadu; temeljna inflacija 2,4 posto.
+D|2027-01-02
 C|2026-12-03-01
 K|jezik
 P|Buenas tardes
@@ -1319,3 +1275,47 @@ C|2027-01-01-10
 K|vijesti
 P|Koje državne tvrtke Vlada najavljuje spojiti (prosinac 2026.)?
 O|HAC i Hrvatske ceste; uz to novi željeznički holding te Hrvatsku zrakoplovnu grupu s Croatia Airlinesom i zračnim lukama.
+C|2027-01-02-01
+K|jezik
+P|la cerveza [la servesa]
+O|pivo
+E|Una cerveza fría, por favor. – Jedno hladno pivo, molim.
+C|2027-01-02-02
+K|jezik
+P|el pollo [el pojo]
+O|piletina; pile
+E|Hoy comemos pollo con patatas. – Danas jedemo piletinu s krumpirom.
+C|2027-01-02-03
+K|jezik
+P|el zumo [el sumo]
+O|sok (u Španjolskoj; u Latinskoj Americi el jugo [el hugo])
+E|Quiero un zumo de naranja. – Želim sok od naranče.
+C|2027-01-02-04
+K|jezik
+P|Kako se na španjolskom kaže "sir"?
+O|el queso [el keso]
+E|El queso es de Francia. – Sir je iz Francuske.
+C|2027-01-02-05
+K|ai
+P|Što je NFC?
+O|Near Field Communication: bežična veza dometa nekoliko centimetara kojom rade beskontaktne kartice, plaćanje mobitelom i neke propusnice.
+C|2027-01-02-06
+K|ai
+P|Zašto napadači kradu kolačiće sesije (session cookies)?
+O|Kolačić sesije dokazuje da ste već prijavljeni, pa s ukradenim kolačićem napadač ulazi u račun bez lozinke i dvofaktorske potvrde.
+C|2027-01-02-07
+K|znanje
+P|Tko je i kada otkrio Ceres, prvo poznato tijelo u asteroidnom pojasu?
+O|Talijanski astronom Giuseppe Piazzi u Palermu, 1. siječnja 1801.; Ceres je danas svrstan u patuljaste planete.
+C|2027-01-02-08
+K|znanje
+P|Koji je drugi najveći grad Irana?
+O|Mašhad (Mešhed) na sjeveroistoku zemlje; u njemu je svetište imama Reze, najvažnije šijitsko hodočasničko mjesto u Iranu.
+C|2027-01-02-09
+K|vijesti
+P|Koja je članica EU-a prva zabranila društvene mreže djeci mlađoj od 15 godina?
+O|Grčka, od 1. siječnja 2027.
+C|2027-01-02-10
+K|vijesti
+P|Zašto se na farmi u Brodskom Stupniku usmrćuje oko 80.000 purana?
+O|Zbog potvrđene ptičje gripe na Vindonovoj farmi (siječanj 2027.); farma je zatvorena, a meso povučeno iz trgovina.

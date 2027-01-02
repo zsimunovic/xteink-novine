@@ -1,0 +1,130 @@
+{
+  "datum": "2027-01-02",
+  "naslov": "Jutarnji pregled",
+  "razdoblje": "Vijesti od 1. siječnja 2027.",
+  "vrijeme": "Zagreb danas: 1–11 °C, kiša cijeli dan (oko 39 mm) i vjetar s udarima do 76 km/h uz žuto upozorenje do večeri, a od 20 sati kiša prelazi u snijeg uz žuto upozorenje za snijeg i led do nedjelje u podne. Idućih dana osjetno hladnije: ned 2/5 °C, kiša; pon 1/5 °C, oblačno; uto 1/3 °C, slaba kiša.",
+  "ukratko": [
+    "SAD i Izrael pokrenuli su novi val napada na Iran, prvi put u ovom sukobu upotrijebljena je i \"majka svih bombi\", a Iran je uzvratio projektilima na Izrael.",
+    "Fina potvrđuje da su hakeri sa servisa Info.BIZ preuzeli imena i OIB-e korisnika; lozinke nisu kompromitirane.",
+    "Zbog ptičje gripe na farmi u Brodskom Stupniku usmrtit će se oko 80.000 purana, a dio mesa povučen je iz trgovina.",
+    "Nakon neobično toplog početka godine stiže zahlađenje: u Zagrebu večeras kiša prelazi u snijeg.",
+    "Od 1. siječnja na snazi je zabrana uvoza ruskog LNG-a u EU, a Grčka je prva članica Unije koja djeci mlađoj od 15 godina zabranjuje društvene mreže."
+  ],
+  "rubrike": [
+    {
+      "naziv": "Hrvatska",
+      "clanci": [
+        {
+          "naslov": "Hakirana i Fina: ukradena imena i OIB-i korisnika servisa Info.BIZ",
+          "tekst": "Financijska agencija obavijestila je korisnike internetskog servisa Fina Info.BIZ o sigurnosnom incidentu otkrivenom 29. prosinca 2026.: neovlašteno su preuzeti osobni i poslovni podaci, među njima imena i OIB-i, ali lozinke nisu kompromitirane, a obaviještena je i Agencija za zaštitu osobnih podataka (AZOP). Broj pogođenih korisnika još nije poznat. Prema Bugu, to je drugi sigurnosni incident u Fini u prosincu. Online usluge i internetska stranica Croatia osiguranja u petak su bile nedostupne ili otežano dostupne, no iz tvrtke poručuju da nije riječ o novom incidentu. U posljednjih desetak dana u Hrvatskoj je potvrđena serija napada i neovlaštenih pristupa sustavima banaka, trgovačkih lanaca i državnih servisa.",
+          "zasto": "Ime i OIB u rukama prevaranata olakšavaju uvjerljive lažne poruke i pozive, pa je oprez s porukama \"iz Fine\" ili \"iz banke\" i dalje nužan.",
+          "izvor": "N1, Index.hr, Bug, Poslovni dnevnik"
+        },
+        {
+          "naslov": "Ptičja gripa: zatvorena farma u Brodskom Stupniku, usmrtit će se 80.000 purana",
+          "tekst": "Na Vindonovoj farmi u Brodskom Stupniku u Brodsko-posavskoj županiji potvrđena je ptičja gripa, pa će biti usmrćeno oko 80.000 purana. Farma je zatvorena, a meso je povučeno iz trgovina.",
+          "zasto": "Povlačenje mesa znači da kupci trebaju pratiti obavijesti trgovina o proizvodima koji se vraćaju.",
+          "izvor": "N1"
+        },
+        {
+          "naslov": "Pelješki most: objavljene slike pukotina na pilonu",
+          "tekst": "Index je objavio dosad neviđene fotografije pukotina na Pelješkom mostu. Prema pisanju portala, kad su kineski radnici skinuli prvu oplatu s pilona mosta, beton je već bio ispucao, a portal postavlja pitanje kako je za to izdana dozvola.",
+          "zasto": "Pelješki most je najveći infrastrukturni projekt u Hrvatskoj posljednjih godina, pa pitanje kvalitete gradnje ima širok javni značaj.",
+          "izvor": "Index.hr"
+        },
+        {
+          "naslov": "Što se mijenja od 1. siječnja: dopunsko, bankomati i staž za studente",
+          "tekst": "Od 1. siječnja vrijede viši prihodovni cenzusi za pravo na dopunsko zdravstveno osiguranje na teret državnog proračuna. Korisnici paketa besplatnih bankovnih usluga sada zakonski imaju pravo na dva besplatna podizanja mjesečno na bankomatima drugih banaka, ali ne na Euronetovim; paket je dosad ugovorilo gotovo 118.000 građana, a ostali ga moraju sami zatražiti. Prema nacrtu izmjena Zakona o mirovinskom osiguranju, studentima koji rade preko studentskog servisa od idućeg bi se ljeta priznavalo do dvije godine dodatnog staža, što bi im mirovinu povećalo za oko šest posto. Austrijska godišnja vinjeta od 1. siječnja stoji 108,90 eura i postoji samo u digitalnom obliku.",
+          "izvor": "Index.hr, Bug, Jutarnji list"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "U novogodišnjoj noći centri 112 zaprimili su osam dojava o maloljetnicima ozlijeđenima pirotehnikom, a požara je bilo dvostruko više nego lani. Petnaestogodišnji dječak iz Hrvatske umro je na skijalištu Jahorina kod Sarajeva; uzrok smrti još se utvrđuje. U splitskom rodilištu 2026. rođeno je rekordnih 4373 djece, 277 više nego godinu ranije, a i u više drugih rodilišta broj poroda je rastao. Roditelji njegovatelji i na Novu godinu prosvjedovali su na Markovu trgu tražeći pravo na bolovanje i zamjensku skrb za djecu. Nepoznati počinitelj u novogodišnjoj je noći ispalio više hitaca u prozor spavaće sobe kuće u Ivanovu Polju kod Daruvara dok je 68-godišnji vlasnik bio unutra; nitko nije ozlijeđen. Jadrolinija naručuje nove brodove vrijedne 200 milijuna eura, a posao dobivaju hrvatska brodogradilišta.",
+          "izvor": "N1, Index.hr, Tportal, Poslovni dnevnik"
+        }
+      ]
+    },
+    {
+      "naziv": "Svijet",
+      "clanci": [
+        {
+          "naslov": "SAD i Izrael silovito napali Iran, Teheran uzvratio projektilima",
+          "tekst": "SAD i Izrael u noći s petka na subotu pokrenuli su novi veliki val napada na Iran, a Donald Trump je na Truth Socialu potvrdio da iza napada stoje Sjedinjene Države i ocijenio ih vrlo uspješnima. Prema CNN-u, SAD je prvi put u ovom sukobu upotrijebio bombu GBU-43/B, poznatu kao \"majka svih bombi\", tešku gotovo deset tona. Portal Axios, pozivajući se na tri izvora, javlja da je Izrael pokušao ubiti iranskog vrhovnog vođu Modžtabu Hameneija u Mašhadu, a Tportal piše da je ubijen jedan visoki savjetnik vrhovnog vođe. Iran je uzvratio raketama na Izrael, eksplozije su se čule od Teherana i Bagdada do Tel Aviva i Dubaija, protuzračnu obranu aktivirali su UAE, Kuvajt i Jordan, a iz Iraka stižu prve potvrde o poginulima. Američki demokrati, koji u nedjelju preuzimaju kontrolu nad oba doma Kongresa, oštro su osudili napade i poručili da će okončati rat; Velika Britanija povukla je osoblje iz Irana, a britanske baze nisu korištene.",
+          "zasto": "Nova eskalacija na Bliskom istoku već je podigla cijene nafte, što se brzo može preliti na cijene goriva i u Hrvatskoj.",
+          "izvor": "Index.hr, Tportal, Jutarnji list, BBC"
+        },
+        {
+          "naslov": "Kuba: dronovi su bili obrambeni, ni američki obavještajci ne vide prijetnju",
+          "tekst": "Kuba tvrdi da su dronovi iz vojno-industrijskog kompleksa kod havanske luke, koji su američke snage bombardirale u ponedjeljak, bili namijenjeni isključivo obrani; voditelj kompleksa kaže da je u njemu bilo do 30 letećih i 50 pomorskih dronova. Sky News piše da američke obavještajne agencije prije napada nisu procijenile da kubanski dronovi predstavljaju neposrednu prijetnju. Trump ipak ne isključuje slanje kopnenih snaga na Kubu, a administraciji je naložio da ispita kazneni progon osoba i organizacija koje podržavaju kubansku vladu prema rijetko korištenom antikomunističkom zakonu iz 1954.",
+          "izvor": "BBC, Index.hr, N1"
+        },
+        {
+          "naslov": "Nova godina donosi nova pravila: EU bez ruskog LNG-a, Grčka zabranila mreže djeci",
+          "tekst": "Od 1. siječnja na snazi je zabrana EU-a na uvoz ruskog ukapljenog plina (LNG), dio nastojanja da se Moskvi uskrate prihodi. Predsjedanje Vijećem EU-a od Irske je preuzela Litva, koja obranu i sigurnost stavlja na prvo mjesto. Grčka je postala prva članica EU-a koja djeci mlađoj od 15 godina zabranjuje korištenje društvenih mreža. SAD je službeno napustio UNESCO, treći put u povijesti, a na snagu je stupio i američki zakon koji kineskim proizvođačima automobila zabranjuje američko tržište do 2042.; Peking je najavio protumjere.",
+          "zasto": "Zabrana ruskog LNG-a i grčki primjer zabrane mreža za djecu mogli bi utjecati na cijene energije i na raspravu o sličnim pravilima u drugim članicama, pa i u Hrvatskoj.",
+          "izvor": "N1, Index.hr, Bug"
+        },
+        {
+          "naslov": "Lavina u Kašmiru, oluja u Francuskoj, MERS u Kini",
+          "tekst": "U indijskom Kašmiru broj poginulih u lavini koja je selo zatrpala s više od četiri metra snijega porastao je na najmanje 65, a obilan snijeg otežava spašavanje. Oluja Éric donijela je Francuskoj vjetar do 140 km/h: oko 52.000 kućanstava ostalo je bez struje, otkazani su vlakovi, a na jugozapadu je proglašeno crveno upozorenje zbog poplava. Kina je zabilježila prve slučajeve bliskoistočnog respiratornog sindroma (MERS) od 2015., jedna je osoba umrla, a Svjetska zdravstvena organizacija istražuje je li se virus proširio. U Njemačkoj su tijekom dočeka dvije osobe poginule od pirotehnike, a u Crans-Montani obilježena je godišnjica požara u baru u kojem je poginula 41 osoba.",
+          "izvor": "BBC, Index.hr, N1, Jutarnji list, Tportal"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "U Bangladešu je najmanje šestero ljudi poginulo kad su sigurnosne snage otvorile vatru na pristaše prognane bivše premijerke Šeik Hasine. U izraelskim napadima u Gazi ubijeno je 20 Palestinaca, javljaju liječnici i svjedoci. Volodimir Zelenski službeno je razriješio Valerija Zalužnog dužnosti veleposlanika i poručio da bi Ukrajina pomogla baltičkim i drugim europskim zemljama ako ih Rusija napadne. U eksploziji kamiona u njujorškoj četvrti East Village ozlijeđeno je osam ljudi, a vlasti kažu da je riječ o nesreći. Ruski dirigent Tugan Sohijev ravnao je bečkim Novogodišnjim koncertom unatoč bojkotu nekoliko europskih televizija.",
+          "izvor": "Tportal, BBC, N1, Index.hr"
+        }
+      ]
+    },
+    {
+      "naziv": "Zagreb i Sesvete",
+      "clanci": [
+        {
+          "naslov": "Zagreb: Topnička vojarna u Vlaškoj postaje školski kompleks od 35 milijuna eura",
+          "tekst": "Grad Zagreb kompleks nekadašnje Topničke vojarne i Vojne bolnice u Vlaškoj ulici 87 namjerava pretvoriti u veliki školski centar u projektu vrijednom 35 milijuna eura. Sedam zgrada bit će srušeno, obnovit će se dijelovi gotovo dva stoljeća stare vojarne, a ispod zemlje gradit će se garaža i sklonište za 400 ljudi.",
+          "izvor": "Jutarnji list"
+        },
+        {
+          "naslov": "Zagreb: uhićen osumnjičeni za ubojstvo beskućnika na Glavnom kolodvoru",
+          "tekst": "Zagrebačka policija uhitila je 44-godišnjaka osumnjičenog da je u napuštenom vagonu na Glavnom kolodvoru na spavanju ubio 59-godišnjeg beskućnika. Prema policijskoj istrazi, povod je bio sukob dvojice muškaraca koji su ilegalno boravili u istom vagonu.",
+          "izvor": "N1, Index.hr, Jutarnji list"
+        },
+        {
+          "naslov": "Zagreb: ukratko",
+          "tekst": "Na Aveniji Dubrovnik kod Savskog gaja automobil je u petak udario u stup i završio na boku; vatrogasci su izvukli ozlijeđenog vozača, a promet se neko vrijeme odvijao jednim trakom. Grad je naručio analizu parkirališnih kapaciteta, ali u terenska istraživanja prvotno nije uključio samo središte grada, gdje je posljednjih godina mijenjao režim naplate. Zagrebački vatrogasci u novogodišnjoj su noći gasili požare stana, automobila i garaže.",
+          "izvor": "N1, Index.hr, Jutarnji list"
+        }
+      ]
+    },
+    {
+      "naziv": "Tehnologija i AI",
+      "clanci": [
+        {
+          "naslov": "Privatnost AI alata: Anthropic priznao slanje podataka, Codex pod povećalom",
+          "tekst": "Anthropic je priznao da je više od dvije godine \"nenamjerno\" slao naslove razgovora u Claudeu i podatke o lokaciji platformi za sprječavanje prijevara Sift, uz objašnjenje da \"Siftu ti podaci ne trebaju i nismo ih trebali slati\". Najpopularnija tema dana na Hacker Newsu (972 boda) prijava je na GitHubu prema kojoj desktop aplikacija OpenAI-jeva alata za programiranje Codex šalje izmjene koda (Git diffove) u analitiku i kad je analitika isključena; OpenAI se na to u našim izvorima nije očitovao. Među popularnim raspravama su i pitanja kako izbjeći vezanost uz jednog AI dobavljača te činjenica da se e-mail adresa Anthropicova računa ne može promijeniti.",
+          "zasto": "O tome što AI alati šalju s računala korisnika intenzivno raspravlja IT zajednica; tko radi s povjerljivim kodom, neka provjeri postavke i uvjete korištenja.",
+          "izvor": "The Verge, Hacker News"
+        },
+        {
+          "naslov": "Sigurnost: napad na iPhone preko Safarija, curenje snimki s Plauda",
+          "tekst": "Novi alat za napad nazvan \"d0wnp0ur\" postavlja se na hakirane web stranice i cilja iPhone sa starijim verzijama iOS-a 27 kako bi ukrao kolačiće sesije i preuzeo korisničke račune; Apple je propust ispravio u iOS-u 27.3. Plaud, proizvođač popularnih AI diktafona, objavio je da je haker možda pristupio snimkama, transkripcijama i AI sažecima korisnika. Kriptomjenjačnica Coinbase tijekom blagdana izgubila je u hakerskom napadu oko 86,4 milijuna dolara, piše Wall Street Journal. Njemačka policija raspisala je tjeralice za pet ruskih državljana osumnjičenih za pripadnost proruskoj hakerskoj skupini NoName057(16), koja je preuzela odgovornost za napad na rashladne uređaje u europskim supermarketima.",
+          "zasto": "Ako imate iPhone, provjerite je li ažuriran na iOS 27.3 ili noviji.",
+          "izvor": "BleepingComputer, Index.hr, The Verge, Jutarnji list"
+        },
+        {
+          "naslov": "Kako to radi: beskontaktno plaćanje",
+          "tekst": "Kad karticu ili mobitel prislonite na terminal, razgovaraju preko NFC-a, radioveze vrlo kratkog dometa, svega nekoliko centimetara. Kartica nema bateriju: u njoj su čip i tanka antena, a struju za rad dobiva iz elektromagnetskog polja samog terminala. Čip za svako plaćanje izračuna jednokratni kriptografski kod, pa presretnuta poruka ne vrijedi za novu kupnju. Mobitel i sat ne šalju pravi broj kartice, nego zamjenski broj (token) koji banka povezuje s vašom karticom. Zato je i ukradeni podatak iz jedne transakcije prevarantu gotovo beskoristan, a za veće iznose terminal ipak traži PIN ili otključavanje mobitela.",
+          "izvor": "Novine"
+        },
+        {
+          "naslov": "Ukratko",
+          "tekst": "Google je podigao cijene cijele serije Pixel 11, najviše za modele Pro, i to do 350 dolara; u Pixelovim mobitelima gasi se i funkcija Camera Coach jer ju je malo tko koristio. Sajam CES u Las Vegasu počinje idući tjedan. Honor će na MWC-u predstaviti svoj prvi široki sklopivi mobitel Magic V7 s baterijom većom od 7000 mAh. Apple je sve 15-inčne MacBook Pro modele s Touch Barom proglasio zastarjelima, čime prestaje hardverska podrška. Microsoft je objavio TRELLIS.3, novu verziju svog modela za stvaranje 3D objekata, o kojoj se mnogo raspravlja na Hacker Newsu. Umro je Stewart Brand, pokretač kataloga Whole Earth Catalog i jedna od ključnih osoba rane računalne kulture, javlja New York Times.",
+          "izvor": "The Verge, Bug, Hacker News"
+        }
+      ]
+    }
+  ],
+  "zanimljivost": {
+    "tekst": "Mozgalica: Tri mačke ulove tri miša za tri minute. Koliko je mačaka potrebno da se ulovi sto miševa za sto minuta, ako sve mačke love jednako brzo? Rješenje u sutrašnjem izdanju."
+  }
+}
